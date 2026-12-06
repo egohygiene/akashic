@@ -8,7 +8,16 @@ Akashic owns the composition and deployment of its GitHub Pages site. Relay is a
 
 Akashic has file/directory prefix siblings such as `i18n.js` with `i18n/` and `search-lab.js` with `search/`. After Relay captures the baseline, the consumer workflow canonically sorts only the baseline's file records by their public relative paths. This semantics-preserving compatibility step satisfies Relay v1.6's closed verifier ordering without changing captured bytes, digests, routes, or deployed content.
 
-The current workflow pins Relay to reviewed revision `04bd32c8ef492418f47d6df6faee425d6888f341`, advancing from the v1.6.0 release pin `9a6315978766c336566b9fa7139b800fa8789ba5`. Read-only review, current composition and provenance verification use the same current revision; the fixed rollback retains its separate v1.3 pin. Every external action is pinned to a full commit SHA.
+The current workflow selects the reviewed immutable Relay source
+`981ddf4367c67fcd625e54321d95bab027f6c0f2`. This continuation starts from Akashic main
+`62b3f192bde17e74f48b7843c478f308a4ceb2d3`, which merged Journey/Search in
+[Akashic #224](https://github.com/egohygiene/akashic/pull/224). The
+[public-source handoff](repository-intelligence-sources.md) adds bounded
+Work/Health/Releases captures and declared Dependencies on current push/manual
+builds. Read-only review, controlled failure, current composition and provenance
+verification retain that same selected Relay source; frozen recovery keeps its
+separate v1.3 pin. This is an implementation candidate without deployment or
+acceptance proof.
 
 Pull requests run with read-only repository and Pages access. They build and validate the complete composed site and retain `akashic-composed-site-<revision>-<attempt>` plus `akashic-composition-evidence-<revision>-<attempt>` for 30 days. The deploy and live-verification jobs are structurally excluded from pull requests, including untrusted forks.
 
@@ -32,19 +41,77 @@ These retained files contain only public repository identifiers, immutable revis
 The composed site must retain `/` and all generated Repository Intelligence routes:
 
 - `/intelligence/`
+- `/intelligence/audits/`
 - `/intelligence/compare/`
 - `/intelligence/dashboard/`
 - `/intelligence/decisions/`
 - `/intelligence/dependencies/`
+- `/intelligence/diagnostics/`
+- `/intelligence/distribution/`
 - `/intelligence/health/`
+- `/intelligence/hygiene/`
+- `/intelligence/identity/`
 - `/intelligence/journey/`
 - `/intelligence/now/`
 - `/intelligence/releases/`
 - `/intelligence/roadmap/`
+- `/intelligence/sanity/`
 - `/intelligence/search/`
 - `/intelligence/work/`
 
 The canonical origin is `https://akashic.egohygiene.io/`. `https://egohygiene.github.io/akashic/` is a redirect-only fallback alias: every required route must redirect to its exact canonical counterpart rather than serving an independent mutable copy.
+
+The current bundle includes Relay's repository-profile `routes.json`, shared branding assets and graph enhancement. The six additional routes expose their explicit unsupported source boundaries; their presence does not establish conformance, ratification, audit completion, Identity adoption or channel delivery. `/intelligence/identity/` is the Intelligence evidence view; Relay does not take ownership of a consumer `/identity/` product. Declared aliases in the route manifest are metadata and do not create new redirects or overwrite Akashic routes.
+
+`scripts/lib/intelligence-publication-profile.mjs` binds the current 18-route inventory and current artifact entries to this exact Relay revision. The live verifier requires `--expected-relay-revision`: the current pin selects the registered repository profile, while only Relay `55587de4ff322931d401e964f5af0716633dd675` paired with Akashic `cfa0cb3a948cf57eac9503604c5d19fa42178b2b` selects the frozen 12-route recovery profile. Served provenance must identify that exact generator, source and version. Current publication also verifies the served build manifest and route registry binding. A current generator cannot satisfy the historical profile merely because its routes return HTTP 200. The live report records bounded evidence hashes and the manifest's declared bundle digest; the existing build-time checks remain responsible for complete payload inventory verification.
+
+## Current adoption checkpoint
+
+This change advances the shared publisher and its matching local admission metadata. It preserves the portal build, canonical and fallback origins, sole deployer, job conditions, deterministic double build, baseline sorting, existing evidence retention and frozen recovery inputs. The current build additionally has only the read permissions required for bounded source capture and exact artifact intake. It overlaps the older independent pin bumps in [Akashic #220](https://github.com/egohygiene/akashic/pull/220) and [#221](https://github.com/egohygiene/akashic/pull/221); those proposed `b4a88db` pins should be reconciled during review rather than merged over this newer candidate.
+
+All current generators retain `collect-journey: true` and
+`search-attribution: true`. On actual current push/manual paths, the source
+producer supplies one exact same-run capture artifact and actual `as-of` to both
+generator calls; those paths also enable `collect-dependencies`. No-capture PR
+and read-only review paths retain their original Journey/Search-only selection.
+The same immutable Relay revision appears in every current builder/provenance
+call and `CURRENT_RELAY_REVISION`. Generic Git titles remain the default;
+bounded ancestry can be partial, and semantic history always is. Commit bodies,
+subjects, identities, paths and unresolved trailers do not become public graph
+or Search facts. Search attribution remains supplied by Observatory owner fields.
+The source producer's explicitly selected public issue/PR/release titles and
+check names use its separate bounded sanitization.
+
+The current consumer check and current live profile require matching Journey
+and Search normalization receipts in public provenance. Captured build/live
+profiles additionally require exactly the five selected source receipts with
+matching source/evaluation bindings; no-capture paths still require Journey
+alone. Original domain
+collector pins stay independent of the newer final Search normalization profile.
+The registered 18 routes and 30 top-level artifact entries remain unchanged;
+there is no additional Search asset. The exact frozen recovery profile bypasses
+these new adoption requirements and keeps its original generator and bytes.
+
+Roadmap, ADR, external snapshots and comparison inputs remain unselected.
+Deployments and install verification remain explicitly uncollected. Work,
+commit-matched Health and published Releases use the real bounded captures on
+current push/manual paths, with declared dependency scope kept separate. [Akashic #197](https://github.com/egohygiene/akashic/issues/197)
+still owns `AKA-Q03` ready versus prerequisite `AKA-Q02` active. This upgrade
+does not rewrite those declarations or establish roadmap acceptance. Retained
+Compare artifacts remain a later opt-in requiring two real compatible captures
+and an explicit baseline lease; this change supplies neither a baseline nor a
+synthetic comparison selection.
+
+Validation for this adoption pass is limited to source review, JavaScript syntax and diff inspection. Tests, builds, CI, browser checks, hosted artifact review, current deployment and recovery rehearsal are deferred. Existing publication records remain historical evidence for their exact revisions.
+
+Native Git trailer admission, the new normalization runtime, and the existing
+20-minute double-build budget remain unqualified until the deferred execution
+pass. A real native finding must fail the current build; this candidate does not
+weaken source validation or human authority to populate the pages. Existing main
+pushes may publish through the unchanged Akashic-owned Pages path if its gates
+succeed; a pin commit is not evidence that they did.
+
+The deferred test pass must update the existing workflow pin constants and live-verifier fixtures for the mandatory expected Relay argument, exact current/recovery profile denials, and bounded provenance/manifest/routes responses. Existing fixtures still describe the previous publisher and HTTP-only verifier; no suite result is claimed for this candidate.
 
 ## Manual verification and controlled failure
 
