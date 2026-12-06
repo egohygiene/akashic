@@ -7,12 +7,12 @@
   "comparableInputs": {
     "suite": "akashic-natural-language-v1",
     "topK": 10,
-    "catalogSha256": "75ebedaf97fe1af4d4832879307d8b25b815afba59e1add24f46d7f96f6fe300",
+    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a"
   },
   "baseline": {
     "searchAlgorithm": "weighted-lexical-v2",
-    "reportSha256": "e788e8948e57b6ddb1fb8c890fefbc118ae42eae3af6033c3a7d76c01f0924d4",
+    "reportSha256": "8b8557dfa8a999fc0011bdf659555779c233f659d49f4bc5311dc30cde762217",
     "summary": {
       "caseCount": 18,
       "zeroResultCount": 1,
@@ -36,7 +36,7 @@
   },
   "candidate": {
     "searchAlgorithm": "decomposition-rrf-v1",
-    "reportSha256": "3cd873266718b544e2ff075e93c7f1da2379d1c8ea3a9072c26528d1e982a13b",
+    "reportSha256": "aa9f45ae1f6b1b7564b2c1c9926d2d4a7442682830ae4ec5c8ec62f133387dda",
     "summary": {
       "caseCount": 18,
       "zeroResultCount": 1,
