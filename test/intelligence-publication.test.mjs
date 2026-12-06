@@ -59,8 +59,8 @@ function publicationFixture(mutate = () => {}) {
           validation: { hygiene: "valid", coverage: "valid", observatory: "normalized" },
           inputs: { scope: { kind: "declared_consumption", authority: "egohygiene/hygiene", bounded: true,
             runtime_adoption: "uncollected", package_dependencies: "uncollected", excluded_topology: "uncollected" },
-            catalog_admission: { revision: "49639c1845cdfd08fbd5a768261a8b3cf515f80f",
-              artifact_sha256: "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26" } },
+            catalog_admission: { revision: "627b448f655afb2f4366654ba3ca3050389e464a",
+              artifact_sha256: "f398684be3786b580d36aa3b93bbada70b98f08bd06c7d0f3e3e5efa8d3844c1" } },
           coverage: Object.fromEntries(["checks", "decisions", "deployments", "git", "history", "issues", "pull_requests", "releases", "roadmap"]
             .map((kind) => [kind, { collection: "uncollected" }]))
         }
@@ -130,6 +130,7 @@ test("publication verifier rejects omitted, overclaimed and unbound source evide
     ["wrong represented source", ({ provenance }) => { provenance.consumer.source_commit = "2".repeat(40); }, /served provenance/],
     ["missing capture", ({ provenance }) => { delete provenance.source_collection.domains.health; }, /Journey and Search/],
     ["overclaimed health", ({ provenance }) => { provenance.source_collection.domains.health.inputs.scope = "complete"; }, /reviewed Work/],
+    ["previous dependency catalog", ({ provenance }) => { provenance.source_collection.domains.dependencies.inputs.catalog_admission = { revision: "49639c1845cdfd08fbd5a768261a8b3cf515f80f", artifact_sha256: "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26" }; }, /reviewed owner scope/],
     ["wrong route registry", ({ routes }) => { routes.registry.source_commit = "3".repeat(40); }, /expected repository registry/],
     ["wrong byte inventory", ({ manifest }) => { manifest.bundle.files = [{ path: "provenance.json", bytes: 1, sha256: `sha256:${"0".repeat(64)}` }]; }, /manifest inventory/]
   ]) {
