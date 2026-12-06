@@ -89,7 +89,7 @@ jobs:
           diagnostic_root="$(mktemp --directory "${RUNNER_TEMP}/akashic-ri-diagnostic.XXXXXX")"
           trap 'rm --force --recursive "${diagnostic_root}"' EXIT
           git init --quiet "${diagnostic_root}/relay"
-          git -C "${diagnostic_root}/relay" fetch --quiet --depth=1 https://github.com/egohygiene/relay.git 981ddf4367c67fcd625e54321d95bab027f6c0f2
+          git -C "${diagnostic_root}/relay" fetch --quiet --depth=1 https://github.com/egohygiene/relay.git 5de708368b42601e140c58f4ab8f305fe2dc5c82
           git -C "${diagnostic_root}/relay" checkout --quiet --detach FETCH_HEAD
           export AKASHIC_DIAGNOSTIC_ROOT="${diagnostic_root}"
           cat > "${diagnostic_root}/probe.py" <<'PY'
@@ -113,7 +113,7 @@ jobs:
               '--repository', 'egohygiene/akashic', '--visibility', 'public',
               '--source-commit', '4982c4bf5affdf306909285c4d680b1fcbb95e8c',
               '--observed-at', datetime.now(UTC).strftime('%Y-%m-%dT%H:%M:%SZ'),
-              '--collect-journey', '--search-attribution',
+              '--collect-journey', '--collect-dependencies', '--search-attribution',
           ])
           arguments.input_plan_sha256 = None
           target = root / 'result'
@@ -148,7 +148,18 @@ jobs:
                   trace = trace.tb_next
               print('AKASHIC_RI_DIAGNOSTIC=' + json.dumps(result, sort_keys=True), flush=True)
               raise SystemExit(2)
-          print('AKASHIC_RI_DIAGNOSTIC=' + json.dumps({'status': 'passed', 'active_source': None}), flush=True)
+          receipt = json.loads((target / 'receipt.json').read_text())
+          dependency = receipt['domains']['dependencies']
+          admission = dependency['inputs']['catalog_admission']
+          print('AKASHIC_RI_DIAGNOSTIC=' + json.dumps({
+              'status': 'passed', 'active_source': None,
+              'domains': sorted(receipt['domains']),
+              'dependency_validation': dependency['validation'],
+              'catalog_revision': admission['revision'],
+              'catalog_artifact_sha256': admission['artifact_sha256'],
+              'normalization_profile': receipt['normalization_profile']['profile'],
+              'observatory_revision': receipt['normalization_profile']['runtime']['pins']['sources']['observatory']['revision'],
+          }, sort_keys=True), flush=True)
           PY
           python3 -I - <<'PY'
           import importlib.util
