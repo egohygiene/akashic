@@ -9,7 +9,7 @@ Akashic owns the composition and deployment of its GitHub Pages site. Relay is a
 Akashic has file/directory prefix siblings such as `i18n.js` with `i18n/` and `search-lab.js` with `search/`. After Relay captures the baseline, the consumer workflow canonically sorts only the baseline's file records by their public relative paths. This semantics-preserving compatibility step satisfies Relay v1.6's closed verifier ordering without changing captured bytes, digests, routes, or deployed content.
 
 The current workflow selects the reviewed immutable Relay source
-`981ddf4367c67fcd625e54321d95bab027f6c0f2`. This continuation starts from Akashic main
+`5de708368b42601e140c58f4ab8f305fe2dc5c82`. This continuation starts from Akashic main
 `62b3f192bde17e74f48b7843c478f308a4ceb2d3`, which merged Journey/Search in
 [Akashic #224](https://github.com/egohygiene/akashic/pull/224). The
 [public-source handoff](repository-intelligence-sources.md) adds bounded
@@ -64,6 +64,32 @@ The canonical origin is `https://akashic.egohygiene.io/`. `https://egohygiene.gi
 The current bundle includes Relay's repository-profile `routes.json`, shared branding assets and graph enhancement. The six additional routes expose their explicit unsupported source boundaries; their presence does not establish conformance, ratification, audit completion, Identity adoption or channel delivery. `/intelligence/identity/` is the Intelligence evidence view; Relay does not take ownership of a consumer `/identity/` product. Declared aliases in the route manifest are metadata and do not create new redirects or overwrite Akashic routes.
 
 `scripts/lib/intelligence-publication-profile.mjs` binds the current 18-route inventory and current artifact entries to this exact Relay revision. The live verifier requires `--expected-relay-revision`: the current pin selects the registered repository profile, while only Relay `55587de4ff322931d401e964f5af0716633dd675` paired with Akashic `cfa0cb3a948cf57eac9503604c5d19fa42178b2b` selects the frozen 12-route recovery profile. Served provenance must identify that exact generator, source and version. Current publication also verifies the served build manifest and route registry binding. A current generator cannot satisfy the historical profile merely because its routes return HTTP 200. The live report records bounded evidence hashes and the manifest's declared bundle digest; the existing build-time checks remain responsible for complete payload inventory verification.
+
+## December 6 CI repair
+
+Actual public CI on Akashic `4982c4bf5affdf306909285c4d680b1fcbb95e8c`
+selected 256 original Journey commits but the previous native workspace exposed
+only 253. Schema, represented repository/revision, catalog and contract bindings
+all matched; the unchanged gate correctly denied incomplete native inspection.
+[The bounded diagnostic](https://github.com/egohygiene/akashic/actions/runs/47632419917)
+retains counts and equality checks without commit prose or identities.
+
+The current source adopts the reviewed repairs in
+[Relay #183](https://github.com/egohygiene/relay/pull/183) and
+[#184](https://github.com/egohygiene/relay/pull/184). They inspect every selected
+original through disjoint native histories and restore Hygiene's existing
+`(occurred_at, id)` composition order. Logical/object/deadline bounds, native
+owner validation and the legacy/Search normalization profiles remain unchanged.
+The coordinated public catalog is `627b448f655afb2f4366654ba3ca3050389e464a`,
+artifact SHA-256 `f398684be3786b580d36aa3b93bbada70b98f08bd06c7d0f3e3e5efa8d3844c1`.
+Akashic's repository record and zero declared outgoing edges are unchanged.
+
+[Fresh native replay](https://github.com/egohygiene/akashic/actions/runs/47632842021)
+passes Journey plus Dependencies and attributed Search on that exact Akashic
+source. Hygiene and coverage remain valid and Observatory remains normalized.
+This replay does not include provider captures, Pages deployment or live-route
+verification. Exact-tree PR checks and the ordinary captured push path retain
+their independent gates; frozen recovery source and digest are unchanged.
 
 ## Current adoption checkpoint
 
