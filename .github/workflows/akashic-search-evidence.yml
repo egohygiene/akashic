@@ -1,0 +1,88 @@
+name: Search evidence regeneration
+on:
+  push:
+    branches: [agent/akashic-search-evidence-20261206]
+    paths: [.github/workflows/akashic-search-evidence.yml]
+permissions:
+  contents: read
+jobs:
+  reports:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '20'
+          package-manager-cache: false
+      - name: Regenerate and review unchanged search checkpoints
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/build-site.mjs
+          python3 - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          import subprocess
+          import tempfile
+          names = []
+          def execute(command):
+              result = subprocess.run(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=False)
+              if result.returncode:
+                  print('SEARCH_GENERATOR_FAILURE=' + json.dumps({'script': command[1], 'exit': result.returncode}))
+                  raise SystemExit(result.returncode)
+          def generate(output):
+              performance = 'weighted-lexical-v2-performance-v1.json'
+              execute(['node', 'scripts/benchmark-search.mjs', '--profile', 'standard', '--warmup-passes', '1', '--measurement-passes', '1', '--static-output', str(output / performance)])
+              if performance not in names: names.append(performance)
+              for version, suffix in [('v1', ''), ('v2', '-evaluation-v2')]:
+                  fixture = 'research/search/evaluations/natural-language-' + version + '.json'
+                  for algorithm, module in [('and-substring-v1', None), ('weighted-lexical-v2', 'site/search/weighted-lexical-v2.js'), ('decomposition-rrf-v1', 'research/search/algorithms/decomposition-rrf-v1.js')]:
+                      name = algorithm + suffix + '.json'
+                      command = ['node', 'scripts/evaluate-search.mjs', '--fixture', fixture, '--output', str(output / name)]
+                      if module is not None: command.extend(['--algorithm', module])
+                      execute(command)
+                      if name not in names: names.append(name)
+                  name = 'decomposition-rrf-v1-decision' + ('' if version == 'v1' else '-v2') + '.json'
+                  execute(['node', 'scripts/compare-search-results.mjs', '--baseline', str(output / ('weighted-lexical-v2' + suffix + '.json')), '--candidate', str(output / ('decomposition-rrf-v1' + suffix + '.json')), '--gate', 'research/search/evaluations/fusion-no-harm-v1.json', '--output', str(output / name)])
+                  if name not in names: names.append(name)
+          def differences(before, after, path=None):
+              path = [] if path is None else path
+              if type(before) is not type(after): return [{'path': path, 'before': before, 'after': after}]
+              if isinstance(before, dict):
+                  if list(before) != list(after): return [{'path': path, 'before': before, 'after': after}]
+                  return [change for key in before for change in differences(before[key], after[key], path + [key])]
+              if isinstance(before, list):
+                  if len(before) != len(after): return [{'path': path, 'before': before, 'after': after}]
+                  return [change for index, (left, right) in enumerate(zip(before, after)) for change in differences(left, right, path + [index])]
+              return [] if before == after else [{'path': path, 'before': before, 'after': after}]
+          with tempfile.TemporaryDirectory() as directory:
+              root = Path(directory)
+              one, two = root / 'one', root / 'two'
+              one.mkdir(); two.mkdir()
+              generate(one); generate(two)
+              for name in names:
+                  raw = (one / name).read_bytes()
+                  if raw != (two / name).read_bytes(): raise SystemExit('Non-deterministic report: ' + name)
+                  before = json.loads((Path('research/search/results') / name).read_text())
+                  after = json.loads(raw)
+                  changes = differences(before, after)
+                  review = {'catalogResourceCount': after.get('catalogResourceCount'), 'summary_unchanged': before.get('summary') == after.get('summary'),
+                            'decision_before': before.get('decision'), 'decision_after': after.get('decision'),
+                            'summary': after.get('summary'), 'withinBudget': after.get('withinBudget')}
+                  if 'cases' in after:
+                      review['top_results_unchanged'] = [(case['id'], case['topResults']) for case in before['cases']] == [(case['id'], case['topResults']) for case in after['cases']]
+                      ranks = ['relevantRanks', 'knownIrrelevantRanks', 'firstRelevantRank', 'firstKnownIrrelevantRank']
+                      review['judged_ranks_unchanged'] = [[case.get(field) for field in ranks] for case in before['cases']] == [[case.get(field) for field in ranks] for case in after['cases']]
+                  if 'transferGroups' in after: review['transferGroups'] = after['transferGroups']
+                  result = {'name': name, 'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest(),
+                            'blob_sha1': hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest(),
+                            'changes': changes, 'review': review}
+                  encoded = json.dumps(result, ensure_ascii=False, separators=(',', ':'))
+                  if len(encoded.encode()) > 65536: raise SystemExit('Selected report diff exceeds diagnostic bound: ' + name)
+                  print('AKASHIC_SEARCH_RESULT=' + encoded)
+          PY
+          git diff --exit-code
