@@ -1,0 +1,72 @@
+name: Akashic baseline diagnostic
+
+on:
+  push:
+    branches: [agent/akashic-ci-baseline-20261206]
+    paths: [.github/workflows/akashic-baseline-diagnostic.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  localization:
+    name: Reproduce deterministic localization evidence
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out diagnostic source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Select the canonical quality runtime
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '20'
+          package-manager-cache: false
+      - name: Generate and compare public localization evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/build-site.mjs
+          node scripts/validate-content-overlays.mjs --verify
+          node scripts/evaluate-localization.mjs --output "${RUNNER_TEMP}/localization-one.json"
+          node scripts/evaluate-localization.mjs --output "${RUNNER_TEMP}/localization-two.json"
+          cmp "${RUNNER_TEMP}/localization-one.json" "${RUNNER_TEMP}/localization-two.json"
+          python3 - <<'PY'
+          import base64
+          import json
+          import os
+          from pathlib import Path
+          original = json.loads(Path('research/search/results/localization-discovery-v1.json').read_text())
+          raw = (Path(os.environ['RUNNER_TEMP']) / 'localization-one.json').read_bytes()
+          if len(raw) > 32768:
+              raise SystemExit('Generated public report exceeds diagnostic bound')
+          generated = json.loads(raw)
+          print('AKASHIC_METRICS=' + json.dumps({
+              'bytes': len(raw),
+              'catalogResourceCount': generated['catalogResourceCount'],
+              'summary': generated['summary'],
+              'actualPublication': generated['actualPublication'],
+              'englishRegression': generated['englishRegression'],
+          }, sort_keys=True))
+          changes = []
+          def compare(before, after, path=''):
+              if type(before) is not type(after):
+                  changes.append({'path': path, 'before': before, 'after': after})
+              elif isinstance(before, dict):
+                  for key in sorted(before.keys() | after.keys()):
+                      compare(before.get(key), after.get(key), path + '/' + key)
+              elif isinstance(before, list):
+                  if len(before) != len(after):
+                      changes.append({'path': path + '/length', 'before': len(before), 'after': len(after)})
+                  for index, (left, right) in enumerate(zip(before, after)):
+                      compare(left, right, path + '/' + str(index))
+              elif before != after:
+                  changes.append({'path': path, 'before': before, 'after': after})
+          compare(original, generated)
+          if len(changes) > 80:
+              raise SystemExit('Change list exceeds diagnostic bound')
+          print('AKASHIC_CHANGES=' + json.dumps(changes, sort_keys=True))
+          print('AKASHIC_GENERATED_REPORT_BASE64=' + base64.b64encode(raw).decode('ascii'))
+          PY
+          git diff --exit-code
