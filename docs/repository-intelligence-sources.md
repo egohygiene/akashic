@@ -3,7 +3,7 @@
 This checkpoint starts from Akashic main
 `62b3f192bde17e74f48b7843c478f308a4ceb2d3`, which merged Journey and attributed
 Search in #224. The reviewed immutable Relay source is
-`981ddf4367c67fcd625e54321d95bab027f6c0f2`. Every current generator, producer,
+`5de708368b42601e140c58f4ab8f305fe2dc5c82`. Every current generator, producer,
 provenance helper and consumer profile selects that same source. This does not select a release tag or
 establish consumer qualification.
 
@@ -28,7 +28,7 @@ receipt; raw captures are never copied into `dist/`.
 
 Those captured paths also enable `collect-dependencies`, admitting Hygiene's
 reviewed public roster and declared direct dependency evidence at
-`49639c1845cdfd08fbd5a768261a8b3cf515f80f`. The same post-capture evaluation clock
+`627b448f655afb2f4366654ba3ca3050389e464a`. The same post-capture evaluation clock
 can bind the catalog's real observation. Earlier commit-time PR paths leave
 that source off. Declared dependency edges remain owner-authored architectural
 context; they do not claim package/runtime adoption, completed gates or another

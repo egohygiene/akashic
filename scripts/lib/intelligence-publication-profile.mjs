@@ -1,6 +1,6 @@
 // Consumer-owned admission profiles for the current publisher and frozen recovery.
 // A route profile is selected only by its reviewed immutable generator revision.
-export const CURRENT_RELAY_REVISION = "981ddf4367c67fcd625e54321d95bab027f6c0f2";
+export const CURRENT_RELAY_REVISION = "5de708368b42601e140c58f4ab8f305fe2dc5c82";
 export const CURRENT_RELAY_VERSION = "1.6.0";
 export const CURRENT_SEARCH_OBSERVATORY_REVISION = "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2";
 export const ROLLBACK_RELAY_REVISION = "55587de4ff322931d401e964f5af0716633dd675";
@@ -165,8 +165,8 @@ export function validateCurrentSourcePlan(provenance, representedRevision, { req
       || dependencies.inputs.scope.runtime_adoption !== "uncollected"
       || dependencies.inputs.scope.package_dependencies !== "uncollected"
       || dependencies.inputs.scope.excluded_topology !== "uncollected"
-      || dependencies.inputs?.catalog_admission?.revision !== "49639c1845cdfd08fbd5a768261a8b3cf515f80f"
-      || dependencies.inputs.catalog_admission.artifact_sha256 !== "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26"
+      || dependencies.inputs?.catalog_admission?.revision !== "627b448f655afb2f4366654ba3ca3050389e464a"
+      || dependencies.inputs.catalog_admission.artifact_sha256 !== "f398684be3786b580d36aa3b93bbada70b98f08bd06c7d0f3e3e5efa8d3844c1"
       || Object.keys(dependencies.coverage || {}).sort().join(",") !== coverageDomains
       || Object.values(dependencies.coverage).some((claim) => claim?.collection !== "uncollected")
     ) {

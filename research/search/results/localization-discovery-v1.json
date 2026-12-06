@@ -4,10 +4,10 @@
   "mode": "controlled-publication-fixture",
   "publicationNotice": "Controlled test-only hypothetical published aliases. Actual AI-authored translations require human review; this report does not confer review or publish translations.",
   "searchAlgorithm": "weighted-lexical-v2",
-  "catalogResourceCount": 5403,
+  "catalogResourceCount": 5406,
   "topK": 10,
   "inputs": {
-    "catalogSha256": "75ebedaf97fe1af4d4832879307d8b25b815afba59e1add24f46d7f96f6fe300",
+    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
     "fixtureSha256": "69167a7c15be6fd38b1799496b47b6ca8f1d41314f2759ff63ae58e1a4f03b27",
     "authoredOverlaysSha256": "bf6dd43c1e571d11a36a5081b44bc7f7d3c8d8aa9943a0dc260c4ff55efd5bd4",
     "implementationSha256": "59e27362cde31daa789d076095815ec3abd4ae9383579dbdfb847f3aaa67fe15",
@@ -147,7 +147,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 1004,
+        "resultCount": 1006,
         "topResourceIds": [
           "irs-checklist-for-starting-a-business-b87a391672",
           "nps-find-a-park-9ffa68ca7e",
@@ -488,7 +488,7 @@
       },
       "note": "Explicit mixed-script alias only; unsupported mixed input is not guessed.",
       "before": {
-        "resultCount": 287,
+        "resultCount": 289,
         "topResourceIds": [
           "cakewalk-sonar-free-tier-98e9770b00",
           "bandlab-studio-2c86b2a976",
@@ -517,7 +517,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 514,
+        "resultCount": 516,
         "topResourceIds": [
           "cakewalk-sonar-free-tier-98e9770b00",
           "bandlab-studio-2c86b2a976",
