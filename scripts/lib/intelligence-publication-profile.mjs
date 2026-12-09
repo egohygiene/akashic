@@ -35,7 +35,7 @@ export const CURRENT_ENTRIES = Object.freeze([
   "audits", "build-manifest.json", "compare", "dashboard", "decisions",
   "dependencies", "diagnostics", "distribution", "egohygiene.png", "explorer.js",
   "github.svg", "graph.css", "graph.js", "health", "hygiene", "identity",
-  "index.html", "journey", "now", "organization-navigation.css", "organization-navigation.json",
+  "index.html", "journey", "now", "organization-navigation.css", "organization-navigation.js", "organization-navigation.json",
   "provenance.json", "releases", "roadmap",
   "routes.json", "sanity", "search", "site.css", "site.js", "styles.css",
   "summary.json", "work"
