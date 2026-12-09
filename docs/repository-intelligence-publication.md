@@ -9,8 +9,8 @@ Akashic owns the composition and deployment of its GitHub Pages site. Relay is a
 Akashic has file/directory prefix siblings such as `i18n.js` with `i18n/` and `search-lab.js` with `search/`. After Relay captures the baseline, the consumer workflow canonically sorts only the baseline's file records by their public relative paths. This semantics-preserving compatibility step satisfies Relay v1.6's closed verifier ordering without changing captured bytes, digests, routes, or deployed content.
 
 The current candidate selects reviewed immutable Relay
-`f186bc170b6858a26f8542a0afd246d18aad9414` from Akashic base
-`e525fcecf81fdc661f862631cb34ba4bc819951a`. The earlier Journey/Search and public
+`a9417ae087f6ff179342c86d34022ed074d4e3de` from Akashic main base
+`ffc841f1311471e991fed5b7af9bd47de39c05fd`. The earlier Journey/Search and public
 source checkpoint selected `5de708368b42601e140c58f4ab8f305fe2dc5c82`. The
 [public-source handoff](repository-intelligence-sources.md) adds bounded
 Work/Health/Releases captures and declared Dependencies on current push/manual
@@ -44,6 +44,49 @@ the existing pink infinity SVG and repository CC0 declaration are documented in
 the [carry-forward facts](work/235/README.md), but the required same-subject human
 source/usage decision, reviewer, review time and rights review are absent.
 No missing compiler/model inputs or inferred approval are supplied to Pages.
+
+## Reusable caller permissions — 2026-12-09
+
+Actual push [48310709869/1](https://github.com/egohygiene/akashic/actions/runs/48310709869)
+at source `ffc841f1311471e991fed5b7af9bd47de39c05fd` was rejected before jobs
+started: R2's nested snapshot jobs request `actions: read`, while the caller
+allowed `actions: none`. GitHub validates this allowance even when default site
+mode leaves those jobs inactive. The two existing reusable callers now declare
+only `contents: read` and `actions: read`. No write permission, job condition,
+native owner, deployment gate or source interface changes.
+
+The [bounded correction proof](evidence/akashic-reusable-permissions-2026-12-09.json)
+preserves that failed outcome. Earlier local native/F1 and nested-metadata
+proofs remain dated; actual whole-publisher and live acceptance require a new
+automatic main-push run after this correction.
+
+## Immutable nested provenance correction — 2026-12-09
+
+The permission-corrected PR run `48311953765/1` reached native generation but
+failed the wrapper with `RIW-005`: the hosted own-action context supplied the
+exact R2 SHA, while the wrapper expected the full called-workflow reference.
+That failed PR and its synthetic merge source remain distinct from its branch
+head and from the earlier local empty-action-ref metadata check.
+
+Merged [Relay #212](https://github.com/egohygiene/relay/pull/212) supplies the
+reviewed successor selected by [this functional source](https://github.com/egohygiene/akashic/commit/1b85006826f122314f95be2066db5c543fcf0831).
+All thirteen current bindings use that exact owner. The added literal-SHA form
+requires the exact immutable called-workflow pin, owner, commit, closed generator
+fields and true immutable flag; the existing full-reference form is preserved.
+No native model, collector, runtime, permission or publication gate is widened.
+
+At `2026-12-09T13:42:10Z`, actual R3 PR run `48315003152/1` had passed its
+nested generation job; current/rollback builds were queued. This is hosted
+nested acceptance, not whole PR, main publication or live acceptance. The
+[successor source proof](evidence/akashic-native-owner-successor-2026-12-09.json)
+keeps both original failures and prior native/seed clocks unchanged.
+
+Later in that same PR run, frozen rollback succeeded but the direct current
+build failed before rendering with `Source build: acquisition: denied` (exit 2).
+Its branch head was `1b850068`; the represented PR merge was `32122caf`. The
+acquisition subcause remains unknown. Nested success does not erase this failed
+whole PR. The necessary final-source run must pass the unchanged acquirer; any
+later success does not diagnose or relabel this original failure.
 
 Pull requests run with read-only repository and Pages access. They build and validate the complete composed site and retain `akashic-composed-site-<revision>-<attempt>` plus `akashic-composition-evidence-<revision>-<attempt>` for 30 days. The deploy and live-verification jobs are structurally excluded from pull requests, including untrusted forks.
 
@@ -169,7 +212,7 @@ The deferred test pass must update the existing workflow pin constants and live-
 
 Run **Deploy akashic** with `mode=current` to rebuild the represented default-branch revision and exercise the normal deployment and receipt path.
 
-Run **Retain Repository Intelligence failure evidence** to supply the intentionally invalid Relay input `max-depth=21`. This dispatch-only workflow has read-only contents permission, a concurrency lane separate from Pages, and no build, Pages, OpenID Connect, secret, or deployment path. The reusable job must fail with `RIW-002`, upload no site, and retain its sanitized 30-day failure report. This red run is expected evidence, not a publication regression.
+Run **Retain Repository Intelligence failure evidence** to supply the intentionally invalid Relay input `max-depth=21`. This dispatch-only workflow has read-only contents and Actions allowances for the selected reusable interface, a concurrency lane separate from Pages, and no build, Pages, OpenID Connect, secret, or deployment path. The reusable job must fail with `RIW-002`, upload no site, and retain its sanitized 30-day failure report. This red run is expected evidence, not a publication regression.
 
 After any successful deployment, download and inspect these 30-day artifacts from the same run:
 

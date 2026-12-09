@@ -1,8 +1,8 @@
 # Public Repository Intelligence source feeds
 
 The current navigation candidate starts from Akashic main
-`e525fcecf81fdc661f862631cb34ba4bc819951a` and selects reviewed immutable Relay
-`f186bc170b6858a26f8542a0afd246d18aad9414` throughout its current producer,
+`ffc841f1311471e991fed5b7af9bd47de39c05fd` and selects reviewed immutable Relay
+`a9417ae087f6ff179342c86d34022ed074d4e3de` throughout its current producer,
 generators, provenance helpers and consumer profile. Earlier source-feed
 evidence retains its `5de708368b42601e140c58f4ab8f305fe2dc5c82` selection.
 No release tag or new hosted qualification is inferred from this alignment.
@@ -48,6 +48,12 @@ generator have no capture producer, new source flag or new source assertion.
 No event, job dependency, status guard, deployment authority, timeout, existing
 artifact retention, fixed digest or recovery ordering changes.
 
+The review and controlled-failure reusable callers explicitly allow
+`actions: read` as well as `contents: read`: GitHub validates all selected nested job
+permissions before selecting site mode. This read-only allowance corrects the
+actual startup rejection documented in the [publication guide](repository-intelligence-publication.md#reusable-caller-permissions--2026-12-09);
+it changes no source collection or deployment behavior.
+
 ## Consumer admission
 
 The current consumer and live profile retain every previous Journey and
@@ -77,7 +83,7 @@ and an explicit retained baseline are separately supplied.
 
 After both current native builds and their duplicate proof pass, a successful
 same-run public capture upload with a nonempty artifact ID enables the existing
-Relay snapshot-retention action at the same immutable current R2 source. It uses
+Relay snapshot-retention action at the same immutable current source. It uses
 the original source directory and capture `as-of`, the matching
 `search-attribution-v1` normalization profile, and `expected-baseline: none`.
 The ordinary thirty-day artifact contains exactly `projection.json`,

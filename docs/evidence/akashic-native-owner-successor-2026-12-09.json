@@ -1,0 +1,166 @@
+{
+  "record_type": "akashic-reviewed-native-owner-successor-adoption",
+  "observed_at": "2026-12-09T13:45:32.772177+00:00",
+  "issue": "https://github.com/egohygiene/akashic/issues/235",
+  "pull_request": "https://github.com/egohygiene/akashic/pull/237",
+  "current_main_base": "ffc841f1311471e991fed5b7af9bd47de39c05fd",
+  "preceding_permission_source": "9afc85c627c2c9e039a4a045b46d415d81ba5f6c",
+  "public_functional_source": "1b85006826f122314f95be2066db5c543fcf0831",
+  "public_source_url": "https://github.com/egohygiene/akashic/commit/1b85006826f122314f95be2066db5c543fcf0831",
+  "selected_relay": {
+    "revision": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+    "pull_request": "https://github.com/egohygiene/relay/pull/212",
+    "reviewed_tree": "9c6481ae65ebd73ebb64ae875472a1a655fd261e",
+    "current_owner_roles": 13,
+    "new_literal_reference_form": {
+      "expected_SHA": "full40 lowercasehex",
+      "expected_repository": "exact egohygiene/relay",
+      "expected_workflow_ref": "exact canonical Relay repository-intelligence.yml@expected_SHA",
+      "generator_commit": "exact expected_SHA",
+      "generator_immutable": "is True, excludes integer1/stringtrue",
+      "generator_keys": "exact dict equality, no additions",
+      "generator_name": "exact egohygiene/relay/actions/repository-intelligence",
+      "generator_ref": "exact expected_SHA",
+      "generator_repository": "exact expected_repository"
+    },
+    "old_full_reference_form": "existing exact dictionary and immutable semantics preserved; no new literal alias for mutable caller pins",
+    "upstream_independent_cases": 26,
+    "native_actions_models_collectors_locks_and_runtimes": "unchanged by this representation repair"
+  },
+  "actual_failure_one": {
+    "run_id": 48310709869,
+    "attempt": 1,
+    "source": "ffc841f1311471e991fed5b7af9bd47de39c05fd",
+    "conclusion": "startup_failure",
+    "cause": "nested actions-read request exceeded contents-only caller allowance",
+    "jobs_and_deployment": "never started",
+    "original_record": "docs/evidence/akashic-reusable-permissions-2026-12-09.json"
+  },
+  "actual_failure_two": {
+    "run": {
+      "actual_PR_runtime_represented_revision": "910f5d83d5791694f25e74e19e8f340bf1313954",
+      "actual_PR_source_epoch": 1796822673,
+      "attempt": 1,
+      "conclusion": "failure",
+      "consumer_build_and_deploy_jobs_skipped": true,
+      "event": "pull_request",
+      "head_sha": "9afc85c627c2c9e039a4a045b46d415d81ba5f6c",
+      "intentional_inactive_mode_jobs_skipped": [
+        "artifact_policy",
+        "snapshot_seed",
+        "snapshot_compare",
+        "fleet"
+      ],
+      "nested_generate_job": 148331168204,
+      "nested_job_conclusion": "failure",
+      "repository": "egohygiene/akashic",
+      "run_id": 48311953765
+    },
+    "metadata": {
+      "action_ref": "f186bc170b6858a26f8542a0afd246d18aad9414",
+      "action_repository": "egohygiene/relay",
+      "called_workflow_ref": "egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414",
+      "called_workflow_repository": "egohygiene/relay",
+      "called_workflow_sha": "f186bc170b6858a26f8542a0afd246d18aad9414",
+      "generator_commit": "f186bc170b6858a26f8542a0afd246d18aad9414",
+      "generator_immutable": true,
+      "generator_ref": "f186bc170b6858a26f8542a0afd246d18aad9414"
+    },
+    "control_path": {
+      "finalizer": "success, records actual provenance-outcome failure",
+      "native_generation": "Provider generation step completed; actual renderer/manifest/bundle metadata all selected R2; no native generation error is established.",
+      "provenance_verifier_error": "Reusable-workflow generator provenance is inconsistent",
+      "provenance_verifier_failed_at": "2026-12-09T13:25:44.5340906Z",
+      "reassert": "failure correctly retained after finalizer/preserve success",
+      "report_preserve": "success",
+      "site_upload": "skipped because actual provenance outcome failed",
+      "stable_error_code": "RIW-005",
+      "stable_failed_stage": "provenance-verification"
+    },
+    "native_log_sha256": "970b066a56657a964cc1052d012aa6e6897bcd0f9b86738fc7a711dada7d9cbb",
+    "limits": "PR head9afc and represented synthetic merge910f are distinct; native completion is not whole producer, retained site or deployment success. Both original failures remain failed"
+  },
+  "functional_scope": {
+    "changed_files": [
+      ".github/workflows/pages.yml",
+      ".github/workflows/repository-intelligence-failure-evidence.yml",
+      "scripts/lib/intelligence-publication-profile.mjs"
+    ],
+    "only_change": "thirteen R2 owner scalars to actual reviewed merged successor",
+    "whole_file_inverse_to_preceding_source": true,
+    "preserved": [
+      "two actions-read caller allowances",
+      "two canonical organization URL inputs",
+      "strict navigation CSS/JS/JSON equality",
+      "portal/masterSVG/CC0 and separate missing human Identity facts",
+      "fixed555/cfa/969a rollback",
+      "d5 normalization and Observatory49",
+      "all triggers/jobs/source/duplicate/seed/provenance/deployment guards"
+    ]
+  },
+  "validation": {
+    "focused_node_methods": 17,
+    "outcome": "passed against public functional source",
+    "YAML_Bash_source_inverse_links_strict_continuity": "checked before handoff",
+    "earlier_native_and_seed_record": "docs/evidence/akashic-intelligence-navigation-2026-12-09.json unchanged at its original R2/F1 source and clocks; no offline full native rerun or retiming",
+    "actionlint": "unavailable; not claimed"
+  },
+  "actual_successor_PR_observation": {
+    "observed_at": "2026-12-09T13:42:10Z",
+    "run_id": 48315003152,
+    "attempt": 1,
+    "head_source": "1b85006826f122314f95be2066db5c543fcf0831",
+    "nested_generate_job": 148341931590,
+    "nested_generate_conclusion": "success",
+    "inactive_mode_jobs": "four intentionally skipped",
+    "current_and_rollback_builds": "queued at observation",
+    "scope": "root native provider observation; hosted nested acceptance only, not whole PR/main publication/live acceptance. Newer PR source may legitimately cancel this run"
+  },
+  "pending": [
+    "final-current-head PR jobs and exact current/rollback build results",
+    "new automatic main-push nested/direct captures, duplicate native build, ordinary snapshot and whole publisher",
+    "canonical complete native payload and actual contextual browser round trip",
+    "real human source/rights/usage facts before native Identity pack selection"
+  ],
+  "decision_impact": "ADR not required: coherent immutable adoption of the existing reviewed provenance representation repair; no new policy, source domain, normalizer, deployment or human approval authority",
+  "later_actual_R3_direct_failure": {
+    "run": {
+      "attempt": 1,
+      "deployment_jobs": "skipped",
+      "direct_current_job": 148342704842,
+      "direct_current_job_conclusion": "failure",
+      "event": "pull_request",
+      "failed_step": 12,
+      "failed_step_name": "Generate current Repository Intelligence bundle",
+      "frozen_rollback_job": 148342704766,
+      "generator": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+      "head_sha": "1b85006826f122314f95be2066db5c543fcf0831",
+      "nested_R3_default_site_job": 148341931590,
+      "nested_job_conclusion": "success",
+      "rollback_job_conclusion": "success",
+      "run_id": 48315003152,
+      "runtime_represented_merge": "32122cafaa2a91c31aafc5c3c9097ea7777ee31f",
+      "source_as_of": "2026-12-09T13:40:55Z"
+    },
+    "selection": {
+      "adr_runtime": "empty",
+      "collect_adrs": false,
+      "collect_dependencies": false,
+      "collect_journey": true,
+      "collect_roadmap": false,
+      "journey_maximum_commits": 256,
+      "provider_captures": "not selected on PR",
+      "search_attribution": true,
+      "search_runtime": "empty",
+      "source_capture_artifact": "empty",
+      "source_runtime": "empty"
+    },
+    "closed_error": "Source build: acquisition: denied",
+    "error_at": "2026-12-09T13:42:31.9848975Z",
+    "exit_code": 2,
+    "log_sha256": "c4f9755b3fcf7d20ea18d1623aca62c78626c4d7a6b60a98ef27f3fd5a994288",
+    "acquisition_subcause": "unknown; no platform/network/quota/dependency or PR-only attribution established",
+    "interpretation": "Nested and frozen rollback success do not erase direct-current/whole-PR failure. New truthful final-source PR is required; success there would not diagnose this original failure. No acquirer code, timeout, source, pin or guard is changed."
+  },
+  "final_source_checkpoint_at": "2026-12-09T13:49:35.676749+00:00"
+}
