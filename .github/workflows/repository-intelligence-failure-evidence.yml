@@ -17,7 +17,7 @@ jobs:
     permissions:
       contents: read
       actions: read
-    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414
+    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@a9417ae087f6ff179342c86d34022ed074d4e3de
     with:
       artifact-retention-days: 30
       max-depth: "21"

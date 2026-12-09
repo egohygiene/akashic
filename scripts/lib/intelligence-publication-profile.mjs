@@ -1,6 +1,6 @@
 // Consumer-owned admission profiles for the current publisher and frozen recovery.
 // A route profile is selected only by its reviewed immutable generator revision.
-export const CURRENT_RELAY_REVISION = "f186bc170b6858a26f8542a0afd246d18aad9414";
+export const CURRENT_RELAY_REVISION = "a9417ae087f6ff179342c86d34022ed074d4e3de";
 export const CURRENT_RELAY_VERSION = "1.6.0";
 export const CURRENT_SEARCH_OBSERVATORY_REVISION = "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2";
 export const ROLLBACK_RELAY_REVISION = "55587de4ff322931d401e964f5af0716633dd675";

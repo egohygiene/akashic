@@ -27,7 +27,7 @@ concurrency:
 env:
   CANONICAL_ORIGIN: "https://akashic.egohygiene.io/"
   FALLBACK_ORIGIN: "https://egohygiene.github.io/akashic/"
-  RELAY_REVISION: "f186bc170b6858a26f8542a0afd246d18aad9414"
+  RELAY_REVISION: "a9417ae087f6ff179342c86d34022ed074d4e3de"
   ROLLBACK_RELAY_REVISION: "55587de4ff322931d401e964f5af0716633dd675"
   ROLLBACK_REVISION: "cfa0cb3a948cf57eac9503604c5d19fa42178b2b"
   ROLLBACK_SITE_DIGEST: "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28"
@@ -39,7 +39,7 @@ jobs:
     permissions:
       contents: read
       actions: read
-    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414
+    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@a9417ae087f6ff179342c86d34022ed074d4e3de
     with:
       artifact-retention-days: 30
       max-depth: "10"
@@ -117,7 +117,7 @@ jobs:
       - name: Capture consumer routes before composition
         if: steps.identity.outputs.deployment-mode == 'current'
         # egohygiene/relay repository-intelligence-deployment-provenance v1.6.0
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           operation: capture-baseline
           consumer-revision: "${{ steps.identity.outputs.represented-revision }}"
@@ -151,7 +151,7 @@ jobs:
       - name: Capture public Work, Health and Releases sources
         id: public_sources
         if: steps.identity.outputs.deployment-mode == 'current' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
-        uses: egohygiene/relay/actions/repository-intelligence-github-sources@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence-github-sources@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           github-token: "${{ github.token }}"
           include-titles: "true"
@@ -180,7 +180,7 @@ jobs:
         id: intelligence_current_one
         if: steps.identity.outputs.deployment-mode == 'current'
         # egohygiene/relay repository-intelligence v1.6.0
-        uses: egohygiene/relay/actions/repository-intelligence@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           collect-journey: "true"
           search-attribution: "true"
@@ -201,7 +201,7 @@ jobs:
         id: intelligence_current_two
         if: steps.identity.outputs.deployment-mode == 'current'
         # egohygiene/relay repository-intelligence v1.6.0
-        uses: egohygiene/relay/actions/repository-intelligence@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           collect-journey: "true"
           search-attribution: "true"
@@ -233,7 +233,7 @@ jobs:
           steps.source_capture_upload.outcome == 'success' &&
           steps.source_capture_upload.outputs.artifact-id != ''
         # Seed only: ordinary source evidence, without composing a Compare page.
-        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           source-directory: "${{ github.workspace }}/.cache/repository-intelligence/sources"
           as-of: "${{ steps.public_sources.outputs.as-of }}"
@@ -255,11 +255,11 @@ jobs:
         id: composition
         if: steps.identity.outputs.deployment-mode == 'current'
         # egohygiene/relay repository-intelligence-deployment-provenance v1.6.0
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           operation: verify-composition
           consumer-revision: "${{ steps.identity.outputs.represented-revision }}"
-          relay-revision: "f186bc170b6858a26f8542a0afd246d18aad9414"
+          relay-revision: "a9417ae087f6ff179342c86d34022ed074d4e3de"
           required-routes: >-
             ["/","/intelligence/","/intelligence/audits/","/intelligence/compare/",
             "/intelligence/dashboard/","/intelligence/decisions/",
@@ -447,11 +447,11 @@ jobs:
           ${{ needs.build.outputs.deployment-mode == 'current' &&
           steps.download_provenance.outcome == 'success' }}
         # egohygiene/relay repository-intelligence-deployment-provenance v1.6.0
-        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@f186bc170b6858a26f8542a0afd246d18aad9414
+        uses: egohygiene/relay/actions/repository-intelligence-deployment-provenance@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           operation: record-receipt
           consumer-revision: "${{ needs.build.outputs.represented-revision }}"
-          relay-revision: "f186bc170b6858a26f8542a0afd246d18aad9414"
+          relay-revision: "a9417ae087f6ff179342c86d34022ed074d4e3de"
           workflow-run-id: "${{ github.run_id }}"
           workflow-run-attempt: "${{ github.run_attempt }}"
           deployment-environment: github-pages
