@@ -16,7 +16,7 @@ jobs:
     name: Reject invalid input and retain sanitized evidence
     permissions:
       contents: read
-    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@5de708368b42601e140c58f4ab8f305fe2dc5c82
+    uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414
     with:
       artifact-retention-days: 30
       max-depth: "21"

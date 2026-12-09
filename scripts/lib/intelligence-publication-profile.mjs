@@ -1,6 +1,6 @@
 // Consumer-owned admission profiles for the current publisher and frozen recovery.
 // A route profile is selected only by its reviewed immutable generator revision.
-export const CURRENT_RELAY_REVISION = "5de708368b42601e140c58f4ab8f305fe2dc5c82";
+export const CURRENT_RELAY_REVISION = "f186bc170b6858a26f8542a0afd246d18aad9414";
 export const CURRENT_RELAY_VERSION = "1.6.0";
 export const CURRENT_SEARCH_OBSERVATORY_REVISION = "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2";
 export const ROLLBACK_RELAY_REVISION = "55587de4ff322931d401e964f5af0716633dd675";
@@ -35,7 +35,8 @@ export const CURRENT_ENTRIES = Object.freeze([
   "audits", "build-manifest.json", "compare", "dashboard", "decisions",
   "dependencies", "diagnostics", "distribution", "egohygiene.png", "explorer.js",
   "github.svg", "graph.css", "graph.js", "health", "hygiene", "identity",
-  "index.html", "journey", "now", "provenance.json", "releases", "roadmap",
+  "index.html", "journey", "now", "organization-navigation.css", "organization-navigation.json",
+  "provenance.json", "releases", "roadmap",
   "routes.json", "sanity", "search", "site.css", "site.js", "styles.css",
   "summary.json", "work"
 ]);
