@@ -45,6 +45,21 @@ the [carry-forward facts](work/235/README.md), but the required same-subject hum
 source/usage decision, reviewer, review time and rights review are absent.
 No missing compiler/model inputs or inferred approval are supplied to Pages.
 
+## Reusable caller permissions — 2026-12-09
+
+Actual push [48310709869/1](https://github.com/egohygiene/akashic/actions/runs/48310709869)
+at source `ffc841f1311471e991fed5b7af9bd47de39c05fd` was rejected before jobs
+started: R2's nested snapshot jobs request `actions: read`, while the caller
+allowed `actions: none`. GitHub validates this allowance even when default site
+mode leaves those jobs inactive. The two existing reusable callers now declare
+only `contents: read` and `actions: read`. No write permission, job condition,
+native owner, deployment gate or source interface changes.
+
+The [bounded correction proof](evidence/akashic-reusable-permissions-2026-12-09.json)
+preserves that failed outcome. Earlier local native/F1 and nested-metadata
+proofs remain dated; actual whole-publisher and live acceptance require a new
+automatic main-push run after this correction.
+
 Pull requests run with read-only repository and Pages access. They build and validate the complete composed site and retain `akashic-composed-site-<revision>-<attempt>` plus `akashic-composition-evidence-<revision>-<attempt>` for 30 days. The deploy and live-verification jobs are structurally excluded from pull requests, including untrusted forks.
 
 Pushes to `main` and manual `current` rebuilds use Akashic's existing `actions/deploy-pages` job. That privileged job contains only the pinned official deployment action and holds only `pages: write` and `id-token: write`. A subsequent job with read-only contents and Actions permissions downloads the exact provenance handoff produced in the same workflow run, records the separate receipt against the Pages action's reported public URL when available, and reasserts both results. Relay therefore never executes with Pages or OpenID Connect write authority.
@@ -169,7 +184,7 @@ The deferred test pass must update the existing workflow pin constants and live-
 
 Run **Deploy akashic** with `mode=current` to rebuild the represented default-branch revision and exercise the normal deployment and receipt path.
 
-Run **Retain Repository Intelligence failure evidence** to supply the intentionally invalid Relay input `max-depth=21`. This dispatch-only workflow has read-only contents permission, a concurrency lane separate from Pages, and no build, Pages, OpenID Connect, secret, or deployment path. The reusable job must fail with `RIW-002`, upload no site, and retain its sanitized 30-day failure report. This red run is expected evidence, not a publication regression.
+Run **Retain Repository Intelligence failure evidence** to supply the intentionally invalid Relay input `max-depth=21`. This dispatch-only workflow has read-only contents and Actions allowances for the selected reusable interface, a concurrency lane separate from Pages, and no build, Pages, OpenID Connect, secret, or deployment path. The reusable job must fail with `RIW-002`, upload no site, and retain its sanitized 30-day failure report. This red run is expected evidence, not a publication regression.
 
 After any successful deployment, download and inspect these 30-day artifacts from the same run:
 

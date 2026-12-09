@@ -1,0 +1,69 @@
+{
+  "record_type": "akashic-reusable-permission-startup-correction",
+  "observed_at": "2026-12-09T13:24:02.400170+00:00",
+  "issue": "https://github.com/egohygiene/akashic/issues/235",
+  "pull_request": "https://github.com/egohygiene/akashic/pull/237",
+  "consumer_base": "ffc841f1311471e991fed5b7af9bd47de39c05fd",
+  "public_functional_source": "0f6a3b936467caaa72a0951d7ac17ba0b423f3aa",
+  "public_source_url": "https://github.com/egohygiene/akashic/commit/0f6a3b936467caaa72a0951d7ac17ba0b423f3aa",
+  "actual_startup_failure": {
+    "status": "provider-startup-rejection-qualified",
+    "observed_at": "2026-12-09T13:19:38.507774+00:00",
+    "run_id": 48310709869,
+    "run_attempt": 1,
+    "source": "ffc841f1311471e991fed5b7af9bd47de39c05fd",
+    "conclusion": "startup_failure",
+    "public_provider_page": "https://github.com/egohygiene/akashic/actions/runs/48310709869",
+    "raw_HTML_sha256": "61b78a44bac555a35fb971ad64a9ea2fe4156e825d8504af46e2d32598ebcb18",
+    "actual_provider_annotation": "Invalid workflow file: .github/workflows/pages.yml#L36. The workflow is not valid. .github/workflows/pages.yml (Line: 36, Col: 3): Error calling workflow 'egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414'. The nested job 'snapshot_seed' is requesting 'actions: read', but is only allowed 'actions: none'. .github/workflows/pages.yml (Line: 36, Col: 3): Error calling workflow 'egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414'. The nested job 'snapshot_compare' is requesting 'actions: read', but is only allowed 'actions: none'.",
+    "check_runs": 0,
+    "required_fix": "Explicit actions:read on exactR2 site/rejected-input reusable caller jobs, preserving no-write permissions and original conditions. GitHub statically validates called-job permissions even if inactive at runtime.",
+    "limits": "No job/deploy ran in this failed attempt. No retry or live adoption inferred."
+  },
+  "source_mismatch": "Old5de reusable had only contents-read generate. Selected R2 additionally declares inactive seed/compare/fleet jobs with actions-read; GitHub validates nested permissions before mode selection",
+  "functional_fix": {
+    "changed_files": [
+      ".github/workflows/pages.yml",
+      ".github/workflows/repository-intelligence-failure-evidence.yml"
+    ],
+    "jobs": [
+      "intelligence-review",
+      "failure-evidence"
+    ],
+    "added_per_job": {
+      "actions": "read"
+    },
+    "complete_permission_allowance_per_job": {
+      "contents": "read",
+      "actions": "read"
+    },
+    "source_delta": "exactly two added lines",
+    "raw_and_parsed_inverse_restores_complete_base_workflows": true,
+    "write_permissions_event_inputs_jobs_conditions_dependencies_owner_pins_native_source_and_rollback": "unchanged"
+  },
+  "validation": {
+    "existing_focused_node_methods": 17,
+    "outcome": "passed against actual F0 source",
+    "source_closure": "all367 other tracked base files protected before documentation; exact two-line inverse passed independently",
+    "YAML_Bash_links_strict_continuity": "checked before final handoff; actionlint unavailable",
+    "prior_native_and_seed_proof": "docs/evidence/akashic-intelligence-navigation-2026-12-09.json remains byte-exact with its original F1 source/epochs; not rerun or retimed for a two-line caller allowance",
+    "local_nested_metadata_limit": "earlier metadata/provenance tests did not exercise GitHub's permission parser; actual annotation is the separate conclusive diagnosis"
+  },
+  "actual_PR_parser_observation": {
+    "run_id": 48311369221,
+    "event": "pull_request",
+    "source": "0f6a3b936467caaa72a0951d7ac17ba0b423f3aa",
+    "reported_status": "in_progress",
+    "scope": "Root's native provider observation: startup accepted only, not whole-run or publication success; newer source may legitimately cancel the PR run"
+  },
+  "preserved": [
+    "all13current R2 roles and both contextual organization-return inputs",
+    "strict native navigation CSS/JS/JSON equality and complete manifest/source checks",
+    "same-run source capture, deterministic duplicate, seed and non-clobber contracts",
+    "portal/masterSVG/CC0 and frozen555/cfa/969a recovery",
+    "original frozen fleet/map and dated native/provider evidence",
+    "unmet native Identity human source/rights/usage facts; no invented approvals or missing pack paths"
+  ],
+  "next": "Root reviews/merges this source; qualify the existing new automatic main-push whole producer, real capture/native artifact and live18-route return journey. No retry or deployment is supplied by source review",
+  "decision_impact": "ADR not required: minimum existing read-only reusable-caller allowance required by a proven provider annotation; no new authority, schema, source domain, deployer or lifecycle state"
+}

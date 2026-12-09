@@ -48,6 +48,12 @@ generator have no capture producer, new source flag or new source assertion.
 No event, job dependency, status guard, deployment authority, timeout, existing
 artifact retention, fixed digest or recovery ordering changes.
 
+The review and controlled-failure reusable callers explicitly allow
+`actions: read` as well as `contents: read`: GitHub validates all R2 nested job
+permissions before selecting site mode. This read-only allowance corrects the
+actual startup rejection documented in the [publication guide](repository-intelligence-publication.md#reusable-caller-permissions--2026-12-09);
+it changes no source collection or deployment behavior.
+
 ## Consumer admission
 
 The current consumer and live profile retain every previous Journey and

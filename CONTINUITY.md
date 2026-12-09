@@ -7,28 +7,27 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-09T13:14:59.057900+00:00'
+  updated_at: '2026-12-09T13:24:02.400170+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Restore contextual organization navigation through the existing native Pages publisher while retaining
-    the separate, unmet native Identity approval/source gate.
+  purpose: Correct the provider-proven reusable-workflow read-permission startup rejection without changing native
+    navigation, source behavior or deployment gates.
   includes:
-  - Thirteen current Relay role bindings align to reviewed R2; both deterministic native builds explicitly select
-    the canonical organization URL.
-  - Strict current profile admits exactly the native navigation CSS/JS/JSON entries; all original scheduling, source,
-    retention, provenance and frozen rollback guards stay enabled.
-  - Bounded source/CC0 facts and missing human review fields for the existing favicon are documented without installing
-    an unapproved root Identity packet.
+  - Exactly actions:read on each of the existing read-only review and controlled-failure reusable callers; no write
+    permission or workflow owner change.
+  - Actual startup annotation, independent two-line inversions and17 focused checks; original native/seed proof
+    keeps its source and clock.
+  - Actual PR parser acceptance is separate from pending whole main-push publisher/live acceptance.
   excludes: &id001
-  - No full Identity pack, new creative/human approval, compiler/model input, new provider artifact or hosted/live
-    acceptance is claimed.
-  - Earlier organization fleet/map stays frozen at its original e525 source/evaluation clock; no retiming or extra
-    organization publication.
-  - Roadmap197, ADR117, broad CI/curation/product work, human rights/usage review and wider parent acceptance remain
-    separate.
+  - Run48310709869/1 remains startup_failure with no job/deployment/artifact; it is not repaired or promoted by
+    a later source change.
+  - No new provider capture, successful whole publisher, ordinary artifact or live return journey is claimed; actual
+    PR in-progress only proves startup acceptance.
+  - Full native Identity pack still needs actual human source/rights/usage facts; no approval, reviewer or date
+    is invented. Frozen fleet/map and broader parents remain separate.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -49,55 +48,55 @@ scope:
   - docs/repository-intelligence-publication.md
   - docs/work/235/README.md
   - docs/evidence/akashic-intelligence-navigation-2026-12-09.json
+  - docs/evidence/akashic-reusable-permissions-2026-12-09.json
 work:
-  objective: Ship the independently deployable native organization return, then qualify the actual publisher/live
-    journey; retain explicit human facts required before native Identity pack adoption.
+  objective: Let the existing automatic publisher start under the selected R2 read-only reusable contract, then
+    qualify actual whole producer and contextual navigation without retiming prior evidence.
   success_conditions:
-  - All eighteen current native routes get exactly one correct repository/view return with no missing compiler/model
-    paths.
-  - All thirteen current roles select R2; strict three-entry navigation allowance, complete manifests/source guards
-    and frozen rollback remain exact.
-  - Exact current native generation and consumer validator pass; original e525 seed remains compatible under unchanged
-    Search/d5 profile and original clocks.
-  - Actual provider/whole success/live journey are observed separately; no absent human approval is manufactured
-    to supply a pack.
+  - Only one actions:read line per existing reusable caller changes; exact raw/parsed reversal restores the prior
+    complete workflows.
+  - All13R2 pins, three navigation payload entries, source/duplicate/seed/provenance/manual/rollback gates and portal
+    remain exact.
+  - 17 focused checks pass and the provider accepts PR startup; whole main-push capture/artifact/deployment/live
+    remain separate actual gates.
+  - Prior F1 native/seed evidence remains dated and missing human Identity facts remain explicit.
   active_issue:
     provider: github
     id: egohygiene/akashic#235
     url: https://github.com/egohygiene/akashic/issues/235
   next:
     kind: action
-    id: qualify-native-organization-return-publication
-    description: Root reviews/merges the bounded navigation source and qualifies its actual capture, duplicate build,
-      ordinary native snapshot, complete publisher/live output and browser round trip. Identity source/rights/usage
-      review remains explicit follow-up.
+    id: qualify-permission-corrected-publisher
+    description: Root reviews/merges PR237 and observes its existing automatic new main-push publisher. Qualify
+      actual capture, duplicate native build, ordinary artifact, whole run and canonical return journey; no retry
+      or extra workflow is added.
     readiness: ready
     references:
-    - https://github.com/egohygiene/akashic/pull/236
+    - https://github.com/egohygiene/akashic/pull/237
     - https://github.com/egohygiene/akashic/issues/235
     depends_on: []
 state:
   base:
-    revision: e525fcecf81fdc661f862631cb34ba4bc819951a
+    revision: ffc841f1311471e991fed5b7af9bd47de39c05fd
     ref: refs/heads/main
-    verified_at: '2026-12-09T13:14:59.057900+00:00'
+    verified_at: '2026-12-09T13:19:38.507774+00:00'
   candidate:
-    branch: fix/intelligence-organization-return-20261209
+    branch: fix/intelligence-reusable-permissions-20261209
     revision: null
     pull_request:
       provider: github
-      id: egohygiene/akashic#236
-      url: https://github.com/egohygiene/akashic/pull/236
+      id: egohygiene/akashic#237
+      url: https://github.com/egohygiene/akashic/pull/237
     handoff_state: ready-for-review
   live:
     status: partial
-    observed_at: '2026-12-09T13:14:59.057900+00:00'
-    default_branch_revision: e525fcecf81fdc661f862631cb34ba4bc819951a
+    observed_at: '2026-12-09T13:24:02.400170+00:00'
+    default_branch_revision: ffc841f1311471e991fed5b7af9bd47de39c05fd
     issue_state: open
     pull_request_state: draft
-    notes: Initial native main GET and root fresh readback agree e525. Root published actual F1=08e6 and draftPR236.
-      Current native/seed evidence is local; no new producer or live output is inferred. Existing older served source
-      and frozen fleet retain their original clocks.
+    notes: Actual mainffc841 startup48310709869/1 was rejected for nested actions-read versus caller actions-none,
+      before jobs/artifacts/deployment. Root published F0=0f6a/draftPR237 and observed PR Pages48311369221 in progress.
+      That proves parser acceptance only; no new live/current artifact is inferred.
   parallel_changes:
   - provider: github
     id: egohygiene/relay#153
@@ -110,49 +109,41 @@ state:
     url: https://github.com/egohygiene/akashic/issues/197
 review:
   status: partial
-  reviewed_at: '2026-12-09T13:14:59.057900+00:00'
+  reviewed_at: '2026-12-09T13:24:02.400170+00:00'
   reviewed_by: Codex
   evidence:
-  - command: node --test test/repository-intelligence-workflow.test.mjs test/intelligence-publication.test.mjs
+  - command: Actual provider startup annotation and exact old/current permission closure
+    outcome: failed
+    observed_at: '2026-12-09T13:19:38.507774+00:00'
+    notes: '48310709869/1 sourceffc841: snapshot_seed and snapshot_compare request actions:read but caller permits
+      none. No jobs/artifacts/deployment. Raw public page SHA61b78a retained separately; source mismatch is proven,
+      not quota/auth inference.'
+  - command: Two-line raw and parsed source reversal plus17 focused Node checks
     outcome: passed
-    observed_at: '2026-12-09T13:14:59.057900+00:00'
-    notes: 17 existing methods pass at F1, covering complete profiles, source evidence, permissions, deployment
-      scheduling, PR denial and frozen rollback.
-  - command: Exact native R2 current-source eight Bash stages and complete consumer check
-    outcome: passed
-    observed_at: '2026-12-09T13:05:36.456149+00:00'
-    notes: F1 actual source/epoch, Journey256/Search no-capture PR path and cached reviewed runtimes; all33files
-      native-valid and strict consumer equality passes. All18routes have one contextual return and valid legacy
-      favicon. No hosted/current captures claimed.
-  - command: Separate exact reusable own-action metadata and provenance verifier
-    outcome: passed
-    observed_at: '2026-12-09T13:09:01.952188+00:00'
-    notes: Child exercised empty own-action ref with full immutable called R2 workflowref/repository/SHA; exact
-      checked-in metadata Bash and reusable provenance verifier pass. This is not a hosted or full reusable job
-      claim.
-  - command: Original e525 ordinary seed native compatibility
-    outcome: passed
-    observed_at: '2026-12-09T13:05:36.456149+00:00'
-    notes: Actual cached48242599497/2 pair remains at06:45:51Z/sourcee525, unchanged schema/profile/d5 lock and
-      original digests; exact native original-time re-normalization passes. No current snapshot or provider identity
-      is relabelled.
-  - command: Protected source and strict workflow/profile inversions
-    outcome: passed
-    observed_at: '2026-12-09T13:14:59.057900+00:00'
-    notes: 13 current owner scalars,2URL inputs and exact3nav entry names are the functional delta. Canonical portal/lists/favicon
-      and fixed555/cfa/969a rollback remain unchanged. YAML/Bash/links/strict continuity checked before handoff;
-      actionlint unavailable.
-  - command: Native Identity candidate preflight and preserved source facts
+    observed_at: '2026-12-09T13:24:02.400170+00:00'
+    notes: Exactly actions:read on existing intelligence-review/failure-evidence caller jobs; all367 other tracked
+      base files initially exact. No write scope, pin, condition, source, portal or frozen rollback change.
+  - command: Actual pull-request Pages startup observation
     outcome: limited
-    observed_at: '2026-12-09T13:14:59.057900+00:00'
-    notes: Existing464BSVG/e9dc and CC0 declaration are preserved. Native initializer prepares only an incomplete
-      separate candidate, listing actual source/rights/same-subject human decisions and reviewed brief missing.
-      No active root packet, human metadata or generated pack adopted.
-  - command: Actual current publisher, complete live output and browser journey
+    observed_at: '2026-12-09T13:24:02.400170+00:00'
+    notes: Root native read observed48311369221 on actualF0 in progress. GitHub accepted startup; whole result,
+      captures/artifacts and deployment are not claimed. A later PR source can cancel this earlier run.
+  - command: Earlier F1 native/consumer, nested metadata and old seed proof
+    outcome: limited
+    observed_at: '2026-12-09T13:05:36.456149+00:00'
+    notes: Native33files/18returns and exact consumer guard passed atF1; separate nested metadata13:09 and olde525/06:45:51Z
+      seed proof keep their original clocks. Not rerun or retimed; local metadata checks do not establish GitHub
+      permission acceptance.
+  - command: Strict continuity a725 formats/negatives, source/YAML/Bash and links
+    outcome: passed
+    observed_at: '2026-12-09T13:24:02.400170+00:00'
+    notes: Real date-time/URI and three negative controls, twelve headings, budgets and links checked before handoff;
+      actionlint unavailable. Known draftPR237 linked, containing revision null.
+  - command: Permission-corrected automatic main-push whole publication
     outcome: not-run
-    observed_at: '2026-12-09T13:14:59.057900+00:00'
-    notes: Root owns all provider writes. Actual captured rebuilds, whole producer, seed ZIP identity, canonical18routes
-      and org-to-Akashic-to-Work/Compare-to-org remain next gates; parent235 stays open.
+    observed_at: '2026-12-09T13:24:02.400170+00:00'
+    notes: Root owns merge/provider writes. Actual nested/direct capture, duplicate build, snapshot ZIP/native provenance,
+      whole producer and canonical live18routes remain necessary.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -168,56 +159,56 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# Akashic native organization-return adoption
+# Akashic reusable-workflow read-permission correction
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, actual provider/source facts and canonical inputs outrank this handoff. Markdown lists and portal source stay canonical. Relay generates bounded read-only evidence; Akashic owns the sole Pages publisher and its frozen recovery contract.
+User/runtime, scoped instructions, actual provider annotations and canonical inputs outrank this checkpoint. Relay remains a read-only builder; Akashic owns the sole Pages publisher and frozen recovery. No new approval or deployment authority is introduced.
 
 ## Resume protocol
 
-Read the current publisher/profile, source/publication guides and235 carry-forward facts. Verify current main and draftPR236 before execution. Preserve local untracked caches and original source/provider clocks. No checkpoint grants publication or human creative approval.
+Read the two reusable callers, actual startup correction proof and current navigation/source guides. Distinguish the original failed main run, later PR startup acceptance and the next actual whole publisher. Preserve untracked caches and original native/source/provider clocks.
 
 ## Current objective and success conditions
 
-Restore one contextual organization return on all18native routes using reviewed R2 and strict declared asset entries. Keep the valid existing native favicon and all original source/duplicate/seed/provenance/rollback gates. Full Identity pack approval remains separate.
+Add only the selected R2 workflow's required actions-read allowance to its two existing contents-read callers. Preserve all native source/navigation, scheduling, retention, provenance, manual and frozen rollback contracts. Qualify whole publication separately after root merge.
 
 ## State snapshot
 
-Actual base main is `e525fcecf81fdc661f862631cb34ba4bc819951a`; public functional `08e6fc0b0dc7a1fc16446f2d4900452bd4302a38` is on draftPR236. Exact local current-source R2 build/consumer validation passes, including33files and18returns. No new hosted producer or live acceptance is claimed here. Earlier fleet/map e525 evidence stays frozen at its original11:16:04Z evaluation.
+Actual main `ffc841f1311471e991fed5b7af9bd47de39c05fd` produced startup_failure48310709869/1. Provider annotations identify nested snapshot jobs requesting actions:read while only actions:none is allowed. No job, artifact or deployment occurred. Public source `0f6a3b936467caaa72a0951d7ac17ba0b423f3aa` is on draftPR237; root observed its PR Pages48311369221 in progress, proving parser acceptance only.
 
 ## Completed and material changes
 
-All13current role bindings select `f186bc170b6858a26f8542a0afd246d18aad9414`; both deterministic builds explicitly select `https://egohygiene.github.io/.github/intelligence/`. Current entry equality includes exactly organization-navigation.css/js/json. No missing Identity compiler/model paths are selected, and no guard is loosened. The canonical/custom-domain and fallback routes, sole deployer, read-only PRs, duplicate proof, same-run captures and ordinary seed remain intact. Fixed rollback555/cfa/969a remains exact.
+One actions:read line is added under intelligence-review and one under the controlled failure-evidence caller. GitHub validates the complete called workflow permission allowance before site-mode conditions. The selected R2 generate job still declares contents:read only; inactive artifact jobs gain no execution from this correction. No write permission or new source acquisition is added.
 
-The default reusable site uses its own R2 action source; inactive Relay-only seed/Compare pins do not determine Akashic output. Its full called-workflow provenance ref is separately qualified from the direct Pages action ref. Search Observatory49a803 and d5 normalization profile stay exact.
+All13current R2 owner bindings, both canonical organization URL inputs, strict CSS/JS/JSON entries and complete manifest/source guards remain exact. Portal/masterSVG/CC0, duplicate proof, same-run capture/seed, consumer provenance and fixed555/cfa/969a recovery remain unchanged.
 
 ## Validation and review evidence
 
-The [dated source proof](docs/evidence/akashic-intelligence-navigation-2026-12-09.json) separates17existing focused Node checks, exact8native Bash stages and the complete native/consumer validators from provider acceptance. Current F1 source/epoch renders all18contextual returns. Separate child metadata Bash/reusable provenance checks pass with empty own-action ref and immutable called R2 context; no full hosted nested job is claimed.
+The [compact correction proof](docs/evidence/akashic-reusable-permissions-2026-12-09.json) preserves the exact provider annotation and its original failed outcome. Independent raw/parsed two-line reversal restores both complete base workflows;17 focused Node tests pass. Earlier local native/F1 proof remains [separately dated](docs/evidence/akashic-intelligence-navigation-2026-12-09.json):33files/18returns, full consumer validation and old seed compatibility. No native rerun or source-clock substitution is claimed for this permission-only fix.
 
-The original cached e525/48242599497/2 seed is re-normalized at its original06:45:51Z clock with exact pair/profile/d5 lock. No source, timestamp or producer is retargeted. Portal/lists/favicon and frozen rollback bytes remain exact. Strict a725 continuity formats/negatives, twelve headings, budgets and links are checked before handoff; actionlint remains unavailable.
+The prior nested-metadata check covered source identity, not GitHub's workflow permission parser. Actual PR startup acceptance is limited evidence; the next main producer must pass all actual jobs. Strict a725 schema/formats, three negatives, twelve headings, budgets, YAML/Bash, local links and whitespace are checked before handoff; actionlint remains unavailable.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The full native Identity pack is still blocked by absent actual same-subject human source/usage decision, reviewer/time/evidence and rights/public-usage review. Existing publication and CC0 do not become invented creative approval. Roadmap197, ADR117, broader CI/curation and parent acceptance remain separate. New R2 captures or later deployment may fail existing guards; local success is no hosted guarantee.
+The new main-push whole producer, real captures/artifacts, deployment and canonical return journey remain pending. Startup acceptance alone is insufficient. Full native Identity remains blocked by actual same-subject human source/usage decision, reviewer/time/evidence and rights review; [235 facts](docs/work/235/README.md) introduce no inferred approval. Frozen organization map/fleet, Roadmap197, ADR117 and broader acceptance remain separately owned.
 
 ## Next dependency-ready work
 
-Root reviews/merges navigation, then qualifies actual current capture, deterministic duplicate build, ordinary snapshot ZIP, whole publisher, canonical live bytes/18routes and org-to-Akashic-to-Work/Compare-to-org. Keep235 open for the separately reviewable Identity facts and later native pack. No additional organization fleet republish or clock rewrite follows this consumer UI update.
+Root reviews/merges237 and qualifies the existing automatic new main-push run: nested review, current captures, deterministic duplicate build, exact ordinary seed, composition/receipt, whole run and all canonical routes/return navigation. Preserve any failure before choosing further work; this source adds no retry or dispatch.
 
 ## Parallel changes and reconciliation
 
-The organization hub is already independently published; its frozen fleet/map and original source clocks remain unchanged. Relay153/Pace13 retain broader fleet acceptance. Root alone owns source pushes/PR/merge/provider writes; peers review exact source and native contracts. Original source/rollback evidence and all current scheduling predicates remain preserved.
+The navigation change is merged but its first publisher never started; the old served site is not relabelled. Peers independently verified the actual annotation and minimum permission closure. Root owns provider writes and source publication. All earlier dated native evidence and unchanged organization fleet/map clocks remain intact;235 stays open for the native Identity review gate.
 
 ## Privacy and redaction
 
-Only public source IDs, digests, source/rights facts, counts and clocks enter docs. Raw captures, operational local paths, tokens, signed URLs, actor payloads and private conversation stay absent. No human reviewer, date or approved state is manufactured. The source master remains the original Akashic SVG.
+Only the public annotation, source IDs, digests, finite states and clocks enter docs. Raw provider HTML, tokens, signed URLs, local paths, captures and private conversation stay absent. Neither runtime success nor an agent-authored issue supplies missing human approval facts.
 
 ## Handoff update protocol
 
-Refresh after actual provider evidence with separate original/current clocks and source identities. Validate strict schema/formats/negative controls, twelve headings, budgets and local links. Containing revision stays null; actual public functional source and known draftPR are linked without claiming the candidate merged.
+Refresh after actual provider outcomes with original and new source/event clocks separate. Do not promote startup/PR in-progress to whole publication or live acceptance. Validate strict formats/negatives, twelve headings, budgets and links. Containing revision remains null; known public functional source and draftPR are linked honestly.
 
 ## Compaction and supersession
 
-Git and dated records retain prior phases. ADR not required: routine existing-native navigation/owner adoption within the same publisher; no new policy, source domain, normalizer, registry, release, deployer or lifecycle disposition. A deployed return link does not complete the remaining Identity approval gate.
+Git and immutable records preserve prior phases. ADR not required: minimum existing read-only caller allowance required by a proven GitHub annotation; no new policy, schema, domain, normalizer, deployer or human disposition. Parent acceptance remains open.
