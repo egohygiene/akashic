@@ -7,27 +7,28 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-09T13:24:02.400170+00:00'
+  updated_at: '2026-12-09T13:45:32.772177+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Correct the provider-proven reusable-workflow read-permission startup rejection without changing native
-    navigation, source behavior or deployment gates.
+  purpose: Adopt the reviewed immutable nested-provenance repair coherently after two preserved actual failures,
+    then qualify the real current-head publisher and contextual organization navigation.
   includes:
-  - Exactly actions:read on each of the existing read-only review and controlled-failure reusable callers; no write
-    permission or workflow owner change.
-  - Actual startup annotation, independent two-line inversions and17 focused checks; original native/seed proof
-    keeps its source and clock.
-  - Actual PR parser acceptance is separate from pending whole main-push publisher/live acceptance.
+  - Exactly13current owner scalars select merged Relay a941; both actions-read allowances, both organization URL
+    inputs and strict three-file navigation profile remain intact.
+  - Actual startup rejection and later PR RIW-005 immutable-ref mismatch are preserved; branch head and represented
+    synthetic merge remain distinct.
+  - Actual successor PR nested generation succeeded at its own observation; whole PR, main publication and live
+    acceptance remain separate.
   excludes: &id001
-  - Run48310709869/1 remains startup_failure with no job/deployment/artifact; it is not repaired or promoted by
-    a later source change.
-  - No new provider capture, successful whole publisher, ordinary artifact or live return journey is claimed; actual
-    PR in-progress only proves startup acceptance.
-  - Full native Identity pack still needs actual human source/rights/usage facts; no approval, reviewer or date
-    is invented. Frozen fleet/map and broader parents remain separate.
+  - No actual whole current-head publisher, retained native site or live return journey is inferred from local checks
+    or nested-job success alone.
+  - Old R2/F1 native and original e525 seed evidence stay byte-exact and dated; no offline native rerun, fabricated
+    snapshot or source/clock retarget.
+  - Full native Identity pack still needs actual human source/rights/usage facts. Frozen fleet/map, broader CI/curation
+    and parent acceptance remain separately owned.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -49,30 +50,33 @@ scope:
   - docs/work/235/README.md
   - docs/evidence/akashic-intelligence-navigation-2026-12-09.json
   - docs/evidence/akashic-reusable-permissions-2026-12-09.json
+  - docs/evidence/akashic-native-owner-successor-2026-12-09.json
 work:
-  objective: Let the existing automatic publisher start under the selected R2 read-only reusable contract, then
-    qualify actual whole producer and contextual navigation without retiming prior evidence.
+  objective: Finish the permission-corrected consumer with all13roles on the reviewed immutable native owner, then
+    qualify actual nested/direct publisher and canonical contextual return routes.
   success_conditions:
-  - Only one actions:read line per existing reusable caller changes; exact raw/parsed reversal restores the prior
-    complete workflows.
-  - All13R2 pins, three navigation payload entries, source/duplicate/seed/provenance/manual/rollback gates and portal
-    remain exact.
-  - 17 focused checks pass and the provider accepts PR startup; whole main-push capture/artifact/deployment/live
-    remain separate actual gates.
-  - Prior F1 native/seed evidence remains dated and missing human Identity facts remain explicit.
+  - All13inverse scalars restore the three complete preceding operational files; read grants, navigation assets,
+    source/retention and rollback guards remain exact.
+  - The new literal generator ref is only the exact immutable selected called SHA with matching closed owner/commit/true-bool
+    fields; existing full-ref semantics remain unchanged.
+  - 17focused checks pass; actual successor nested job is successful, while final-current-head whole runs and live
+    acceptance remain explicitly pending.
+  - Both original failures, the PR represented merge and all previous native/provider clocks remain unchanged; no
+    human approval is invented.
   active_issue:
     provider: github
     id: egohygiene/akashic#235
     url: https://github.com/egohygiene/akashic/issues/235
   next:
     kind: action
-    id: qualify-permission-corrected-publisher
-    description: Root reviews/merges PR237 and observes its existing automatic new main-push publisher. Qualify
-      actual capture, duplicate native build, ordinary artifact, whole run and canonical return journey; no retry
-      or extra workflow is added.
+    id: qualify-successor-owner-current-publisher
+    description: Root reviews current-head PR237, checks actual current/rollback jobs and merges through normal
+      review. Qualify the automatic main-push nested/direct captures, duplicate build, exact ordinary seed, whole
+      publisher and canonical return journey.
     readiness: ready
     references:
     - https://github.com/egohygiene/akashic/pull/237
+    - https://github.com/egohygiene/relay/pull/212
     - https://github.com/egohygiene/akashic/issues/235
     depends_on: []
 state:
@@ -90,13 +94,13 @@ state:
     handoff_state: ready-for-review
   live:
     status: partial
-    observed_at: '2026-12-09T13:24:02.400170+00:00'
+    observed_at: '2026-12-09T13:42:10Z'
     default_branch_revision: ffc841f1311471e991fed5b7af9bd47de39c05fd
     issue_state: open
-    pull_request_state: draft
-    notes: Actual mainffc841 startup48310709869/1 was rejected for nested actions-read versus caller actions-none,
-      before jobs/artifacts/deployment. Root published F0=0f6a/draftPR237 and observed PR Pages48311369221 in progress.
-      That proves parser acceptance only; no new live/current artifact is inferred.
+    pull_request_state: open
+    notes: Root published actual functional1b850 onPR237 and merged Relay212 asactuala941. At13:42:10 actual PR48315003152/1
+      nested job148341931590 succeeded, inactive4modes skipped and current/rollback jobs queued. Whole PR/main publication
+      not established; both older failed attempts retain their original states.
   parallel_changes:
   - provider: github
     id: egohygiene/relay#153
@@ -109,41 +113,48 @@ state:
     url: https://github.com/egohygiene/akashic/issues/197
 review:
   status: partial
-  reviewed_at: '2026-12-09T13:24:02.400170+00:00'
+  reviewed_at: '2026-12-09T13:45:32.772177+00:00'
   reviewed_by: Codex
   evidence:
-  - command: Actual provider startup annotation and exact old/current permission closure
+  - command: Actual startup and hosted R2 provenance failures
     outcome: failed
-    observed_at: '2026-12-09T13:19:38.507774+00:00'
-    notes: '48310709869/1 sourceffc841: snapshot_seed and snapshot_compare request actions:read but caller permits
-      none. No jobs/artifacts/deployment. Raw public page SHA61b78a retained separately; source mismatch is proven,
-      not quota/auth inference.'
-  - command: Two-line raw and parsed source reversal plus17 focused Node checks
+    observed_at: '2026-12-09T13:31:25.233514+00:00'
+    notes: First483107 mainffc failed startup for missing actions-read. Later483119 PRhead9afc represented merge910f,
+      generated natively but wrapper rejected literal R2 ref with RIW-005 at13:25:44.534Z. Both retained, no consumer
+      build/deployment success.
+  - command: Reviewed Relay212 immutable representation repair
     outcome: passed
-    observed_at: '2026-12-09T13:24:02.400170+00:00'
-    notes: Exactly actions:read on existing intelligence-review/failure-evidence caller jobs; all367 other tracked
-      base files initially exact. No write scope, pin, condition, source, portal or frozen rollback change.
-  - command: Actual pull-request Pages startup observation
-    outcome: limited
-    observed_at: '2026-12-09T13:24:02.400170+00:00'
-    notes: Root native read observed48311369221 on actualF0 in progress. GitHub accepted startup; whole result,
-      captures/artifacts and deployment are not claimed. A later PR source can cancel this earlier run.
-  - command: Earlier F1 native/consumer, nested metadata and old seed proof
+    observed_at: '2026-12-09T13:39:15.930409+00:00'
+    notes: Actual mergeda941/tree9c648 equals reviewed6bea.26 independent cases preserve old full-ref behavior and
+      strictly admit only exact immutable SHA alias; all native actions/models/collectors/runtimes unchanged. Actual
+      source/runtime acceptance is separate.
+  - command: Thirteen-scalar source inverse and17focused Node tests
+    outcome: passed
+    observed_at: '2026-12-09T13:45:32.772177+00:00'
+    notes: Public1b850 only13current role substitutions; all3whole operational files restore9afc after inverse.
+      Two read grants/2URLports/3navassets/portal/fixedrollback/d5/49 remain exact. No native rerun or old proof
+      rewrite.
+  - command: Actual successor-owner PR nested generation
+    outcome: passed
+    observed_at: '2026-12-09T13:42:10Z'
+    notes: 48315003152/1 head1b850 job148341931590 succeeded;4inactive mode jobs skipped, current/rollback queued.
+      Hosted nested acceptance only. Whole PR, final-doc head, main producer and live site remain unqualified; newer
+      source may cancel this earlier PR run.
+  - command: Earlier native/current-profile and original seed proof
     outcome: limited
     observed_at: '2026-12-09T13:05:36.456149+00:00'
-    notes: Native33files/18returns and exact consumer guard passed atF1; separate nested metadata13:09 and olde525/06:45:51Z
-      seed proof keep their original clocks. Not rerun or retimed; local metadata checks do not establish GitHub
-      permission acceptance.
-  - command: Strict continuity a725 formats/negatives, source/YAML/Bash and links
+    notes: Prior F1/R2 native33files/18returns and strict consumer proof, separate empty-action metadata and e525/06:45:51Z
+      seed compatibility remain unchanged and dated. No R3offline build or retimed data claimed.
+  - command: Strict a725 formats/negative controls, source/YAML/Bash and links
     outcome: passed
-    observed_at: '2026-12-09T13:24:02.400170+00:00'
-    notes: Real date-time/URI and three negative controls, twelve headings, budgets and links checked before handoff;
-      actionlint unavailable. Known draftPR237 linked, containing revision null.
-  - command: Permission-corrected automatic main-push whole publication
+    observed_at: '2026-12-09T13:45:32.772177+00:00'
+    notes: Actual date-time/URI formats,3negatives,12headings,budgets and links checked before handoff. Functional
+      files exact public1b850; actionlint unavailable; containing revision null.
+  - command: New current-head whole publisher and canonical browser journey
     outcome: not-run
-    observed_at: '2026-12-09T13:24:02.400170+00:00'
-    notes: Root owns merge/provider writes. Actual nested/direct capture, duplicate build, snapshot ZIP/native provenance,
-      whole producer and canonical live18routes remain necessary.
+    observed_at: '2026-12-09T13:45:32.772177+00:00'
+    notes: Root owns provider writes/merge. Actual source captures, duplicate current build, frozen rollback result,
+      ordinary ZIP identity, whole main run and served native payload/18returns are the next acceptance gates.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -159,56 +170,56 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# Akashic reusable-workflow read-permission correction
+# Akashic reviewed immutable native owner successor
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, actual provider annotations and canonical inputs outrank this checkpoint. Relay remains a read-only builder; Akashic owns the sole Pages publisher and frozen recovery. No new approval or deployment authority is introduced.
+User/runtime, scoped instructions, actual provider outcomes and canonical source outrank this handoff. Relay builds bounded evidence; Akashic owns the sole Pages publisher and frozen recovery. Human Identity source/rights decisions remain separate.
 
 ## Resume protocol
 
-Read the two reusable callers, actual startup correction proof and current navigation/source guides. Distinguish the original failed main run, later PR startup acceptance and the next actual whole publisher. Preserve untracked caches and original native/source/provider clocks.
+Read the current owner bindings, startup/provenance correction proofs and235 review facts. Verify actual current PR/source and whole producer before publication claims. Preserve local caches, original failures and original source/provider clocks.
 
 ## Current objective and success conditions
 
-Add only the selected R2 workflow's required actions-read allowance to its two existing contents-read callers. Preserve all native source/navigation, scheduling, retention, provenance, manual and frozen rollback contracts. Qualify whole publication separately after root merge.
+Adopt actual merged `a9417ae087f6ff179342c86d34022ed074d4e3de` coherently across all13current roles after the proven hosted immutable-ref representation mismatch. Preserve both read-only grants, both organization URL inputs, exact CSS/JS/JSON profile and every existing source/retention/provenance/rollback gate.
 
 ## State snapshot
 
-Actual main `ffc841f1311471e991fed5b7af9bd47de39c05fd` produced startup_failure48310709869/1. Provider annotations identify nested snapshot jobs requesting actions:read while only actions:none is allowed. No job, artifact or deployment occurred. Public source `0f6a3b936467caaa72a0951d7ac17ba0b423f3aa` is on draftPR237; root observed its PR Pages48311369221 in progress, proving parser acceptance only.
+Main remains `ffc841f1311471e991fed5b7af9bd47de39c05fd`. First483107 failed before jobs for actions-read allowance; later PR483119 head9afc represented synthetic merge910f and failed wrapper RIW-005 after native generation. Public functional `1b85006826f122314f95be2066db5c543fcf0831` onPR237 selects reviewed a941. At13:42:10 its actual PR483150 nested job succeeded; current/rollback builds were queued. No whole or live acceptance is inferred.
 
 ## Completed and material changes
 
-One actions:read line is added under intelligence-review and one under the controlled failure-evidence caller. GitHub validates the complete called workflow permission allowance before site-mode conditions. The selected R2 generate job still declares contents:read only; inactive artifact jobs gain no execution from this correction. No write permission or new source acquisition is added.
+Exactly13current scalar owner bindings change; inverse restores complete9afc operational files. The successor wrapper admits literal selected SHA only for the exact immutable canonical called workflow pin, closed generator identity, matching owner/commit and true bool. Existing full-ref behavior remains unchanged. No metadata rewriting, mutable SHA alias, normalizer/source expansion, timeout or upload/deploy waiver is introduced.
 
-All13current R2 owner bindings, both canonical organization URL inputs, strict CSS/JS/JSON entries and complete manifest/source guards remain exact. Portal/masterSVG/CC0, duplicate proof, same-run capture/seed, consumer provenance and fixed555/cfa/969a recovery remain unchanged.
+Both read grants, all18navigation routes/three native assets, duplicate proof, same-run capture/seed, consumer baseline, portal/masterSVG/CC0 and fixed555/cfa/969a recovery remain exact. Search Observatory49/d5 is unchanged. The full native Identity pack remains an unmet separate gate; no missing compiler/model input is selected.
 
 ## Validation and review evidence
 
-The [compact correction proof](docs/evidence/akashic-reusable-permissions-2026-12-09.json) preserves the exact provider annotation and its original failed outcome. Independent raw/parsed two-line reversal restores both complete base workflows;17 focused Node tests pass. Earlier local native/F1 proof remains [separately dated](docs/evidence/akashic-intelligence-navigation-2026-12-09.json):33files/18returns, full consumer validation and old seed compatibility. No native rerun or source-clock substitution is claimed for this permission-only fix.
+The [successor proof](docs/evidence/akashic-native-owner-successor-2026-12-09.json) binds actual public1b850, mergedRelay212 and both real failed attempts.17focused Node methods and exact13-scalar inversions pass. Upstream26independent cases keep exact reference/owner/bool/dictionary boundaries. Actual successor PR nested job148341931590 is successful, while final-current-head PR and whole main publisher remain separate gates.
 
-The prior nested-metadata check covered source identity, not GitHub's workflow permission parser. Actual PR startup acceptance is limited evidence; the next main producer must pass all actual jobs. Strict a725 schema/formats, three negatives, twelve headings, budgets, YAML/Bash, local links and whitespace are checked before handoff; actionlint remains unavailable.
+Earlier [F1native/seed proof](docs/evidence/akashic-intelligence-navigation-2026-12-09.json) and [startup correction](docs/evidence/akashic-reusable-permissions-2026-12-09.json) keep their bytes and original clocks. No full native offline build or capture was rerun/retimed for this scalar adoption. Strict a725 formats/3negatives,12headings,budgets,source/YAML/Bash and links are checked before handoff; actionlint unavailable.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The new main-push whole producer, real captures/artifacts, deployment and canonical return journey remain pending. Startup acceptance alone is insufficient. Full native Identity remains blocked by actual same-subject human source/usage decision, reviewer/time/evidence and rights review; [235 facts](docs/work/235/README.md) introduce no inferred approval. Frozen organization map/fleet, Roadmap197, ADR117 and broader acceptance remain separately owned.
+Final-current-head PR jobs, actual main capture/duplicate build/ordinary seed/whole publication and live18route return journey remain pending. A successful nested job is not a completed publisher. Actual human source/rights/usage decision, reviewer/time/evidence and public selection remain missing for the Identity pack; [235facts](docs/work/235/README.md) infer no approval. Frozen organization fleet/map and broader Roadmap/ADR/quality acceptance remain separate.
 
 ## Next dependency-ready work
 
-Root reviews/merges237 and qualifies the existing automatic new main-push run: nested review, current captures, deterministic duplicate build, exact ordinary seed, composition/receipt, whole run and all canonical routes/return navigation. Preserve any failure before choosing further work; this source adds no retry or dispatch.
+Root reviews current-head PR237, qualifies actual current/rollback jobs and merges normally. Observe the new automatic main-push producer, acquire exact shared artifacts once, validate source/native/retention/consumer/live bindings, and recheck org-to-Akashic-to-Work/Compare-to-org. Preserve any failure before choosing subsequent work; no retry or new trigger follows this checkpoint.
 
 ## Parallel changes and reconciliation
 
-The navigation change is merged but its first publisher never started; the old served site is not relabelled. Peers independently verified the actual annotation and minimum permission closure. Root owns provider writes and source publication. All earlier dated native evidence and unchanged organization fleet/map clocks remain intact;235 stays open for the native Identity review gate.
+Relay212 is merged; its actual workflow verifier repairs representation only. Source updater, peer and metadata lane keep actual branch head and synthetic PR merge distinct. Root owns provider writes/merge and one downloader owns each artifact. Existing organization publication and its11:16:04 frozen model/map are not republished or retimed for this later consumer UI.
 
 ## Privacy and redaction
 
-Only the public annotation, source IDs, digests, finite states and clocks enter docs. Raw provider HTML, tokens, signed URLs, local paths, captures and private conversation stay absent. Neither runtime success nor an agent-authored issue supplies missing human approval facts.
+Only public source/provider IDs, closed failures, digests, counts and original clocks enter docs. Raw logs/HTML, tokens, signed URLs, local paths and private conversation are absent. No human approval/reviewer/date or eligible snapshot is manufactured.
 
 ## Handoff update protocol
 
-Refresh after actual provider outcomes with original and new source/event clocks separate. Do not promote startup/PR in-progress to whole publication or live acceptance. Validate strict formats/negatives, twelve headings, budgets and links. Containing revision remains null; known public functional source and draftPR are linked honestly.
+Refresh after actual provider evidence, retaining failed outcomes and original source/epoch boundaries. Keep nested success, full current-head PR, main producer, ordinary artifact and served site distinct. Validate strict formats/negatives, twelve headings, budgets and links; containing revision remains null and knownPR is linked honestly.
 
 ## Compaction and supersession
 
-Git and immutable records preserve prior phases. ADR not required: minimum existing read-only caller allowance required by a proven GitHub annotation; no new policy, schema, domain, normalizer, deployer or human disposition. Parent acceptance remains open.
+Git and immutable records preserve prior phases. ADR not required: coherent adoption of a reviewed existing provenance representation repair within the same publisher; no new policy, schema, source domain, normalizer, deployer or human disposition. Parent235 remains open for its remaining Identity gate.
