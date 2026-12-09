@@ -1,11 +1,11 @@
 # Public Repository Intelligence source feeds
 
-This checkpoint starts from Akashic main
-`62b3f192bde17e74f48b7843c478f308a4ceb2d3`, which merged Journey and attributed
-Search in #224. The reviewed immutable Relay source is
-`5de708368b42601e140c58f4ab8f305fe2dc5c82`. Every current generator, producer,
-provenance helper and consumer profile selects that same source. This does not select a release tag or
-establish consumer qualification.
+The current navigation candidate starts from Akashic main
+`e525fcecf81fdc661f862631cb34ba4bc819951a` and selects reviewed immutable Relay
+`f186bc170b6858a26f8542a0afd246d18aad9414` throughout its current producer,
+generators, provenance helpers and consumer profile. Earlier source-feed
+evidence retains its `5de708368b42601e140c58f4ab8f305fe2dc5c82` selection.
+No release tag or new hosted qualification is inferred from this alignment.
 
 Refs [Relay #146](https://github.com/egohygiene/relay/issues/146),
 [#148](https://github.com/egohygiene/relay/issues/148),
@@ -17,8 +17,8 @@ Refs [Relay #146](https://github.com/egohygiene/relay/issues/146),
 
 The existing current build job acquires bounded public issue/PR inventories,
 exact-commit check runs and published release metadata on `push` and
-`workflow_dispatch`. Relay verifies unauthenticated public repository identity
-before and after collection, verifies the selected Git/API source commit, and
+`workflow_dispatch`. Relay requires anonymous Git public-access fences and exact
+public repository metadata before and after collection, verifies the selected Git/API source commit, and
 packs the existing same-run/head/attempt JSON bundle. The consumer uploads that
 ordinary immutable artifact for seven days and passes its exact ID/digest and
 actual post-capture `as-of` unchanged into both deterministic generator calls.
@@ -36,9 +36,9 @@ inventory coverage domain. All nine existing coverage keys retain their owner
 semantics.
 
 The build job adds only `actions: read`, `issues: read`, `pull-requests: read`
-and `checks: read`. It passes the existing job token only to the bounded public
-issue/PR/check reader. Public visibility, release, tag and asset reads remain
-unauthenticated, excluding draft releases even when a token exists. Opted-in
+and `checks: read`. It passes the existing job token to bounded public
+repository metadata and issue/PR/check reads. Git access, release, tag and asset
+enumeration remain unauthenticated, excluding draft releases even when a token exists. Opted-in
 titles/check names remain bounded sanitized data. Bodies, comments, actor/app
 objects, labels, emails, credentials, signed links and logs are absent.
 
@@ -77,7 +77,7 @@ and an explicit retained baseline are separately supplied.
 
 After both current native builds and their duplicate proof pass, a successful
 same-run public capture upload with a nonempty artifact ID enables the existing
-Relay snapshot-retention action at the same immutable `5de7083` source. It uses
+Relay snapshot-retention action at the same immutable current R2 source. It uses
 the original source directory and capture `as-of`, the matching
 `search-attribution-v1` normalization profile, and `expected-baseline: none`.
 The ordinary thirty-day artifact contains exactly `projection.json`,

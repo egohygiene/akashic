@@ -1,0 +1,113 @@
+{
+  "record_type": "akashic-current-intelligence-navigation-source-review",
+  "observed_at": "2026-12-09T13:14:59.057900+00:00",
+  "scope": "Deployable organization-return navigation only; native Identity pack remains a separate unapproved-source gate. Local native/seed checks do not establish a new provider or live publication",
+  "issue": "https://github.com/egohygiene/akashic/issues/235",
+  "pull_request": "https://github.com/egohygiene/akashic/pull/236",
+  "consumer_base": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+  "public_functional_source": "08e6fc0b0dc7a1fc16446f2d4900452bd4302a38",
+  "public_source_url": "https://github.com/egohygiene/akashic/commit/08e6fc0b0dc7a1fc16446f2d4900452bd4302a38",
+  "selected_native_owner": "f186bc170b6858a26f8542a0afd246d18aad9414",
+  "current_owner_roles": 13,
+  "functional_change": {
+    "explicit_org_url": "https://egohygiene.github.io/.github/intelligence/",
+    "native_builds_selecting_it": 2,
+    "strict_added_entries": [
+      "organization-navigation.css",
+      "organization-navigation.js",
+      "organization-navigation.json"
+    ],
+    "native_identity_manifest_model_ports": "not supplied; no missing pack inputs or fallback waiver",
+    "full_workflow_inverse": "13 declared scalar owner substitutions plus two URL inputs reverse to the entire original workflow; complete scheduling, permissions, capture, duplicate, seed, provenance, rollback and live gates preserved",
+    "frozen_rollback": {
+      "owner": "55587de4ff322931d401e964f5af0716633dd675",
+      "source": "cfa0cb3a948cf57eac9503604c5d19fa42178b2b",
+      "site_digest": "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28",
+      "changed": false
+    }
+  },
+  "local_native_direct": {
+    "observed_at": "2026-12-09T13:05:36.456149+00:00",
+    "source": "08e6fc0b0dc7a1fc16446f2d4900452bd4302a38",
+    "owner": "f186bc170b6858a26f8542a0afd246d18aad9414",
+    "all_eight_native_Bash_stages": "passed; selected action bytes exact R2",
+    "source_mode": "supported no-capture PR Journey256/Search source path, with actual F1 source/epoch",
+    "source_epoch": 1796821489,
+    "as_of": "2026-12-09T13:04:49Z",
+    "bundle_files": 33,
+    "complete_native_validator": "passed",
+    "complete_actual_consumer_checker": "passed",
+    "one_contextual_return_on_all_routes": 18,
+    "search_observatory_revision": "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2",
+    "runtime_lock_sha256": "d5c915f16d3ca6cbe8ab5899f586aeb2ffc3f11ec9b91cd57935f0b8015e4830",
+    "proof_sha256": "200a492ed4862343b240bf515ec65ea85087744c60f493b5c62674dd7d3744e1",
+    "provider_intake_or_new_capture": false
+  },
+  "separate_nested_review_context": {
+    "observed_at": "2026-12-09T13:09:01.952188+00:00",
+    "status": "exact first metadata Bash and exact reusable provenance verifier passed",
+    "own_action_ref": "empty for nested own-action fallback",
+    "called_workflow_ref": "egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414",
+    "called_workflow_repository": "egohygiene/relay",
+    "called_workflow_sha": "f186bc170b6858a26f8542a0afd246d18aad9414",
+    "default_site_resolution": "generate uses its called R2 own-action source; inactive Relay-only seed/Compare pins are not selected by Akashic",
+    "proof_sha256": "e5af02c795bea62b32e17768308d5678ffa9c59e6f96a664740682e20120b134",
+    "hosted_job_or_full_nested_workflow_claim": false
+  },
+  "old_seed_compatibility": {
+    "source_commit": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+    "run_id": 48242599497,
+    "run_attempt": 2,
+    "original_retained_at": "2026-12-09T06:45:51Z",
+    "profile": "search-attribution-v1",
+    "runtime_lock_sha256": "d5c915f16d3ca6cbe8ab5899f586aeb2ffc3f11ec9b91cd57935f0b8015e4830",
+    "original_pair_sha256": {
+      "projection.json": "30820dab48126ffbd5c619bf0071182c5b639e1f26b706d5f457c1859d6d3033",
+      "snapshot.json": "93a61b5089aa732509e7c46a791884f10f6f51fb6b8d710835ca2c5a44ad50f7",
+      "snapshot-bundle.json": "b3b937250e0aaf66c220e933c07d2ca889e381be0e448f28e9f97ded3b1df540"
+    },
+    "native_original_time_renormalization": "passed",
+    "relabelled_or_retimed": false
+  },
+  "focused_checks": {
+    "existing_node_publication_and_workflow_methods": 17,
+    "status": "passed against F1",
+    "protected_source": "portal, canonical lists, root favicon, fixed rollback inputs and existing unrelated evidence unchanged",
+    "workflow_source": "duplicate-free YAML, exact inversions and Bash syntax checked before final handoff",
+    "actionlint": "unavailable; not claimed"
+  },
+  "identity_carryforward": {
+    "source_path": "site/assets/favicon.svg",
+    "source_commit": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+    "introduced_at_commit": "be9faa46283522eccfb9e23e7b539d900501d20c",
+    "bytes": 464,
+    "sha256": "e9dc48ddd8882d87126b1753a2f0ab811790076e4616d40c717d8a1bef9627d3",
+    "rights_declaration": "CC0-1.0 in repository LICENSE; no separate Identity rights review inferred",
+    "native_candidate": {
+      "initializer_status": "incomplete",
+      "source_valid": true,
+      "missing": [
+        "actual source assets, rights and same-subject human decisions",
+        "reviewed brief"
+      ],
+      "report_sha256": "93bc01c035459aa6a91b569f95ce09eb46adec0e00dd847dc2c30cb403747714",
+      "active_canonical_source_or_generated_pack": false
+    },
+    "missing_facts": [
+      "actual same-subject source/usage decision",
+      "actual reviewer, review time and resolvable evidence",
+      "actual rights review and approved/public native usage selection"
+    ],
+    "review_facts_path": "docs/work/235/README.md",
+    "new_human_approval_or_creative_claim": false,
+    "possible_later_variants": "seven native core/web/PWA images from the original mark; no invented wordmark"
+  },
+  "historical_fleet": "Original as-of11:16:04 fleet and publication map retain e525 and their original clocks; this later UI adoption neither retimes nor republishes them",
+  "pending": [
+    "actual current capture, deterministic duplicate build and whole publisher success",
+    "same-run ordinary seed/artifact admission and canonical live33-file/18-route checks",
+    "actual org-to-Akashic-to-Work/Compare-to-org browser journey",
+    "human source/rights/usage facts before a separately admitted native Identity pack"
+  ],
+  "decision_impact": "ADR not required: routine adoption of existing native navigation and immutable owner within the same publisher; no new policy, source domain, deployer, authority or lifecycle disposition"
+}

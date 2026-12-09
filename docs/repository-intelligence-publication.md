@@ -8,16 +8,42 @@ Akashic owns the composition and deployment of its GitHub Pages site. Relay is a
 
 Akashic has file/directory prefix siblings such as `i18n.js` with `i18n/` and `search-lab.js` with `search/`. After Relay captures the baseline, the consumer workflow canonically sorts only the baseline's file records by their public relative paths. This semantics-preserving compatibility step satisfies Relay v1.6's closed verifier ordering without changing captured bytes, digests, routes, or deployed content.
 
-The current workflow selects the reviewed immutable Relay source
-`5de708368b42601e140c58f4ab8f305fe2dc5c82`. This continuation starts from Akashic main
-`62b3f192bde17e74f48b7843c478f308a4ceb2d3`, which merged Journey/Search in
-[Akashic #224](https://github.com/egohygiene/akashic/pull/224). The
+The current candidate selects reviewed immutable Relay
+`f186bc170b6858a26f8542a0afd246d18aad9414` from Akashic base
+`e525fcecf81fdc661f862631cb34ba4bc819951a`. The earlier Journey/Search and public
+source checkpoint selected `5de708368b42601e140c58f4ab8f305fe2dc5c82`. The
 [public-source handoff](repository-intelligence-sources.md) adds bounded
 Work/Health/Releases captures and declared Dependencies on current push/manual
 builds. Read-only review, controlled failure, current composition and provenance
 verification retain that same selected Relay source; frozen recovery keeps its
 separate v1.3 pin. This is an implementation candidate without deployment or
-acceptance proof.
+acceptance proof for this new source.
+
+## Organization-return adoption — 2026-12-09
+
+The [reviewed functional source](https://github.com/egohygiene/akashic/commit/08e6fc0b0dc7a1fc16446f2d4900452bd4302a38)
+aligns all thirteen current owner bindings and explicitly supplies
+`https://egohygiene.github.io/.github/intelligence/` to both deterministic native
+builds. Each of the eighteen published Intelligence routes receives one
+repository/view-bound organization return. The complete current-entry check
+admits exactly the native navigation CSS, JavaScript and JSON; its strict
+equality and all existing manifest/source checks remain enabled.
+
+Local exact R2 native generation, closed bundle validation and the actual
+consumer checker pass on all 33 output files. The separate reusable review path
+uses R2's own actions in default site mode; its called-workflow metadata has
+its own provenance contract. The [dated proof](evidence/akashic-intelligence-navigation-2026-12-09.json)
+separates those local checks from pending actual capture, whole publisher and
+canonical live acceptance. Frozen rollback inputs and the existing portal are
+unchanged. The earlier frozen organization fleet/map keeps its original source
+and evaluation clock; this consumer update does not retime it.
+
+The existing native favicon remains selected. A full Identity pack is a
+separate unmet gate in [#235](https://github.com/egohygiene/akashic/issues/235):
+the existing pink infinity SVG and repository CC0 declaration are documented in
+the [carry-forward facts](work/235/README.md), but the required same-subject human
+source/usage decision, reviewer, review time and rights review are absent.
+No missing compiler/model inputs or inferred approval are supplied to Pages.
 
 Pull requests run with read-only repository and Pages access. They build and validate the complete composed site and retain `akashic-composed-site-<revision>-<attempt>` plus `akashic-composition-evidence-<revision>-<attempt>` for 30 days. The deploy and live-verification jobs are structurally excluded from pull requests, including untrusted forks.
 
