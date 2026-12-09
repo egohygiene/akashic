@@ -81,6 +81,13 @@ nested acceptance, not whole PR, main publication or live acceptance. The
 [successor source proof](evidence/akashic-native-owner-successor-2026-12-09.json)
 keeps both original failures and prior native/seed clocks unchanged.
 
+Later in that same PR run, frozen rollback succeeded but the direct current
+build failed before rendering with `Source build: acquisition: denied` (exit 2).
+Its branch head was `1b850068`; the represented PR merge was `32122caf`. The
+acquisition subcause remains unknown. Nested success does not erase this failed
+whole PR. The necessary final-source run must pass the unchanged acquirer; any
+later success does not diagnose or relabel this original failure.
+
 Pull requests run with read-only repository and Pages access. They build and validate the complete composed site and retain `akashic-composed-site-<revision>-<attempt>` plus `akashic-composition-evidence-<revision>-<attempt>` for 30 days. The deploy and live-verification jobs are structurally excluded from pull requests, including untrusted forks.
 
 Pushes to `main` and manual `current` rebuilds use Akashic's existing `actions/deploy-pages` job. That privileged job contains only the pinned official deployment action and holds only `pages: write` and `id-token: write`. A subsequent job with read-only contents and Actions permissions downloads the exact provenance handoff produced in the same workflow run, records the separate receipt against the Pages action's reported public URL when available, and reasserts both results. Relay therefore never executes with Pages or OpenID Connect write authority.

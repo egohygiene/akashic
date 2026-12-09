@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-09T13:45:32.772177+00:00'
+  updated_at: '2026-12-09T13:49:35.676749+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -20,9 +20,11 @@ scope:
     inputs and strict three-file navigation profile remain intact.
   - Actual startup rejection and later PR RIW-005 immutable-ref mismatch are preserved; branch head and represented
     synthetic merge remain distinct.
-  - Actual successor PR nested generation succeeded at its own observation; whole PR, main publication and live
-    acceptance remain separate.
+  - Actual successor nested and frozen rollback jobs succeeded, but direct-current acquisition denied and the whole
+    PR failed; original subcause stays unknown.
   excludes: &id001
+  - 'Actual R3 PR48315003152 remains failed/ineligible: direct current acquisition denied before rendering; neither
+    PR-only nor quota/network/platform cause is established.'
   - No actual whole current-head publisher, retained native site or live return journey is inferred from local checks
     or nested-job success alone.
   - Old R2/F1 native and original e525 seed evidence stay byte-exact and dated; no offline native rerun, fabricated
@@ -70,9 +72,9 @@ work:
   next:
     kind: action
     id: qualify-successor-owner-current-publisher
-    description: Root reviews current-head PR237, checks actual current/rollback jobs and merges through normal
-      review. Qualify the automatic main-push nested/direct captures, duplicate build, exact ordinary seed, whole
-      publisher and canonical return journey.
+    description: Root publishes the necessary truthful final source and qualifies its NEW actual current-head PR
+      using the unchanged acquirer. Only then consider normal merge and actual main publication; a later success
+      does not diagnose the original failure. Repeated failure requires bounded diagnostics, never a guard waiver.
     readiness: ready
     references:
     - https://github.com/egohygiene/akashic/pull/237
@@ -94,13 +96,13 @@ state:
     handoff_state: ready-for-review
   live:
     status: partial
-    observed_at: '2026-12-09T13:42:10Z'
+    observed_at: '2026-12-09T13:49:35.676749+00:00'
     default_branch_revision: ffc841f1311471e991fed5b7af9bd47de39c05fd
     issue_state: open
     pull_request_state: open
-    notes: Root published actual functional1b850 onPR237 and merged Relay212 asactuala941. At13:42:10 actual PR48315003152/1
-      nested job148341931590 succeeded, inactive4modes skipped and current/rollback jobs queued. Whole PR/main publication
-      not established; both older failed attempts retain their original states.
+    notes: 'Actual PR48315003152 head1b850 represented merge32122: nested and rollback success, current job148342704842
+      failure at acquisition before rendering, whole PR failure. No acquirer subcause established. Final necessary
+      docs/source will get a NEW actual PR gate; no current main/live success inferred.'
   parallel_changes:
   - provider: github
     id: egohygiene/relay#153
@@ -113,7 +115,7 @@ state:
     url: https://github.com/egohygiene/akashic/issues/197
 review:
   status: partial
-  reviewed_at: '2026-12-09T13:45:32.772177+00:00'
+  reviewed_at: '2026-12-09T13:49:35.676749+00:00'
   reviewed_by: Codex
   evidence:
   - command: Actual startup and hosted R2 provenance failures
@@ -140,6 +142,12 @@ review:
     notes: 48315003152/1 head1b850 job148341931590 succeeded;4inactive mode jobs skipped, current/rollback queued.
       Hosted nested acceptance only. Whole PR, final-doc head, main producer and live site remain unqualified; newer
       source may cancel this earlier PR run.
+  - command: Actual same-PR direct current acquisition denial
+    outcome: failed
+    observed_at: '2026-12-09T13:42:31.9848975Z'
+    notes: '483150/1 head1b850 versus represented merge32122: current job148342704842 step12 exits2 Source build
+      acquisition denied; no rendering/artifact. Nested job and rollback succeeded separately. Subcause unknown;
+      no PR-only/quota/network/platform claim or acquirer mutation.'
   - command: Earlier native/current-profile and original seed proof
     outcome: limited
     observed_at: '2026-12-09T13:05:36.456149+00:00'
@@ -186,7 +194,7 @@ Adopt actual merged `a9417ae087f6ff179342c86d34022ed074d4e3de` coherently across
 
 ## State snapshot
 
-Main remains `ffc841f1311471e991fed5b7af9bd47de39c05fd`. First483107 failed before jobs for actions-read allowance; later PR483119 head9afc represented synthetic merge910f and failed wrapper RIW-005 after native generation. Public functional `1b85006826f122314f95be2066db5c543fcf0831` onPR237 selects reviewed a941. At13:42:10 its actual PR483150 nested job succeeded; current/rollback builds were queued. No whole or live acceptance is inferred.
+Main remains `ffc841f1311471e991fed5b7af9bd47de39c05fd`. First483107 failed before jobs for actions-read allowance; later PR483119 head9afc represented synthetic merge910f and failed wrapper RIW-005 after native generation. Public functional `1b85006826f122314f95be2066db5c543fcf0831` onPR237 selects reviewed a941. At13:42:10 its PR483150 nested job succeeded; later rollback passed but current job148342704842 denied acquisition before rendering, so the whole PR failed. Represented merge32122 stays distinct from branchhead1b850; subcause remains unknown. No whole or live acceptance is inferred.
 
 ## Completed and material changes
 
@@ -202,7 +210,7 @@ Earlier [F1native/seed proof](docs/evidence/akashic-intelligence-navigation-2026
 
 ## Blockers, risks, unknowns, and deferred work
 
-Final-current-head PR jobs, actual main capture/duplicate build/ordinary seed/whole publication and live18route return journey remain pending. A successful nested job is not a completed publisher. Actual human source/rights/usage decision, reviewer/time/evidence and public selection remain missing for the Identity pack; [235facts](docs/work/235/README.md) infer no approval. Frozen organization fleet/map and broader Roadmap/ADR/quality acceptance remain separate.
+The necessary new final-current-head PR must qualify the unchanged acquirer after the real R3 current-job acquisition failure. Its original subcause remains unknown; later success will not diagnose it. Actual main capture/duplicate build/ordinary seed/whole publication and live18route return journey remain pending. A successful nested job is not a completed publisher. Actual human source/rights/usage decision, reviewer/time/evidence and public selection remain missing for the Identity pack; [235facts](docs/work/235/README.md) infer no approval. Frozen organization fleet/map and broader Roadmap/ADR/quality acceptance remain separate.
 
 ## Next dependency-ready work
 
