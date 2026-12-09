@@ -222,6 +222,22 @@ jobs:
           [[ "${FIRST_MANIFEST_SHA256}" == "${SECOND_MANIFEST_SHA256}" ]]
           cmp "${RUNNER_TEMP}/build-manifest-one.json" "dist/intelligence/build-manifest.json"
 
+      - name: Retain current native snapshot for public fleet intake
+        id: fleet_snapshot
+        if: >-
+          steps.identity.outputs.deployment-mode == 'current' &&
+          (github.event_name == 'push' || github.event_name == 'workflow_dispatch') &&
+          steps.source_capture_upload.outcome == 'success' &&
+          steps.source_capture_upload.outputs.artifact-id != ''
+        # Seed only: ordinary source evidence, without composing a Compare page.
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@5de708368b42601e140c58f4ab8f305fe2dc5c82
+        with:
+          source-directory: "${{ github.workspace }}/.cache/repository-intelligence/sources"
+          as-of: "${{ steps.public_sources.outputs.as-of }}"
+          normalization-profile: search-attribution-v1
+          expected-baseline: "none"
+          retention-days: "30"
+
       - name: Generate fixed rollback Repository Intelligence bundle
         if: steps.identity.outputs.deployment-mode == 'rollback-v1.3'
         # egohygiene/relay repository-intelligence v1.3.0

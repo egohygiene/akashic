@@ -73,6 +73,27 @@ ready versus prerequisite `AKA-Q02` active. No canonical roadmap or human
 disposition is changed. Compare remains unselected until real compatible pairs
 and an explicit retained baseline are separately supplied.
 
+## Standalone fleet snapshot seed
+
+After both current native builds and their duplicate proof pass, a successful
+same-run public capture upload with a nonempty artifact ID enables the existing
+Relay snapshot-retention action at the same immutable `5de7083` source. It uses
+the original source directory and capture `as-of`, the matching
+`search-attribution-v1` normalization profile, and `expected-baseline: none`.
+The ordinary thirty-day artifact contains exactly `projection.json`,
+`snapshot.json`, and `snapshot-bundle.json` under
+`egohygiene.relay.snapshot-artifact-bundle/v1`; the operational receipt is a
+separate artifact. Invalid native source evidence fails admission.
+
+The action has no `intelligence-directory`, so seed retention does not compose
+a Compare page or change the deterministic site bundle. PR/no-capture and fixed
+rollback paths do not retain a seed. The existing publisher, permissions, pins,
+source/rollback guards, and source-domain selection remain unchanged. Fleet
+intake must subsequently verify the exact successful producer run/attempt,
+artifact identity and ZIP digest, original clocks, native lock and public
+catalog membership. Source wiring alone does not establish an observed fleet
+row or live Compare adoption.
+
 ## Review boundary
 
 Static YAML/JavaScript/shell parsing, source/receipt inspection and comparison
@@ -80,5 +101,6 @@ of the unchanged publication/rollback gates are this checkpoint's evidence.
 Tests, native acquisition/collection/builds, provider/artifact canaries, browser
 checks, actual deterministic equality, publication and recovery rehearsal remain
 deferred. The twenty-minute double-build budget is unqualified; no gate or
-timeout is weakened to make it appear accepted. The starting repository has no
-root `CONTINUITY.md`; this focused document records the implementation handoff.
+timeout is weakened to make it appear accepted. That original source-feed
+checkpoint had no root `CONTINUITY.md`; the current root handoff records this
+candidate's bounded seed-retention change and its actual validation.
