@@ -38,6 +38,7 @@ jobs:
     if: "${{ github.event_name != 'workflow_dispatch' || inputs.mode != 'rollback-v1.3' }}"
     permissions:
       contents: read
+      actions: read
     uses: egohygiene/relay/.github/workflows/repository-intelligence.yml@f186bc170b6858a26f8542a0afd246d18aad9414
     with:
       artifact-retention-days: 30
