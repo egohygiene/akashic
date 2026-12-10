@@ -1,11 +1,14 @@
 # Public Repository Intelligence source feeds
 
-The current navigation candidate starts from Akashic main
-`ffc841f1311471e991fed5b7af9bd47de39c05fd` and selects reviewed immutable Relay
+The Roadmap source proposal starts from Akashic main
+`2edfe9a051f916e383235af3129185e3850a36ee` and retains reviewed immutable Relay
 `a9417ae087f6ff179342c86d34022ed074d4e3de` throughout its current producer,
 generators, provenance helpers and consumer profile. Earlier source-feed
 evidence retains its `5de708368b42601e140c58f4ab8f305fe2dc5c82` selection.
-No release tag or new hosted qualification is inferred from this alignment.
+No release tag or new hosted qualification is inferred from this selection.
+The [Roadmap pilot](repository-intelligence-roadmap.md) and its
+[local proof](evidence/akashic-roadmap-197-2026-12-10.json) distinguish the
+reviewable declaration change from actual provider delivery.
 
 Refs [Relay #146](https://github.com/egohygiene/relay/issues/146),
 [#148](https://github.com/egohygiene/relay/issues/148),
@@ -42,8 +45,8 @@ enumeration remain unauthenticated, excluding draft releases even when a token e
 titles/check names remain bounded sanitized data. Bodies, comments, actor/app
 objects, labels, emails, credentials, signed links and logs are absent.
 
-The read-only reusable review job and PR current builds retain their selected
-Journey/Search-only source path. The existing frozen rollback source and
+The read-only reusable review job and PR current builds select canonical
+Roadmap plus Journey with attributed Search. The existing frozen rollback source and
 generator have no capture producer, new source flag or new source assertion.
 No event, job dependency, status guard, deployment authority, timeout, existing
 artifact retention, fixed digest or recovery ordering changes.
@@ -58,10 +61,10 @@ it changes no source collection or deployment behavior.
 
 The current consumer and live profile retain every previous Journey and
 attributed Search receipt assertion. Explicit captured builds additionally
-require exactly `dependencies,health,journey,releases,work`, the source-plan
+require exactly `dependencies,health,journey,releases,roadmap,work`, the source-plan
 digest, matching represented revision and evaluation time on each child source,
 native owner validation, the public catalog selection and declared dependency
-scope. No-capture builds still require exactly `journey`; they cannot silently
+scope. No-capture builds require exactly `journey,roadmap`; they cannot silently
 accept a partial new source selection. The current live publication profile
 requires the full captured selection, because actual current publication events
 are push/manual. The exact frozen recovery profile retains its separate bypass.
@@ -74,9 +77,13 @@ commits and supplied asset digests, without treating `target_commitish` as a
 released commit or inventing a digest. Work keeps issues and PRs distinct and
 infers no intent relationships, human acceptance or completion from a merge.
 
-Roadmap and ADR collection remain off. Akashic #197 continues to own `AKA-Q03`
-ready versus prerequisite `AKA-Q02` active. No canonical roadmap or human
-disposition is changed. Compare remains unselected until real compatible pairs
+Roadmap collection now reads the canonical Git object through the existing
+alpha.2 source adapter. Its exact source/time, owner runtime, native validation
+and roadmap-only collection coverage are mandatory in the consumer profile.
+Fresh collection does not renew stale intent or make incomplete conformance
+valid. The source proposal changes only `AKA-Q03` ready to blocked while its
+declared `AKA-Q02` prerequisite stays active; it does not resume #42 or infer
+acceptance from issue closure. ADR collection remains off. Compare remains unselected until real compatible pairs
 and an explicit retained baseline are separately supplied.
 
 ## Standalone fleet snapshot seed
@@ -100,7 +107,12 @@ artifact identity and ZIP digest, original clocks, native lock and public
 catalog membership. Source wiring alone does not establish an observed fleet
 row or live Compare adoption.
 
-## Review boundary
+## Earlier source-feed review boundary
+
+The following limits retain the earlier source-feed checkpoint. The bounded
+#197 local source/native/browser qualification is recorded separately in the
+linked proof; current provider delivery and recovery still require their actual
+outcomes.
 
 Static YAML/JavaScript/shell parsing, source/receipt inspection and comparison
 of the unchanged publication/rollback gates are this checkpoint's evidence.
