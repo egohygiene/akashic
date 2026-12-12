@@ -10,8 +10,12 @@ import {
   CURRENT_RELAY_REVISION,
   CURRENT_RELAY_VERSION,
   CURRENT_ROUTES,
+  CURRENT_ROADMAP_EGOLINT_SHA256,
+  CURRENT_ROADMAP_OWNERS,
+  CURRENT_ROADMAP_RUNTIME_LOCK_SHA256,
   CURRENT_SEARCH_OBSERVATORY_REVISION,
-  ROUTE_REGISTRY
+  ROUTE_REGISTRY,
+  validateCurrentSourcePlan
 } from "../scripts/lib/intelligence-publication-profile.mjs";
 
 const canonical = new URL("https://akashic.egohygiene.io/");
@@ -23,6 +27,10 @@ const digest = (bytes) => `sha256:${createHash("sha256").update(bytes).digest("h
 // Synthetic public source evidence for the current reviewed publisher profile.
 // Hash the actual served JSON bytes, rather than bypassing manifest admission.
 function publicationFixture(mutate = () => {}) {
+  const coverage = Object.fromEntries(["checks", "decisions", "deployments", "git", "history", "issues", "pull_requests", "releases", "roadmap"]
+    .map((domain) => [domain, domain === "roadmap"
+      ? { collection: "observed", freshness: "current", reason: "complete", observed_at: observedAt }
+      : { collection: "uncollected", freshness: "unknown", reason: "not_requested", observed_at: null }]));
   const sourceReceipt = (kind) => ({
     schema: kind === "releases" ? "egohygiene.relay.source-release-build/v1" : "egohygiene.relay.source-capture-build/v1",
     kind, admission: "fresh-captured-input", repository: "egohygiene/akashic",
@@ -39,12 +47,21 @@ function publicationFixture(mutate = () => {}) {
     source_collection: {
       schema: "egohygiene.relay.source-build/v1", repository: "egohygiene/akashic",
       source_commit: representedRevision, observed_at: observedAt, input_plan_sha256: "a".repeat(64),
-      coverage: { git: { collection: "observed" }, history: { collection: "partial" } },
+      coverage: { git: { collection: "observed" }, history: { collection: "partial" }, roadmap: { ...coverage.roadmap } },
       normalization_profile: { schema: "egohygiene.relay.search-normalization-profile/v1", profile: "search-attribution-v1",
         feature_kwargs: { search_attribution: true }, runtime: { pins: { sources: { observatory: {
           repository: "egohygiene/observatory", revision: CURRENT_SEARCH_OBSERVATORY_REVISION
         } } } } },
       domains: {
+        roadmap: {
+          repository: "egohygiene/akashic", source_commit: representedRevision, observed_at: observedAt,
+          roadmap_sha256: "d".repeat(64), projection_sha256: "e".repeat(64), snapshot_sha256: "f".repeat(64),
+          maximum_intent_age_days: 30, intent_freshness: "stale", reference_count: 10,
+          runtime: { lock_sha256: CURRENT_ROADMAP_RUNTIME_LOCK_SHA256, egolint_sha256: CURRENT_ROADMAP_EGOLINT_SHA256,
+            pins: { sources: Object.fromEntries(Object.entries(CURRENT_ROADMAP_OWNERS).map(([owner, revision]) => [owner, { revision }])) } },
+          validation: { hygiene: "valid", coverage: "valid", observatory: "normalized", egolint: "incomplete", diagnostics_truncated: false },
+          coverage
+        },
         journey: { schema: "egohygiene.relay.source-journey-build/v1", admission: "fresh-immutable-git",
           repository: "egohygiene/akashic", source_commit: representedRevision, observed_at: observedAt,
           inputs: { public_subjects: false }, scope: { provider_events: "uncollected", parent_topology: "unavailable",
@@ -129,6 +146,11 @@ test("publication verifier rejects omitted, overclaimed and unbound source evide
   for (const [label, mutate, expected] of [
     ["wrong represented source", ({ provenance }) => { provenance.consumer.source_commit = "2".repeat(40); }, /served provenance/],
     ["missing capture", ({ provenance }) => { delete provenance.source_collection.domains.health; }, /Journey and Search/],
+    ["missing roadmap", ({ provenance }) => { delete provenance.source_collection.domains.roadmap; }, /Roadmap, Journey/],
+    ["wrong roadmap source", ({ provenance }) => { provenance.source_collection.domains.roadmap.source_commit = "2".repeat(40); }, /canonical Roadmap/],
+    ["dropped roadmap coverage", ({ provenance }) => { delete provenance.source_collection.coverage.roadmap; }, /canonical Roadmap/],
+    ["invented roadmap provider inventory", ({ provenance }) => { provenance.source_collection.domains.roadmap.coverage.issues.collection = "observed"; }, /canonical Roadmap/],
+    ["unreviewed roadmap owner", ({ provenance }) => { provenance.source_collection.domains.roadmap.runtime.pins.sources.hygiene.revision = "3".repeat(40); }, /canonical Roadmap/],
     ["overclaimed health", ({ provenance }) => { provenance.source_collection.domains.health.inputs.scope = "complete"; }, /reviewed Work/],
     ["previous dependency catalog", ({ provenance }) => { provenance.source_collection.domains.dependencies.inputs.catalog_admission = { revision: "49639c1845cdfd08fbd5a768261a8b3cf515f80f", artifact_sha256: "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26" }; }, /reviewed owner scope/],
     ["wrong route registry", ({ routes }) => { routes.registry.source_commit = "3".repeat(40); }, /expected repository registry/],
@@ -137,6 +159,20 @@ test("publication verifier rejects omitted, overclaimed and unbound source evide
     const fixture = publicationFixture(mutate);
     await assert.rejects(verifyPublicationOnce(fixture.options, fixture.fetchImplementation), expected, label);
   }
+});
+
+test("no-capture review retains Roadmap and Journey without promoting stale intent or incomplete conformance", () => {
+  const fixture = publicationFixture();
+  const provenance = JSON.parse(fixture.documents.get("provenance.json"));
+  provenance.source_collection.domains = {
+    roadmap: provenance.source_collection.domains.roadmap,
+    journey: provenance.source_collection.domains.journey
+  };
+  assert.doesNotThrow(() => validateCurrentSourcePlan(provenance, representedRevision));
+  assert.equal(provenance.source_collection.domains.roadmap.intent_freshness, "stale");
+  assert.equal(provenance.source_collection.domains.roadmap.validation.egolint, "incomplete");
+  provenance.source_collection.domains.roadmap.validation.diagnostics_truncated = true;
+  assert.throws(() => validateCurrentSourcePlan(provenance, representedRevision), /canonical Roadmap/);
 });
 
 test("publication verifier rejects mutable or unreviewed publisher selections before fetching", async () => {

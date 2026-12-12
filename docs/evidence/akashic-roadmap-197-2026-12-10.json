@@ -1,0 +1,123 @@
+{
+  "record_type": "akashic-roadmap-197-local-source-and-native-qualification",
+  "observed_at": "2026-12-10T05:19:38.949528+00:00",
+  "issue": "https://github.com/egohygiene/akashic/issues/197",
+  "base_source": "2edfe9a051f916e383235af3129185e3850a36ee",
+  "source_proposal": "c4697bcb3d77be7e17e4193b5bd4c68acd650d25",
+  "functional_source": "55d7a0f021ac6701d00fb7ed170f75cb58d00d1c",
+  "generator": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+  "source_declaration": {
+    "only_step_state_change": "AKA-Q03 ready -> blocked",
+    "five_ids_outcomes_criteria_dependencies_issue_references": "preserved",
+    "other_step_states": "complete, active, planned, planned preserved",
+    "intent_clock": "2026-09-22",
+    "intent_freshness": "stale",
+    "provider_issue_states": "34-41 closed/completed;42 open and explicitly paused;19 open",
+    "approval_boundary": "Reviewable declaration proposal only; no new completion, research resume, human acceptance or ratification inferred.",
+    "canonical_route": "/intelligence/roadmap/",
+    "root_alias": "none added"
+  },
+  "baseline_denial": {
+    "source": "2edfe9a051f916e383235af3129185e3850a36ee",
+    "stage": "collection-validation-normalization",
+    "domain": "roadmap",
+    "diagnostic": "EGO-INTEL-ROADMAP-STATE-001: ready AKA-Q03 depends on incomplete AKA-Q02",
+    "outcome": "denied; no snapshot promoted"
+  },
+  "consumer_wiring": {
+    "collect_roadmap_calls": 3,
+    "exact_workflow_inverse_restores_base": true,
+    "pin_selection": "existing merged a941; roadmap/action/provenance/seed closure byte-equal to qualified05bf; future owner promotion separately owned",
+    "source_profile": "Roadmap+Journey for no-capture review;Dependencies+Health+Journey+Releases+Roadmap+Work for captured current publication",
+    "tests": {
+      "focused_node_methods": 18,
+      "outcome": "passed",
+      "new_negatives": [
+        "missing Roadmap",
+        "mixed source",
+        "dropped coverage",
+        "invented provider inventory",
+        "unreviewed runtime owner",
+        "truncated diagnostics"
+      ]
+    }
+  },
+  "native": {
+    "mode": "real checked-in composite Bash locally;8 selected stages per named clone;unselected artifact intake not simulated",
+    "represented_commit": "55d7a0f021ac6701d00fb7ed170f75cb58d00d1c",
+    "observed_at": "2026-12-10T05:11:39Z",
+    "source_epoch": "1796879443",
+    "roadmap_validation": {
+      "coverage": "valid",
+      "diagnostics_truncated": false,
+      "egolint": "incomplete",
+      "hygiene": "valid",
+      "observatory": "normalized"
+    },
+    "roadmap_runtime_lock_sha256": "44e9b34d5c2531c5c8c4cae83111146f4e812a0188bb665288e69af4bfdfdb6c",
+    "roadmap_sha256": "9400477bb1179ca96771d089c06f168ac17cd22936306f994703b4ef62d0a20b",
+    "normalization_profile": "search-attribution-v1",
+    "manifest_sha256": "sha256:0c94a22f9e6456189bb9dc4b26bacab02c46d2c3bd5f94cb57e3f95525ba2b50",
+    "bundle_digest": "sha256:adef8e6fdf0ec85d10ae691fc34e601b3716d7fc8bf960799fa73cfa4154d162",
+    "exact_duplicate_manifest_and_outputs": true,
+    "strict_consumer_check": "passed both outputs",
+    "generated_files": 32,
+    "native_routes": 18,
+    "portal_validation": "5406resources/37collections/147Atlas resources;build/check passed in both exact-source clones",
+    "non_clobber": {
+      "preserved_consumer_files": {
+        "digest": "sha256:3f2a25bc5f61f25a77fa208bac486c9eaefd3a14b6e8ba7c9b735715f437c64e",
+        "file_count": 72
+      },
+      "preserved_consumer_routes": [
+        "/",
+        "/ar/",
+        "/es/",
+        "/fr/",
+        "/pt-br/",
+        "/ru/"
+      ],
+      "required_routes_checked": 19,
+      "site_digest": "sha256:49e0cbe9a4d956a84d3e7322d9bbdd8f33efa6d6771c9d8991011b355b67d2f4"
+    }
+  },
+  "browser": {
+    "source": "55d7a0f021ac6701d00fb7ed170f75cb58d00d1c",
+    "layouts": [
+      "1440x1000 dark",
+      "390x844 light",
+      "390x844 no-JavaScript"
+    ],
+    "quest_count": 5,
+    "states": [
+      "complete",
+      "active",
+      "blocked",
+      "planned",
+      "planned"
+    ],
+    "source_links": "all canonical roadmap links bind exact functional commit;not falsely public-availability checked before push",
+    "keyboard": "native disclosure and quest permalink activation passed",
+    "url_state": "filter/reset/reload and Back across explicit URLs passed;filter edits intentionally replace history",
+    "overflow": "none",
+    "page_console_request_errors": [],
+    "organization_return": "correct repository/view=roadmap native href;cross-domain new-source return not falsely qualified locally"
+  },
+  "preserved": [
+    "site/lists/Atlas/Mindgarden and existing branding source",
+    "18native routes and organization-navigation assets",
+    "same-run capture/seed and deterministic double-build",
+    "existing read grants,publisher,event predicates,retention and consumer-only deployment",
+    "fixed555/cfa/969a rollback and old failure/evidence records",
+    "separate235human Identity source/rights/usage gate"
+  ],
+  "limits": [
+    "Actual final-head GitHub PR/main capture/artifact/publisher/deployment/live Roadmap acceptance not run by this lane.",
+    "No full fixed-rollback rehearsal or broad quality/curation audit claimed.",
+    "Inherited a941 metric wording verified complete is not new human verification;root151 will qualify declared-complete wording separately."
+  ],
+  "retained_harness_attempts": [
+    "Raw provenance CLI invocation first omitted verified-epoch (default0), correctly rejected as stale;second attempt used actual current verification clock with unchanged604800-second gate. No source clock or guard retimed.",
+    "Initial browser harness assumed filter edits push history;native replaces history and Back left the route. Corrected harness verifies reload and Back across explicit URLs;initial failure is retained separately."
+  ]
+}

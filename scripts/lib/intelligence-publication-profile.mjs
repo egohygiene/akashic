@@ -3,6 +3,14 @@
 export const CURRENT_RELAY_REVISION = "a9417ae087f6ff179342c86d34022ed074d4e3de";
 export const CURRENT_RELAY_VERSION = "1.6.0";
 export const CURRENT_SEARCH_OBSERVATORY_REVISION = "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2";
+export const CURRENT_ROADMAP_RUNTIME_LOCK_SHA256 = "44e9b34d5c2531c5c8c4cae83111146f4e812a0188bb665288e69af4bfdfdb6c";
+export const CURRENT_ROADMAP_EGOLINT_SHA256 = "0a5a6ddc760f7f7a741a2f3d2087d1d6c245b38bebabd578ac029ca8f2f372e3";
+export const CURRENT_ROADMAP_OWNERS = Object.freeze({
+  egolint: "d917ea524962639494e5bb4b3196192238ba57d9",
+  hygiene: "639a003d5ddc4d242c2cf190eeb59a9fc522d199",
+  hygiene_adr: "a05b14f8b9e2772124f879f818e09a911e996ad8",
+  observatory: "f411b83398dd07aa3d5e6e2c89d1e8dfff746085"
+});
 export const ROLLBACK_RELAY_REVISION = "55587de4ff322931d401e964f5af0716633dd675";
 export const ROLLBACK_CONSUMER_REVISION = "cfa0cb3a948cf57eac9503604c5d19fa42178b2b";
 
@@ -82,7 +90,7 @@ export function validateCurrentSourcePlan(provenance, representedRevision, { req
   const normalization = source?.normalization_profile;
   const domains = Object.keys(source?.domains || {}).sort().join(",");
   const captured = requireCapturedSources;
-  const expectedDomains = captured ? "dependencies,health,journey,releases,work" : "journey";
+  const expectedDomains = captured ? "dependencies,health,journey,releases,roadmap,work" : "journey,roadmap";
   if (
     typeof requireCapturedSources !== "boolean"
     || source?.schema !== "egohygiene.relay.source-build/v1"
@@ -107,8 +115,9 @@ export function validateCurrentSourcePlan(provenance, representedRevision, { req
     || normalization.runtime?.pins?.sources?.observatory?.repository !== "egohygiene/observatory"
     || normalization.runtime.pins.sources.observatory.revision !== CURRENT_SEARCH_OBSERVATORY_REVISION
   ) {
-    throw new Error("The current publication does not retain the selected Journey and Search source proof.");
+    throw new Error("The current publication does not retain the selected Roadmap, Journey and Search source proof.");
   }
+  validateCurrentRoadmapSource(source, representedRevision);
   if (captured) {
     if (!/^[0-9a-f]{64}$/.test(source.input_plan_sha256 || "")) {
       throw new Error("The selected public source captures have no exact source-plan binding.");
@@ -173,5 +182,35 @@ export function validateCurrentSourcePlan(provenance, representedRevision, { req
     ) {
       throw new Error("The declared dependency source does not retain its reviewed owner scope and admission proof.");
     }
+  }
+}
+
+function validateCurrentRoadmapSource(source, representedRevision) {
+  const roadmap = source.domains.roadmap;
+  const domains = ["checks", "decisions", "deployments", "git", "history", "issues", "pull_requests", "releases", "roadmap"];
+  const unknown = (claim) => claim?.collection === "uncollected"
+    && claim.freshness === "unknown" && claim.reason === "not_requested" && claim.observed_at === null;
+  const observed = (claim) => claim?.collection === "observed"
+    && claim.freshness === "current" && claim.reason === "complete" && claim.observed_at === source.observed_at;
+  if (
+    roadmap?.repository !== "egohygiene/akashic"
+    || roadmap.source_commit !== representedRevision
+    || roadmap.observed_at !== source.observed_at
+    || !["roadmap_sha256", "projection_sha256", "snapshot_sha256"].every((field) => /^[0-9a-f]{64}$/.test(roadmap[field] || ""))
+    || roadmap.maximum_intent_age_days !== 30
+    || !["current", "stale"].includes(roadmap.intent_freshness)
+    || !Number.isSafeInteger(roadmap.reference_count) || roadmap.reference_count < 0 || roadmap.reference_count > 65536
+    || roadmap.validation?.hygiene !== "valid" || roadmap.validation?.coverage !== "valid"
+    || roadmap.validation?.observatory !== "normalized"
+    || !["valid", "incomplete"].includes(roadmap.validation?.egolint)
+    || roadmap.validation?.diagnostics_truncated !== false
+    || roadmap.runtime?.lock_sha256 !== CURRENT_ROADMAP_RUNTIME_LOCK_SHA256
+    || roadmap.runtime?.egolint_sha256 !== CURRENT_ROADMAP_EGOLINT_SHA256
+    || Object.entries(CURRENT_ROADMAP_OWNERS).some(([owner, revision]) => roadmap.runtime?.pins?.sources?.[owner]?.revision !== revision)
+    || Object.keys(roadmap.coverage || {}).sort().join(",") !== domains.join(",")
+    || !observed(roadmap.coverage.roadmap) || !observed(source.coverage?.roadmap)
+    || domains.some((domain) => domain !== "roadmap" && !unknown(roadmap.coverage[domain]))
+  ) {
+    throw new Error("The current publication does not retain its exact canonical Roadmap source proof.");
   }
 }

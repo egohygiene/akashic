@@ -22,6 +22,7 @@ Protect both products. A change is incomplete when the Markdown is correct but t
 - `localization/content-overlays-v1.json` owns source-bound content translation candidates and human language review records; `localization/pilot-inventory-v1.json` records their bounded targets. `localization/review-report-v1.json` is a deterministic derived review report, never a second resource catalog.
 - `atlas/locations.json`, `atlas/locations/*.json`, `atlas/identifiers/*.json`, `atlas/jurisdictions.json`, `atlas/jurisdiction-sources.json`, `atlas/applicability.json`, and `atlas/places/*.md` are the canonical Atlas hierarchy manifest, country location sources, identifiers, legal-jurisdiction model, jurisdiction-source coverage, main-catalog associations, and place resources.
 - Files under `scripts/` define collection validation and portal generation.
+- `ROADMAP.md` owns declared roadmap step IDs, outcomes, criteria and dependencies. The [native Roadmap refresh guide](docs/repository-intelligence-roadmap.md) keeps generated Intelligence evidence separate from that source and preserves review and research-pause boundaries.
 - Files under `dist/` are generated output. Never hand-edit them, and do not include regenerated output in a change unless explicitly requested.
 - `contributing.md` defines the public contribution policy. Keep agent behavior consistent with it.
 

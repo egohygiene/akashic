@@ -8,7 +8,7 @@ Akashic owns the composition and deployment of its GitHub Pages site. Relay is a
 
 Akashic has file/directory prefix siblings such as `i18n.js` with `i18n/` and `search-lab.js` with `search/`. After Relay captures the baseline, the consumer workflow canonically sorts only the baseline's file records by their public relative paths. This semantics-preserving compatibility step satisfies Relay v1.6's closed verifier ordering without changing captured bytes, digests, routes, or deployed content.
 
-The current candidate selects reviewed immutable Relay
+The earlier navigation checkpoint selected reviewed immutable Relay
 `a9417ae087f6ff179342c86d34022ed074d4e3de` from Akashic main base
 `ffc841f1311471e991fed5b7af9bd47de39c05fd`. The earlier Journey/Search and public
 source checkpoint selected `5de708368b42601e140c58f4ab8f305fe2dc5c82`. The
@@ -160,7 +160,36 @@ This replay does not include provider captures, Pages deployment or live-route
 verification. Exact-tree PR checks and the ordinary captured push path retain
 their independent gates; frozen recovery source and digest are unchanged.
 
-## Current adoption checkpoint
+## Roadmap source pilot — 2026-12-10
+
+The [#197 pilot guide](repository-intelligence-roadmap.md) proposes the minimum
+canonical declaration correction and opts into the existing `collect-roadmap`
+interface in read-only review and both current native calls. Relay `a9417ae`
+remains the selected immutable owner; no future unmerged SHA or new deployer is
+introduced. Fixed rollback receives no new source flag.
+
+The current consumer profile requires Roadmap/Journey/Search in no-capture
+review and the additional existing captured source domains on current
+push/manual publication. It rejects missing or mixed Roadmap source receipts,
+wrong owner pins, dropped coverage, invented provider inventory and truncated
+diagnostics. Stale canonical intent and incomplete EgoLint conformance remain
+explicitly admissible without promotion.
+
+[Local proof](evidence/akashic-roadmap-197-2026-12-10.json) binds exact functional
+source `55d7a0f021ac6701d00fb7ed170f75cb58d00d1c`: two real eight-stage native
+action runs produced equal manifests and bundles, eighteen native routes, and
+non-clobber preservation of 72 consumer files and six existing consumer routes.
+Eighteen focused Node checks and populated desktop/mobile/noJS checks pass.
+This is local acceptance of a reviewable source proposal; actual final-head PR,
+main capture, artifacts, publisher, deployment/live and recovery are separate.
+No new human approval, research resume or completion is inferred.
+
+## Historical source-feed adoption checkpoint
+
+This section retains that earlier checkpoint's source selection and validation
+limits. The Roadmap pilot above supersedes only its Roadmap opt-in and receipt
+requirements; it does not rewrite earlier evidence or claim those deferred
+provider/recovery gates have run.
 
 This change advances the shared publisher and its matching local admission metadata. It preserves the portal build, canonical and fallback origins, sole deployer, job conditions, deterministic double build, baseline sorting, existing evidence retention and frozen recovery inputs. The current build additionally has only the read permissions required for bounded source capture and exact artifact intake. It overlaps the older independent pin bumps in [Akashic #220](https://github.com/egohygiene/akashic/pull/220) and [#221](https://github.com/egohygiene/akashic/pull/221); those proposed `b4a88db` pins should be reconciled during review rather than merged over this newer candidate.
 

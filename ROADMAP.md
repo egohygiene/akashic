@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-09-22
+updated: 2026-12-10
 governed_by:
   - architecture-roadmap
 depends_on:
@@ -32,12 +32,14 @@ schema: hygiene.roadmap/v1alpha1
 repository: egohygiene/akashic
 visibility: public
 publication: composed
-route: /roadmap/
+route: /intelligence/roadmap/
 updated: 2026-09-22
 -->
 ## 2026-09-22 execution snapshot
 
 > This evidence-reconciled snapshot is the issue-generation and visual-roadmap handoff. The longer-horizon strategy below remains canonical context; generated HTML, JSON, progress, issue plans, and commit lists are projections.
+
+> **Source-declaration reconciliation proposal — 2026-12-10:** This change preserves the five step IDs, outcomes, exit criteria and dependency edges. `AKA-Q03` is proposed as `blocked` because its declared prerequisite `AKA-Q02` is still `active`; issue [#42](https://github.com/egohygiene/akashic/issues/42) also explicitly keeps the Search Kernel track paused. Public issue closure is recorded as an observation, never as acceptance of a roadmap criterion. The intent snapshot's `updated: 2026-09-22` clock is retained: this proposal does not renew strategic intent, resume research, or ratify completion. The source change remains reviewable through [#197](https://github.com/egohygiene/akashic/issues/197).
 
 **Lifecycle:** operational public beta  
 **Current gate:** Promote issue #34 as the canonical roadmap and deliver stable identifiers and the search work in issue #42.  
@@ -46,10 +48,11 @@ updated: 2026-09-22
 ### Visual roadmap publication
 
 **Mode:** `composed`  
-**Route:** `/roadmap/`  
+**Route:** `/intelligence/roadmap/`
+
 **Current publication evidence:** Live GitHub Pages site at https://akashic.egohygiene.io/ with green quality, Pages, Awesome Lint, and search workflows. Repository Intelligence consumer migration is active in issue #185; its contract preserves this workflow as the only deployer and adds a deterministic build manifest, separate deployment receipt, non-clobber proof, live-route verification, and a fixed rollback point.
 
-Compose dist/roadmap/ into the repository's existing final site artifact at /roadmap/. The current Pages workflow remains the only deployer.
+Compose the native `dist/intelligence/roadmap/` projection into the repository's existing final site artifact at `/intelligence/roadmap/`. The current Pages workflow remains the only deployer. This corrects the older `/roadmap/` declaration to the existing native route; it does not add a second projection or select a new root-route alias.
 
 ### Quest line
 
@@ -71,7 +74,7 @@ issues: []
 - [x] The resource catalog and site are publicly accessible.
 - [x] Quality, Pages, Awesome Lint, and search workflows are green.
 
-**Current evidence:**
+**Historical evidence retained from the execution snapshot:**
 
 - README reports 4,619 resources across 24 collections.
 - Latest audited merge 29f72231b5e02b4fa94ac682ca68b717d61fadba followed green workflows on 2026-08-23.
@@ -96,19 +99,22 @@ issues: [34, 35, 36]
 
 **Current evidence:**
 
-- Parent issue #34 contains a stronger plan than the checked-in ROADMAP.
-- Issues #35 and #36 completed on 2026-08-23.
+- Public issue [#34](https://github.com/egohygiene/akashic/issues/34) is closed with reason `completed`; its body still records separate acceptance, localization and paused-search gates.
+- Issues [#35](https://github.com/egohygiene/akashic/issues/35) and [#36](https://github.com/egohygiene/akashic/issues/36) closed on 2026-08-23. Their provider states alone do not check this step's exit criteria or promote `AKA-Q02` to complete.
 
 <!-- roadmap-step
 id: AKA-Q03
-status: ready
+status: blocked
 depends_on: [AKA-Q02]
 issues: [39, 42]
 -->
 #### AKA-Q03 — Deliver stable identifiers and search
 
-**State:** `ready`  
+**State:** `blocked`
+
 **Depends on:** `AKA-Q02`
+
+**Blocker:** The canonical prerequisite remains `active`, and issue #42 retains its explicit research pause. This declaration does not authorize resuming that track.
 
 **Outcome:** Resources keep durable identities and are discoverable through the issue #42 search experience.
 
@@ -119,7 +125,8 @@ issues: [39, 42]
 
 **Current evidence:**
 
-- Issues #39 and #42 remain open.
+- Public issue [#39](https://github.com/egohygiene/akashic/issues/39) is closed with reason `completed`; issue [#42](https://github.com/egohygiene/akashic/issues/42) remains open and explicitly paused after PR #85.
+- Stable-identity delivery and a paused search research plan are distinct. No search acceptance, independent human judgments, representative-device result, or resume decision is inferred from issue closure.
 
 <!-- roadmap-step
 id: AKA-Q04
@@ -141,7 +148,7 @@ issues: [37, 38]
 
 **Current evidence:**
 
-- Issues #37 and #38 remain open.
+- Public issues [#37](https://github.com/egohygiene/akashic/issues/37) and [#38](https://github.com/egohygiene/akashic/issues/38) are closed with reason `completed`. This observation does not check the step's exit criteria or remove its declared `AKA-Q03` dependency.
 
 <!-- roadmap-step
 id: AKA-Q05
@@ -163,7 +170,7 @@ issues: [19, 40, 41]
 
 **Current evidence:**
 
-- Issues #40, #41, and #19 remain open.
+- Public issues [#40](https://github.com/egohygiene/akashic/issues/40) and [#41](https://github.com/egohygiene/akashic/issues/41) are closed with reason `completed`; [#19](https://github.com/egohygiene/akashic/issues/19) remains open. The step remains planned with its existing criteria and dependencies.
 - Queue and design-system work landed in #50 and #51 on 2026-08-22.
 
 ### Roadmap-to-issue handoff

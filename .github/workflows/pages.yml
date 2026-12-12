@@ -44,6 +44,7 @@ jobs:
       artifact-retention-days: 30
       max-depth: "10"
       collect-journey: true
+      collect-roadmap: true
       search-attribution: true
 
   build:
@@ -183,6 +184,7 @@ jobs:
         uses: egohygiene/relay/actions/repository-intelligence@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           collect-journey: "true"
+          collect-roadmap: "true"
           search-attribution: "true"
           organization-dashboard-url: "https://egohygiene.github.io/.github/intelligence/"
           collect-dependencies: "${{ steps.source_capture_upload.outputs.artifact-id != '' }}"
@@ -204,6 +206,7 @@ jobs:
         uses: egohygiene/relay/actions/repository-intelligence@a9417ae087f6ff179342c86d34022ed074d4e3de
         with:
           collect-journey: "true"
+          collect-roadmap: "true"
           search-attribution: "true"
           organization-dashboard-url: "https://egohygiene.github.io/.github/intelligence/"
           collect-dependencies: "${{ steps.source_capture_upload.outputs.artifact-id != '' }}"
