@@ -42,6 +42,7 @@ Part of [akashic](../../README.md), the Ego Hygiene knowledge collection.
 - [DVinyl](https://kyonew.me/dvinyl) - Open-source self-hosted catalog for vinyl, CDs, cassettes, books, comics, films, and games with metadata, locations, wishlists, and valuations.
 - [Invidious](https://invidious.io/) - Open-source alternative front end for browsing YouTube with fewer trackers and self-hosting support.
 - [Jellyfin Hardware Acceleration](https://jellyfin.org/docs/general/administration/hardware-acceleration/) - Official configuration guide for GPU-accelerated transcoding across supported Jellyfin platforms, devices, drivers, and container runtimes.
+- [Jellyfin turns a spare box into your own private Netflix](https://www.grep.tips/articles/jellyfin-your-own-netflix) - Article introducing Jellyfin as a free, open-source self-hosted media server for films, shows and music, written after Plex began charging for remote streaming. <!-- akashic-meta: {"id":"grep-tips-jellyfin-private-netflix","resourceType":"article","role":"education","authority":"commercial","access":["free"],"language":["en"],"platform":["web","self-hosted"],"account":"none","status":"active"} -->
 - [Matchering Web](https://github.com/sergree/matchering-web) - Self-hosted web interface for the Matchering audio matching and mastering engine.
 - [Plex Media Server Docker](https://github.com/plexinc/pms-docker) - Official Docker image sources and deployment guidance for running Plex Media Server in a container.
 
