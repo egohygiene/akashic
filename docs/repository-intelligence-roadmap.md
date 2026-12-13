@@ -79,6 +79,15 @@ Public snapshot/provenance must identify the same represented commit as the
 site. [#197](https://github.com/egohygiene/akashic/issues/197) cannot claim hosted
 acceptance from local collection or a source proposal alone.
 
+The native runtime lock and immutable owner revisions identify executable
+source inputs. Relay compiles EgoLint on the trusted runner and records that
+build's SHA-256 digest; a local executable checksum is not a portable release
+checksum. The consumer requires the recorded digest while retaining the exact
+runtime lock, owner, source, coverage and validation bindings. The
+[2026-12-13 delivery record](evidence/akashic-roadmap-delivery-197-2026-12-13.json)
+preserves the merged-source attempt that exposed this distinction, its retained
+captures and snapshot, and the separate outstanding deployment/live gates.
+
 ## Maintainer review questions
 
 - Keep the proposed `AKA-Q03: blocked` declaration while `AKA-Q02`'s criteria
