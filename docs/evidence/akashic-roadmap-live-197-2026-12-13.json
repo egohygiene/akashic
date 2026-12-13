@@ -1,0 +1,1577 @@
+{
+  "schema": "egohygiene.akashic.roadmap-live-acceptance/v1",
+  "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+  "generator": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+  "run": {
+    "id": 49044990654,
+    "attempt": 1,
+    "event": "push",
+    "jobs": [
+      {
+        "id": 150860103971,
+        "name": "Retain read-only Repository Intelligence evidence / Generate Repository Intelligence site artifact",
+        "conclusion": "success"
+      },
+      {
+        "id": 150860104986,
+        "name": "Retain read-only Repository Intelligence evidence / Validate explicit ordinary artifact mode",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860105014,
+        "name": "Retain read-only Repository Intelligence evidence / Retain one real normalized public snapshot seed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860105326,
+        "name": "Retain read-only Repository Intelligence evidence / Compare an exact retained baseline with a fresh native public capture",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860105556,
+        "name": "Retain read-only Repository Intelligence evidence / Retain the exact public fleet handoff",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 150860482133,
+        "name": "Build and verify composed portal (current)",
+        "conclusion": "success"
+      },
+      {
+        "id": 150861329608,
+        "name": "Deploy through Akashic GitHub Pages",
+        "conclusion": "success"
+      },
+      {
+        "id": 150861404552,
+        "name": "Record receipt and reassert deployment",
+        "conclusion": "success"
+      },
+      {
+        "id": 150861473973,
+        "name": "Verify canonical and fallback publication routes",
+        "conclusion": "success"
+      }
+    ],
+    "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654",
+    "created_at": "2026-12-13T00:19:20Z",
+    "completed_at": "2026-12-13T00:24:11Z",
+    "conclusion": "success",
+    "fresh_source_observation": "2026-12-13T00:20:52Z"
+  },
+  "artifacts": [
+    {
+      "id": 16647365715,
+      "name": "repository-intelligence-snapshot-v1-1320228396-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:ab817105d699fad9f4de0bb1d4ce64a0768faf9f738dd59ed67beb0b21618e78",
+      "size_in_bytes": 174480,
+      "created_at": "2026-12-13T00:23:14Z",
+      "expires_at": "2027-01-12T00:23:13Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647365715"
+    },
+    {
+      "id": 16647266295,
+      "name": "akashic-live-verification-49044990654-1",
+      "digest": "sha256:c6320c9487432691775bee2481b1c0108dc61c8bb270b55354db6d13670f48b6",
+      "size_in_bytes": 1276,
+      "created_at": "2026-12-13T00:24:07Z",
+      "expires_at": "2027-01-12T00:24:06Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647266295"
+    },
+    {
+      "id": 16647241015,
+      "name": "github-pages",
+      "digest": "sha256:a93bf8501fd08812c48be6eb47edbb96c1a5fb66d9ccde8f4475458c98ee2f68",
+      "size_in_bytes": 2537973,
+      "created_at": "2026-12-13T00:23:21Z",
+      "expires_at": "2026-12-14T00:23:20Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647241015"
+    },
+    {
+      "id": 16647200961,
+      "name": "repository-intelligence-captures-v1-1320228396-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:5fa4358112015d8a8477eaf5db0538b3338dc1677a6d1985379fed3e8f679e4e",
+      "size_in_bytes": 16863,
+      "created_at": "2026-12-13T00:20:53Z",
+      "expires_at": "2026-12-20T00:20:52Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647200961"
+    },
+    {
+      "id": 16647136111,
+      "name": "relay-report-repository-intelligence-v1-49044990654-1",
+      "digest": "sha256:15da500f5618d147a65e4552c0b32323310fab34551ad13ba7cfa964bd957021",
+      "size_in_bytes": 1687,
+      "created_at": "2026-12-13T00:20:29Z",
+      "expires_at": "2027-01-12T00:20:28Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647136111"
+    },
+    {
+      "id": 16647121539,
+      "name": "akashic-composed-site-a7c0a35d7153c1f3218607e9134c197636855a06-1",
+      "digest": "sha256:983eb4d4c3ef80310421b2ecabfe559849a9912cb092f13e38606fe2bfcf68fa",
+      "size_in_bytes": 2572231,
+      "created_at": "2026-12-13T00:23:17Z",
+      "expires_at": "2027-01-12T00:23:15Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647121539"
+    },
+    {
+      "id": 16647071298,
+      "name": "akashic-source-producer-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:a3cb36f27a519a2e6bfb0aa67b74b070fb333cd8c00ae1ff37857787d0f2ebe9",
+      "size_in_bytes": 893,
+      "created_at": "2026-12-13T00:20:54Z",
+      "expires_at": "2027-01-12T00:20:53Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647071298"
+    },
+    {
+      "id": 16647011906,
+      "name": "akashic-deployment-provenance-a7c0a35d7153c1f3218607e9134c197636855a06-1",
+      "digest": "sha256:2f55c3c2d9d035886bea449af1bb9aba12a880376fef197bb42fd449527b66b7",
+      "size_in_bytes": 2578721,
+      "created_at": "2026-12-13T00:23:19Z",
+      "expires_at": "2027-01-12T00:23:18Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16647011906"
+    },
+    {
+      "id": 16646852060,
+      "name": "akashic-deployment-receipt-49044990654-1",
+      "digest": "sha256:5564d8a2188aace19976225a749b517865543ab9ac9c5487b94186e69d4df764",
+      "size_in_bytes": 1346,
+      "created_at": "2026-12-13T00:23:50Z",
+      "expires_at": "2027-01-12T00:23:50Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16646852060"
+    },
+    {
+      "id": 16646792075,
+      "name": "repository-intelligence-site-v1-1320228396-a7c0a35d7153c1f3218607e9134c197636855a06-49044990654-1",
+      "digest": "sha256:e9c687217b56203745912fefba28701fc7ceaf03ca11df4d2f2b6b539468e34b",
+      "size_in_bytes": 301392,
+      "created_at": "2026-12-13T00:20:28Z",
+      "expires_at": "2027-01-12T00:20:26Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16646792075"
+    },
+    {
+      "id": 16646687857,
+      "name": "akashic-composition-evidence-a7c0a35d7153c1f3218607e9134c197636855a06-1",
+      "digest": "sha256:039d9ef96cf0083af1a04f60d973b91aa672e6bb52a2f4050c0522a9aaaf8329",
+      "size_in_bytes": 5182,
+      "created_at": "2026-12-13T00:23:18Z",
+      "expires_at": "2027-01-12T00:23:17Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16646687857"
+    },
+    {
+      "id": 16646439575,
+      "name": "repository-intelligence-compare-receipt-v1-1320228396-49044990654-1",
+      "digest": "sha256:27c356d26e3442c4774e6a6fd3ec64531eaf70bf3b08a1131c5ba4ef0a385635",
+      "size_in_bytes": 922,
+      "created_at": "2026-12-13T00:23:15Z",
+      "expires_at": "2027-01-12T00:23:14Z",
+      "expired": false,
+      "url": "https://github.com/egohygiene/akashic/actions/runs/49044990654/artifacts/16646439575"
+    }
+  ],
+  "qualification": {
+    "public_exact_bytes_files": 34,
+    "desktop_dark": true,
+    "mobile_light": true,
+    "mobile_nojs": true,
+    "narrow_320_nojs": true,
+    "keyboard": true,
+    "source_hrefs": 5,
+    "errors": 0,
+    "canonical_routes": 19,
+    "redirect_only_fallbacks": 19,
+    "preserved_consumer_files": 72,
+    "preserved_consumer_routes": 6,
+    "roadmap_intent": "stale",
+    "egolint_conformance": "incomplete",
+    "bundle_digest": "sha256:b67c13f11e1f0d6b022f8603578263fdcfd7726ae88cd5610f5c2e5646f4ee1b",
+    "manifest_sha256": "12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd",
+    "composed_site_digest": "sha256:75e96e611ff26aea34b90b37001fd35065a71abd94840670ef4cf03bab93f813"
+  },
+  "boundaries": {
+    "Search42": "paused",
+    "Identity235": "human source/rights/usage gate held",
+    "rollback": "fixed consumer cfa0cb3a948cf57eac9503604c5d19fa42178b2b; generator55587de4ff322931d401e964f5af0716633dd675; digest sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28; no rollback deployment selected",
+    "compare": "snapshot seed upload success; baseline missing and comparison unavailable retained"
+  },
+  "verified_archive_digests": {
+    "16647200961": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:5fa4358112015d8a8477eaf5db0538b3338dc1677a6d1985379fed3e8f679e4e"
+    },
+    "16647071298": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:a3cb36f27a519a2e6bfb0aa67b74b070fb333cd8c00ae1ff37857787d0f2ebe9"
+    },
+    "16647365715": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:ab817105d699fad9f4de0bb1d4ce64a0768faf9f738dd59ed67beb0b21618e78"
+    },
+    "16647121539": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:983eb4d4c3ef80310421b2ecabfe559849a9912cb092f13e38606fe2bfcf68fa"
+    },
+    "16646687857": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:039d9ef96cf0083af1a04f60d973b91aa672e6bb52a2f4050c0522a9aaaf8329"
+    },
+    "16646439575": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:27c356d26e3442c4774e6a6fd3ec64531eaf70bf3b08a1131c5ba4ef0a385635"
+    },
+    "16646852060": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:5564d8a2188aace19976225a749b517865543ab9ac9c5487b94186e69d4df764"
+    },
+    "16647266295": {
+      "digest_matches_provider": true,
+      "sha256": "sha256:c6320c9487432691775bee2481b1c0108dc61c8bb270b55354db6d13670f48b6"
+    }
+  },
+  "local_evidence_hashes": {
+    "browser-live-acceptance.json": "2a9a7eea1a36025bf81a3b57bd0138ccbd4fb64286683508763cd6d8155751cb",
+    "provider-49044990654/public-bytes.json": "4689d704f053c737fd76db1d13b9c2fe2740101a55d93b630ebce2b9f6414167",
+    "provider-49044990654/composed/intelligence/provenance.json": "3283f413f1fef88d15774459db7ea32a4638c1b7048993f7766722baf9941dca",
+    "provider-49044990654/snapshot/snapshot.json": "e51e8a75d670868478eb768dd138478b5daaa3d454c7e0eb5e0bb234d44b094e",
+    "provider-49044990654/snapshot/projection.json": "11be4995492b00ea3a23ce4eb3ff24be135c7119f5e29e8b605918d58b0fe0c7"
+  },
+  "read_only_pr_rollback": {
+    "run_id": 49044960078,
+    "attempt": 1,
+    "job_id": 150860305298,
+    "conclusion": "success",
+    "represented_pr_merge_source": "e4ca6e3afcb379cb2da3f89c4c5e79ddccfe60a8",
+    "artifact_id": 16646354833,
+    "archive_sha256": "de5682cd42b6a4b7001d71dea9550961e7a54c64ac7fea113578b6354304166a",
+    "expires_at": "2027-01-12T00:20:23Z",
+    "evidence": {
+      "canonical_url": "https://akashic.egohygiene.io/",
+      "conclusion": "success",
+      "expected_site_digest": "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28",
+      "inventory_order": "python-path-components-v1",
+      "last_known_good_run": 35400101977,
+      "recovery_run": {
+        "attempt": 1,
+        "id": 49044960078
+      },
+      "relay_revision": "55587de4ff322931d401e964f5af0716633dd675",
+      "repository": "egohygiene/akashic",
+      "rollback_revision": "cfa0cb3a948cf57eac9503604c5d19fa42178b2b",
+      "schema": "egohygiene.akashic.repository-intelligence-rollback/v1",
+      "schema_version": 1,
+      "site_digest": "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28"
+    },
+    "publication": "skipped by PR gates",
+    "url": "https://github.com/egohygiene/akashic/actions/runs/49044960078",
+    "artifact_url": "https://github.com/egohygiene/akashic/actions/runs/49044960078/artifacts/16646354833",
+    "scope": "Read-only PR fixed-source rebuild, inventory and exact digest proof. This is not a new rollback deployment."
+  },
+  "independent_quality": {
+    "run_id": 49044959846,
+    "conclusion": "failure",
+    "step": "Verify content translation review and discovery pilot",
+    "reason": "Localization report differs from research/search/results/localization-discovery-v1.json; regenerate and review intentionally.",
+    "roadmap_scope": "Unrelated discovery-report refresh remains separate; all publisher/build/deploy/live acceptance passed.",
+    "runs": [
+      {
+        "id": 49044959846,
+        "event": "pull_request",
+        "job_id": 150859999553,
+        "conclusion": "failure"
+      },
+      {
+        "id": 49044990326,
+        "event": "push",
+        "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+        "job_id": 150860102091,
+        "conclusion": "failure"
+      }
+    ],
+    "classification": "Independent quality failure; the successful publisher is not a claim that all repository quality checks passed."
+  },
+  "recorded_at": "2026-12-13T00:36:27Z",
+  "issue": "https://github.com/egohygiene/akashic/issues/197",
+  "acceptance_status": {
+    "technical": "complete at the represented source",
+    "issue_state": "open when rechecked 2026-12-13T00:36:27Z",
+    "campaign_record": "Pending the maintainer-scoped Pace31/13 capability record before issue closure.",
+    "scope": "Akashic native Roadmap source/evidence/delivery acceptance only; broader upstream issues and human gates remain independent."
+  },
+  "reviewed_source": {
+    "roadmap_source_pr": "https://github.com/egohygiene/akashic/pull/239",
+    "source_merge": "9492522461d33f53a098653672fab1641ff69f00",
+    "repair_pr": "https://github.com/egohygiene/akashic/pull/244",
+    "resource_pr_preserved": "https://github.com/egohygiene/akashic/pull/243",
+    "intent_updated_at": "2026-09-22",
+    "roadmap_sha256": "9400477bb1179ca96771d089c06f168ac17cd22936306f994703b4ef62d0a20b",
+    "steps": [
+      {
+        "id": "AKA-Q01",
+        "state": "complete",
+        "canonical_url": "https://github.com/egohygiene/akashic/blob/a7c0a35d7153c1f3218607e9134c197636855a06/ROADMAP.md#L59",
+        "dependencies": []
+      },
+      {
+        "id": "AKA-Q02",
+        "state": "active",
+        "canonical_url": "https://github.com/egohygiene/akashic/blob/a7c0a35d7153c1f3218607e9134c197636855a06/ROADMAP.md#L82",
+        "dependencies": [
+          "AKA-Q01"
+        ]
+      },
+      {
+        "id": "AKA-Q03",
+        "state": "blocked",
+        "canonical_url": "https://github.com/egohygiene/akashic/blob/a7c0a35d7153c1f3218607e9134c197636855a06/ROADMAP.md#L105",
+        "dependencies": [
+          "AKA-Q02"
+        ]
+      },
+      {
+        "id": "AKA-Q04",
+        "state": "planned",
+        "canonical_url": "https://github.com/egohygiene/akashic/blob/a7c0a35d7153c1f3218607e9134c197636855a06/ROADMAP.md#L131",
+        "dependencies": [
+          "AKA-Q03"
+        ]
+      },
+      {
+        "id": "AKA-Q05",
+        "state": "planned",
+        "canonical_url": "https://github.com/egohygiene/akashic/blob/a7c0a35d7153c1f3218607e9134c197636855a06/ROADMAP.md#L153",
+        "dependencies": [
+          "AKA-Q04",
+          "AKA-Q03"
+        ]
+      }
+    ],
+    "scope": "Five stable IDs, outcomes, criteria, dependencies and source links retained. Q03 remains blocked and Q02 active; no new unchecked criterion is checked."
+  },
+  "native_source": {
+    "repository": {
+      "repository": "egohygiene/akashic",
+      "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+      "visibility": "public"
+    },
+    "generator": {
+      "immutable": true,
+      "name": "egohygiene/relay/actions/repository-intelligence",
+      "repository": "egohygiene/relay",
+      "source_commit": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+      "source_ref": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+      "version": "1.6.0"
+    },
+    "domains": [
+      "dependencies",
+      "health",
+      "journey",
+      "releases",
+      "roadmap",
+      "work"
+    ],
+    "roadmap_receipt": {
+      "coverage": {
+        "checks": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "decisions": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "deployments": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "git": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "history": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "issues": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "pull_requests": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "releases": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "roadmap": {
+          "collection": "observed",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:52Z",
+          "reason": "complete"
+        }
+      },
+      "intent_freshness": "stale",
+      "maximum_intent_age_days": 30,
+      "observed_at": "2026-12-13T00:20:52Z",
+      "projection_sha256": "bd5c82a4353f732075952da6859b8e859fbf65e61fe33cb756e78430e05a0e0a",
+      "reference_count": 10,
+      "repository": "egohygiene/akashic",
+      "roadmap_sha256": "9400477bb1179ca96771d089c06f168ac17cd22936306f994703b4ef62d0a20b",
+      "runtime": {
+        "egolint_sha256": "e4a176eeda39f62fbe282203399e19282bc06e2c8fb3c94a661917c3c4192e5a",
+        "lock_sha256": "44e9b34d5c2531c5c8c4cae83111146f4e812a0188bb665288e69af4bfdfdb6c",
+        "pins": {
+          "integration_issue": "https://github.com/egohygiene/relay/issues/115",
+          "profile": "adr-review-only/v1",
+          "publication": "denied",
+          "schema": "egohygiene.relay.adr-collector-lock/v1",
+          "sources": {
+            "egolint": {
+              "files": {
+                ".config/rules/repository-intelligence-coverage-sources.v1.json": "d092a56ac69eb27bbdab60ee322e8eaa0dcd59c74a77ef4e98b7dae02b159870",
+                ".config/rules/repository-intelligence.v1.toml": "a0a03c63a722a0af37109976abb40a6691a6cd2cd8e7d25b412862a40b744993",
+                "Cargo.lock": "ecca8f57ebf40c8207ae113a7e14e4522393a8a10dc5f6576b59b6f7b48a96ab",
+                "Cargo.toml": "0949d1e241d8346e8485885b929892a018dd04d098d1cd3c13915c007f4510c6",
+                "rust-toolchain.toml": "24e1453b4e314d5d4407c1da60e7c7eac3914e7483b5098efd436cdd5978fccd",
+                "schemas/intelligence-coverage-report.schema.json": "1e2742f003d780900f7b7de2d6556b07a71be623742906b79b4965aadb78eb20",
+                "schemas/repository-intelligence-report.schema.json": "fa2d0ac0660a6ebdca23f450aa2400017835bfa6a0ae8b3ddaecf7f352155716",
+                "schemas/repository-intelligence.schema.json": "06cee6d863c6c2c9b5009b85fba8574aa55535fffecaa06415b839b0d6c752f5"
+              },
+              "repository": "egohygiene/egolint",
+              "revision": "d917ea524962639494e5bb4b3196192238ba57d9",
+              "tree": "033b3d4c4b91d31de7e9004744dcf97549d12de8"
+            },
+            "hygiene": {
+              "files": {
+                "catalog/repository-intelligence-vocabulary.json": "e61ac19d7907b80d3e1d3e9158d34039a5da43208c309b81919105a9450f8cd7",
+                "docs/ecosystem/REPOSITORY_INTELLIGENCE_COVERAGE.md": "e2889b9481d05afeb3f8e030887ccf1420827ab2ee4cfb524cdfea0a09e1e5f5",
+                "schemas/repository-intelligence.alpha2.schema.json": "7fd7b19c22b2df8c4c6b6f6e8b7c36ae9082a1c415786dc23e33090790c45cf1",
+                "tools/intelligence.py": "a46e0899fc50c8b03a51f1b1cf80c8ca8b8a7f4e6a4dfcae3fdb067f14c7a4c5"
+              },
+              "repository": "egohygiene/hygiene",
+              "revision": "639a003d5ddc4d242c2cf190eeb59a9fc522d199",
+              "tree": "212a81d3f0527dc925ab1379afacaffeebb23658"
+            },
+            "hygiene_adr": {
+              "files": {
+                "catalog/contracts.yaml": "2a8c4e114c2964acbf160ed6f0183013f175d07f6752878b9984542596b6622a",
+                "docs/decisions/MIGRATION.md": "401efcd02d899d37621ac5b315404d6b2dea2db48461884b94a978b03f36e7be",
+                "docs/decisions/POLICY.md": "b8832d30363fc9005460c7353f73a58444f0230bc98960df201969f54682839b",
+                "docs/decisions/RATIFICATION.md": "0e31c754c28b432b22d6698f1ab89231c223bf731831430d5efd67dab7afcddb",
+                "schemas/architecture-decision-policy-reference.v1.schema.json": "fdf451cfa38ba666ec579aa75d2acbd52a56b95e73c7437565b79dfcfb689216",
+                "schemas/architecture-decision.v1.schema.json": "725a7cf58cd0b0454d4d481e8ef72815f29ecca80a5b44da5ce48f7ec6e6b8c4"
+              },
+              "repository": "egohygiene/hygiene",
+              "revision": "a05b14f8b9e2772124f879f818e09a911e996ad8",
+              "tree": "16da72be28aa06c784e3e706e264d1765f130441"
+            },
+            "observatory": {
+              "files": {
+                "contracts/hygiene.repository-intelligence.alpha2.lock.json": "df0b55290173a574c079f12018e316d0ee68bf0bd8a1d7092793889622a9dec1",
+                "schemas/repository-intelligence-read-model.v1.schema.json": "1671c32157a1224695bc81e9c89f2c04516954f6d593f1f8483835a7556a7a53",
+                "src/observatory/intelligence.py": "d6a4b29580edad547f667f184457420b01cde6bae34198ade9c56351baacabe6"
+              },
+              "repository": "egohygiene/observatory",
+              "revision": "f411b83398dd07aa3d5e6e2c89d1e8dfff746085",
+              "tree": "bf621ef1b6c389979179e27c0f074b25d6f1565e"
+            }
+          }
+        }
+      },
+      "snapshot_sha256": "502e6f2e4e5169c1e614efcecc9085ce587e631b061a46f522d6e2f8e02d0ccf",
+      "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+      "validation": {
+        "coverage": "valid",
+        "diagnostics_truncated": false,
+        "egolint": "incomplete",
+        "hygiene": "valid",
+        "observatory": "normalized"
+      }
+    },
+    "snapshot_bundle_boundary": {
+      "collection_coverage": {
+        "checks": {
+          "collection": "partial",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:51Z",
+          "reason": "incomplete"
+        },
+        "decisions": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "deployments": {
+          "collection": "uncollected",
+          "freshness": "unknown",
+          "observed_at": null,
+          "reason": "not_requested"
+        },
+        "git": {
+          "collection": "partial",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:52Z",
+          "reason": "truncated"
+        },
+        "history": {
+          "collection": "partial",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:52Z",
+          "reason": "incomplete"
+        },
+        "issues": {
+          "collection": "observed",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:49Z",
+          "reason": "complete"
+        },
+        "pull_requests": {
+          "collection": "partial",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:51Z",
+          "reason": "truncated"
+        },
+        "releases": {
+          "collection": "observed_empty",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:52Z",
+          "reason": "complete"
+        },
+        "roadmap": {
+          "collection": "observed",
+          "freshness": "current",
+          "observed_at": "2026-12-13T00:20:52Z",
+          "reason": "complete"
+        }
+      },
+      "contract_version": "1.0.0-alpha.2",
+      "input_sha256": "e51e8a75d670868478eb768dd138478b5daaa3d454c7e0eb5e0bb234d44b094e",
+      "observed_at": "2026-12-13T00:20:52Z",
+      "projection_input_sha256": "11be4995492b00ea3a23ce4eb3ff24be135c7119f5e29e8b605918d58b0fe0c7",
+      "projection_sha256": "11be4995492b00ea3a23ce4eb3ff24be135c7119f5e29e8b605918d58b0fe0c7",
+      "repository": "egohygiene/akashic",
+      "represented_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+      "snapshot_id": "egohygiene/akashic@a7c0a35d7153c1f3218607e9134c197636855a06",
+      "snapshot_sha256": "e51e8a75d670868478eb768dd138478b5daaa3d454c7e0eb5e0bb234d44b094e",
+      "upstream_digest": "sha256:221729089aeabcd7a2c4deb62ceecdb4f3da0de793ed33dafa2586915157ea8a"
+    },
+    "snapshot_artifact_id": 16647365715,
+    "producer_receipt": {
+      "bounds": {
+        "maximum_asset_records": 64,
+        "maximum_check_records": 256,
+        "maximum_pages": 3,
+        "maximum_release_records": 256,
+        "maximum_requests": 128,
+        "maximum_response_bytes": 2097152,
+        "maximum_total_bytes": 33554432,
+        "maximum_work_records": 256
+      },
+      "capture_sha256": "82382276b54873af61f4e44c93eb8bb6d3ca1435caf8a9f9283df3ed56620ca0",
+      "files": [
+        {
+          "path": "check-runs.json",
+          "sha256": "0f750372b85f585147c1397cd19f921451eb430710bd0464f10383facb411d18",
+          "size_bytes": 5304
+        },
+        {
+          "path": "release-provider.json",
+          "sha256": "a7a2424d687c4b273690e363ab18e010951e8579de8ed7c9374f42cc0e92a1dd",
+          "size_bytes": 447
+        },
+        {
+          "path": "source-plan.json",
+          "sha256": "e028f44ba56bb070e44ed1e3f2c04ade6acf6d3596a91e993eb81bf73cdea882",
+          "size_bytes": 448
+        },
+        {
+          "path": "work-provider.json",
+          "sha256": "fc421da82811ffa5056011cf6869d2ce7e1243c19b5b7d7a802c96b889ffba54",
+          "size_bytes": 75527
+        }
+      ],
+      "inventories": {
+        "checks": {
+          "captured_at": "2026-12-13T00:20:51Z",
+          "exhausted": true,
+          "outcome": "complete",
+          "pages_received": 1,
+          "rejected_records": true,
+          "truncated": false
+        },
+        "issues": {
+          "captured_at": "2026-12-13T00:20:49Z",
+          "exhausted": true,
+          "outcome": "complete",
+          "pages_received": 3,
+          "rejected_records": false,
+          "truncated": false
+        },
+        "pull_requests": {
+          "captured_at": "2026-12-13T00:20:51Z",
+          "exhausted": false,
+          "outcome": "complete",
+          "pages_received": 3,
+          "rejected_records": false,
+          "truncated": true
+        },
+        "releases": {
+          "captured_at": "2026-12-13T00:20:52Z",
+          "exhausted": true,
+          "outcome": "complete",
+          "pages_received": 1,
+          "rejected_records": false,
+          "truncated": false
+        }
+      },
+      "observed_at": "2026-12-13T00:20:52Z",
+      "public_admission": "unauthenticated-before-and-after",
+      "repository": "egohygiene/akashic",
+      "repository_id": 1320228396,
+      "requests": 15,
+      "schema": "egohygiene.relay.github-source-capture-receipt/v1",
+      "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+      "sources": [
+        "health",
+        "releases",
+        "work"
+      ]
+    },
+    "normalization_profile": {
+      "feature_kwargs": {
+        "search_attribution": true
+      },
+      "implementation": {
+        "collect_repository_adrs.py": "94af44c5a4980d5bc2b457d4937078bedb2b43247e191a6c49fb0bcaf7b20453",
+        "collect_repository_roadmap.py": "011034b57cd27ffe3f70b7572053e236fcff723e858d89ef907544fbe8b19311",
+        "prepare_repository_adr_build.py": "0a0c96547c85ab9392133d4a0555a18327d85b5ad46ea1d5fed1214015f75237",
+        "repository_search_normalization.py": "21da8c40056d8b7a93d53bf5b10d1dbbddbd6af09af24de82aee47ce44e9e23d"
+      },
+      "profile": "search-attribution-v1",
+      "runtime": {
+        "egolint_sha256": "e4a176eeda39f62fbe282203399e19282bc06e2c8fb3c94a661917c3c4192e5a",
+        "lock_sha256": "d5c915f16d3ca6cbe8ab5899f586aeb2ffc3f11ec9b91cd57935f0b8015e4830",
+        "pins": {
+          "feature_kwargs": {
+            "search_attribution": true
+          },
+          "integration_issue": "https://github.com/egohygiene/relay/issues/102",
+          "profile": "search-attribution-v1",
+          "publication": "denied",
+          "schema": "egohygiene.relay.search-normalizer-lock/v1",
+          "sources": {
+            "egolint": {
+              "files": {
+                ".config/rules/repository-intelligence-coverage-sources.v1.json": "d092a56ac69eb27bbdab60ee322e8eaa0dcd59c74a77ef4e98b7dae02b159870",
+                ".config/rules/repository-intelligence.v1.toml": "a0a03c63a722a0af37109976abb40a6691a6cd2cd8e7d25b412862a40b744993",
+                "Cargo.lock": "ecca8f57ebf40c8207ae113a7e14e4522393a8a10dc5f6576b59b6f7b48a96ab",
+                "Cargo.toml": "0949d1e241d8346e8485885b929892a018dd04d098d1cd3c13915c007f4510c6",
+                "rust-toolchain.toml": "24e1453b4e314d5d4407c1da60e7c7eac3914e7483b5098efd436cdd5978fccd",
+                "schemas/intelligence-coverage-report.schema.json": "1e2742f003d780900f7b7de2d6556b07a71be623742906b79b4965aadb78eb20",
+                "schemas/repository-intelligence-report.schema.json": "fa2d0ac0660a6ebdca23f450aa2400017835bfa6a0ae8b3ddaecf7f352155716",
+                "schemas/repository-intelligence.schema.json": "06cee6d863c6c2c9b5009b85fba8574aa55535fffecaa06415b839b0d6c752f5"
+              },
+              "repository": "egohygiene/egolint",
+              "revision": "d917ea524962639494e5bb4b3196192238ba57d9",
+              "tree": "033b3d4c4b91d31de7e9004744dcf97549d12de8"
+            },
+            "hygiene": {
+              "files": {
+                "catalog/repository-intelligence-vocabulary.json": "e61ac19d7907b80d3e1d3e9158d34039a5da43208c309b81919105a9450f8cd7",
+                "docs/ecosystem/REPOSITORY_INTELLIGENCE_COVERAGE.md": "e2889b9481d05afeb3f8e030887ccf1420827ab2ee4cfb524cdfea0a09e1e5f5",
+                "schemas/repository-intelligence.alpha2.schema.json": "7fd7b19c22b2df8c4c6b6f6e8b7c36ae9082a1c415786dc23e33090790c45cf1",
+                "tools/intelligence.py": "a46e0899fc50c8b03a51f1b1cf80c8ca8b8a7f4e6a4dfcae3fdb067f14c7a4c5"
+              },
+              "repository": "egohygiene/hygiene",
+              "revision": "639a003d5ddc4d242c2cf190eeb59a9fc522d199",
+              "tree": "212a81d3f0527dc925ab1379afacaffeebb23658"
+            },
+            "hygiene_adr": {
+              "files": {
+                "catalog/contracts.yaml": "2a8c4e114c2964acbf160ed6f0183013f175d07f6752878b9984542596b6622a",
+                "docs/decisions/MIGRATION.md": "401efcd02d899d37621ac5b315404d6b2dea2db48461884b94a978b03f36e7be",
+                "docs/decisions/POLICY.md": "b8832d30363fc9005460c7353f73a58444f0230bc98960df201969f54682839b",
+                "docs/decisions/RATIFICATION.md": "0e31c754c28b432b22d6698f1ab89231c223bf731831430d5efd67dab7afcddb",
+                "schemas/architecture-decision-policy-reference.v1.schema.json": "fdf451cfa38ba666ec579aa75d2acbd52a56b95e73c7437565b79dfcfb689216",
+                "schemas/architecture-decision.v1.schema.json": "725a7cf58cd0b0454d4d481e8ef72815f29ecca80a5b44da5ce48f7ec6e6b8c4"
+              },
+              "repository": "egohygiene/hygiene",
+              "revision": "a05b14f8b9e2772124f879f818e09a911e996ad8",
+              "tree": "16da72be28aa06c784e3e706e264d1765f130441"
+            },
+            "observatory": {
+              "files": {
+                "contracts/UNICODE-LICENSE.txt": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96",
+                "contracts/hygiene.repository-intelligence.alpha2.lock.json": "df0b55290173a574c079f12018e316d0ee68bf0bd8a1d7092793889622a9dec1",
+                "contracts/repository-intelligence-search-fields.v1.json": "c08c148cb61ebe7e88aa35931f40186e5bb45e14d0287b7e70eb21a00df2d13e",
+                "contracts/search-fields.v1.js": "73a59057ded90ad87f5273e6d62db52af42bec3d3828bb0c532cb6cfa587a735",
+                "schemas/repository-intelligence-compare.v1.schema.json": "501e06b45e687b906c7c5dd5cdbf80d8b1e4acb35b167f8b3e247285db9f65af",
+                "schemas/repository-intelligence-fleet.v1.schema.json": "b61c8c5b33732bb4b44d849c0d4479c39b85068c9d14a5fb417403cc13b7f39b",
+                "schemas/repository-intelligence-read-model.v1.schema.json": "79e030179a6c84253787a3a7ee902bfce48271e5a27c27a9d731912d5b5d5af3",
+                "schemas/repository-intelligence-search-fields.v1.schema.json": "95782f70560a067c52f1404414f3028d114e7c8ab97366b290365643557d61bf",
+                "schemas/repository-intelligence-view.v1.schema.json": "caee02e1c42d57b05629bb46bd27c87c019b59050c59d071a870a4564badf520",
+                "src/observatory/intelligence.py": "616b9a1319274d915ff3fa2c0d1cbbb1267c255f626e7925c4297773d535c591",
+                "src/observatory/search_fields.py": "19f370893ef7dd9fa0814922f3c47ef65db0414193e61d1e9154515a521f23ca"
+              },
+              "repository": "egohygiene/observatory",
+              "revision": "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2",
+              "tree": "8eaeb62a3ce58056093df77cc7a6327322aaeaf2"
+            }
+          }
+        }
+      },
+      "schema": "egohygiene.relay.search-normalization-profile/v1"
+    }
+  },
+  "deterministic_build": {
+    "two_current_native_calls": "success with identical manifest and complete bundle",
+    "build_job_id": 150860482133,
+    "bundle_digest": "sha256:b67c13f11e1f0d6b022f8603578263fdcfd7726ae88cd5610f5c2e5646f4ee1b",
+    "manifest_sha256": "sha256:12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd",
+    "composed_site_digest": "sha256:75e96e611ff26aea34b90b37001fd35065a71abd94840670ef4cf03bab93f813"
+  },
+  "composition": {
+    "aliases": [],
+    "build_manifest": {
+      "bundle_digest": "sha256:b67c13f11e1f0d6b022f8603578263fdcfd7726ae88cd5610f5c2e5646f4ee1b",
+      "path": "intelligence/build-manifest.json",
+      "sha256": "sha256:12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd"
+    },
+    "composition": {
+      "preserved_consumer_files": {
+        "digest": "sha256:678832cb2b23b246da9d195950164e82e89314780c27945e75aa33565ed376f4",
+        "file_count": 72
+      },
+      "preserved_consumer_routes": [
+        {
+          "route": "/",
+          "sha256": "sha256:b1e9f079887616847627786a5d930f6a137fb0bccf52aecbb8a9d1f1e976201e"
+        },
+        {
+          "route": "/ar/",
+          "sha256": "sha256:293a4db0bedf31e73f02b978eeb372baccd0f598af22125f25347de3bf59e429"
+        },
+        {
+          "route": "/es/",
+          "sha256": "sha256:322ab5688fd6c44ebb993d36f65652020fdb01cdd9af83ef56265ec25ac92e01"
+        },
+        {
+          "route": "/fr/",
+          "sha256": "sha256:9feabffd634942885a0fd067f4ab744d03ab345659dfcd2c320e9068a63bcc55"
+        },
+        {
+          "route": "/pt-br/",
+          "sha256": "sha256:3bee7b15eb5712946246dee00da9cc28208b65e98a1c823d6f04ccf45c977d82"
+        },
+        {
+          "route": "/ru/",
+          "sha256": "sha256:4e7b9e8c5a5aa2d6210d61c109c70f3b3731b8ee5ff01dbfb075e874f6572562"
+        }
+      ],
+      "published_routes": [
+        "/",
+        "/ar/",
+        "/es/",
+        "/fr/",
+        "/intelligence/",
+        "/intelligence/audits/",
+        "/intelligence/compare/",
+        "/intelligence/dashboard/",
+        "/intelligence/decisions/",
+        "/intelligence/dependencies/",
+        "/intelligence/diagnostics/",
+        "/intelligence/distribution/",
+        "/intelligence/health/",
+        "/intelligence/hygiene/",
+        "/intelligence/identity/",
+        "/intelligence/journey/",
+        "/intelligence/now/",
+        "/intelligence/releases/",
+        "/intelligence/roadmap/",
+        "/intelligence/sanity/",
+        "/intelligence/search/",
+        "/intelligence/work/",
+        "/pt-br/",
+        "/ru/"
+      ],
+      "site_digest": "sha256:75e96e611ff26aea34b90b37001fd35065a71abd94840670ef4cf03bab93f813"
+    },
+    "consumer": {
+      "repository": "egohygiene/akashic",
+      "revision": "a7c0a35d7153c1f3218607e9134c197636855a06"
+    },
+    "generator": {
+      "repository": "egohygiene/relay",
+      "revision": "a9417ae087f6ff179342c86d34022ed074d4e3de"
+    },
+    "maximum_source_age_seconds": 604800,
+    "schema": "egohygiene.relay.repository-intelligence-composition-verification/v1",
+    "schema_version": 1,
+    "source_epoch": 1797121157,
+    "verified_epoch": 1797121395
+  },
+  "deployment_receipt": {
+    "aliases": [],
+    "build_manifest": {
+      "bundle_digest": "sha256:b67c13f11e1f0d6b022f8603578263fdcfd7726ae88cd5610f5c2e5646f4ee1b",
+      "path": "intelligence/build-manifest.json",
+      "sha256": "sha256:12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd"
+    },
+    "composition": {
+      "preserved_consumer_files": {
+        "digest": "sha256:678832cb2b23b246da9d195950164e82e89314780c27945e75aa33565ed376f4",
+        "file_count": 72
+      },
+      "preserved_consumer_routes": [
+        {
+          "route": "/",
+          "sha256": "sha256:b1e9f079887616847627786a5d930f6a137fb0bccf52aecbb8a9d1f1e976201e"
+        },
+        {
+          "route": "/ar/",
+          "sha256": "sha256:293a4db0bedf31e73f02b978eeb372baccd0f598af22125f25347de3bf59e429"
+        },
+        {
+          "route": "/es/",
+          "sha256": "sha256:322ab5688fd6c44ebb993d36f65652020fdb01cdd9af83ef56265ec25ac92e01"
+        },
+        {
+          "route": "/fr/",
+          "sha256": "sha256:9feabffd634942885a0fd067f4ab744d03ab345659dfcd2c320e9068a63bcc55"
+        },
+        {
+          "route": "/pt-br/",
+          "sha256": "sha256:3bee7b15eb5712946246dee00da9cc28208b65e98a1c823d6f04ccf45c977d82"
+        },
+        {
+          "route": "/ru/",
+          "sha256": "sha256:4e7b9e8c5a5aa2d6210d61c109c70f3b3731b8ee5ff01dbfb075e874f6572562"
+        }
+      ],
+      "published_routes": [
+        "/",
+        "/ar/",
+        "/es/",
+        "/fr/",
+        "/intelligence/",
+        "/intelligence/audits/",
+        "/intelligence/compare/",
+        "/intelligence/dashboard/",
+        "/intelligence/decisions/",
+        "/intelligence/dependencies/",
+        "/intelligence/diagnostics/",
+        "/intelligence/distribution/",
+        "/intelligence/health/",
+        "/intelligence/hygiene/",
+        "/intelligence/identity/",
+        "/intelligence/journey/",
+        "/intelligence/now/",
+        "/intelligence/releases/",
+        "/intelligence/roadmap/",
+        "/intelligence/sanity/",
+        "/intelligence/search/",
+        "/intelligence/work/",
+        "/pt-br/",
+        "/ru/"
+      ],
+      "site_digest": "sha256:75e96e611ff26aea34b90b37001fd35065a71abd94840670ef4cf03bab93f813"
+    },
+    "consumer": {
+      "repository": "egohygiene/akashic",
+      "revision": "a7c0a35d7153c1f3218607e9134c197636855a06"
+    },
+    "deployment": {
+      "conclusion": "success",
+      "environment": "github-pages",
+      "recorded_at": "2026-12-13T00:23:49Z",
+      "url": "https://akashic.egohygiene.io/"
+    },
+    "generator": {
+      "repository": "egohygiene/relay",
+      "revision": "a9417ae087f6ff179342c86d34022ed074d4e3de"
+    },
+    "rollback": {
+      "consumer_revision": "cfa0cb3a948cf57eac9503604c5d19fa42178b2b",
+      "deployment_url": "https://akashic.egohygiene.io/",
+      "site_digest": "sha256:969a3f82abf532ed936c2600fc73045f4df1775185d441168f74724754bcba28"
+    },
+    "schema": "egohygiene.relay.repository-intelligence-deployment-receipt/v1",
+    "schema_version": 1,
+    "verification": {
+      "maximum_source_age_seconds": 604800,
+      "source_epoch": 1797121157,
+      "verified_epoch": 1797121429
+    },
+    "workflow": {
+      "run_attempt": 1,
+      "run_id": 49044990654
+    }
+  },
+  "workflow_live_verification": {
+    "schema": "egohygiene.akashic.repository-intelligence-live-verification/v1",
+    "schema_version": 1,
+    "repository": "egohygiene/akashic",
+    "represented_revision": "a7c0a35d7153c1f3218607e9134c197636855a06",
+    "publisher": {
+      "revision": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+      "version": "1.6.0",
+      "bundle_profile": "registered-repository-v1"
+    },
+    "source_binding": {
+      "provenance_sha256": "sha256:3283f413f1fef88d15774459db7ea32a4638c1b7048993f7766722baf9941dca",
+      "build_manifest_sha256": "sha256:12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd",
+      "declared_bundle_digest": "sha256:b67c13f11e1f0d6b022f8603578263fdcfd7726ae88cd5610f5c2e5646f4ee1b",
+      "routes_sha256": "sha256:978e03c9b4d05ad817a9f5f8ffa4eee8b95f911dcd1dc2ee8c7eecd90c28fc3d"
+    },
+    "workflow": {
+      "run_attempt": 1,
+      "run_id": 49044990654
+    },
+    "observed_at": "2026-12-13T00:24:06.770Z",
+    "canonical_origin": "https://akashic.egohygiene.io/",
+    "fallback_origin": "https://egohygiene.github.io/akashic/",
+    "attempt": 1,
+    "conclusion": "success",
+    "routes": [
+      {
+        "route": "/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/"
+      },
+      {
+        "route": "/intelligence/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/"
+      },
+      {
+        "route": "/intelligence/audits/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/audits/"
+      },
+      {
+        "route": "/intelligence/compare/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/compare/"
+      },
+      {
+        "route": "/intelligence/dashboard/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/dashboard/"
+      },
+      {
+        "route": "/intelligence/decisions/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/decisions/"
+      },
+      {
+        "route": "/intelligence/dependencies/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/dependencies/"
+      },
+      {
+        "route": "/intelligence/diagnostics/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/diagnostics/"
+      },
+      {
+        "route": "/intelligence/distribution/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/distribution/"
+      },
+      {
+        "route": "/intelligence/health/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/health/"
+      },
+      {
+        "route": "/intelligence/hygiene/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/hygiene/"
+      },
+      {
+        "route": "/intelligence/identity/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/identity/"
+      },
+      {
+        "route": "/intelligence/journey/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/journey/"
+      },
+      {
+        "route": "/intelligence/now/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/now/"
+      },
+      {
+        "route": "/intelligence/releases/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/releases/"
+      },
+      {
+        "route": "/intelligence/roadmap/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/roadmap/"
+      },
+      {
+        "route": "/intelligence/sanity/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/sanity/"
+      },
+      {
+        "route": "/intelligence/search/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/search/"
+      },
+      {
+        "route": "/intelligence/work/",
+        "status": 200,
+        "url": "https://akashic.egohygiene.io/intelligence/work/"
+      }
+    ],
+    "redirect_only_aliases": [
+      {
+        "location": "https://akashic.egohygiene.io/",
+        "route": "/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/",
+        "route": "/intelligence/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/audits/",
+        "route": "/intelligence/audits/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/audits/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/compare/",
+        "route": "/intelligence/compare/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/compare/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/dashboard/",
+        "route": "/intelligence/dashboard/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/dashboard/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/decisions/",
+        "route": "/intelligence/decisions/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/decisions/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/dependencies/",
+        "route": "/intelligence/dependencies/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/dependencies/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/diagnostics/",
+        "route": "/intelligence/diagnostics/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/diagnostics/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/distribution/",
+        "route": "/intelligence/distribution/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/distribution/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/health/",
+        "route": "/intelligence/health/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/health/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/hygiene/",
+        "route": "/intelligence/hygiene/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/hygiene/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/identity/",
+        "route": "/intelligence/identity/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/identity/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/journey/",
+        "route": "/intelligence/journey/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/journey/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/now/",
+        "route": "/intelligence/now/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/now/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/releases/",
+        "route": "/intelligence/releases/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/releases/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/roadmap/",
+        "route": "/intelligence/roadmap/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/roadmap/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/sanity/",
+        "route": "/intelligence/sanity/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/sanity/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/search/",
+        "route": "/intelligence/search/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/search/"
+      },
+      {
+        "location": "https://akashic.egohygiene.io/intelligence/work/",
+        "route": "/intelligence/work/",
+        "status": 301,
+        "url": "https://egohygiene.github.io/akashic/intelligence/work/"
+      }
+    ]
+  },
+  "public_byte_verification": {
+    "status": "passed",
+    "source_commit": "a7c0a35d7153c1f3218607e9134c197636855a06",
+    "route": "https://akashic.egohygiene.io/intelligence/roadmap/",
+    "exact_public_files": [
+      {
+        "path": "intelligence/audits/index.html",
+        "sha256": "sha256:0a07326174ffc5f00741674196496c4a5fc02116c19272da9f323add8fdacd3d",
+        "bytes": 7422
+      },
+      {
+        "path": "intelligence/compare/index.html",
+        "sha256": "sha256:62417920f25be22e2e6fbb9bdd8b35cfa07040c092389452f86543865e920252",
+        "bytes": 8565
+      },
+      {
+        "path": "intelligence/dashboard/index.html",
+        "sha256": "sha256:5bca9129a63e518b9158080e4b5923e76a672fd18261f865f6e8c56ead40e4a1",
+        "bytes": 293842
+      },
+      {
+        "path": "intelligence/decisions/index.html",
+        "sha256": "sha256:e3ae4e650d953950e58387b81d44bb4345c433699a8cddcc94289fa4038152b4",
+        "bytes": 8825
+      },
+      {
+        "path": "intelligence/dependencies/index.html",
+        "sha256": "sha256:3db3f5b3dbc8720d7a5416c4988fff6d1d936a3d5051f79c858d3e29c720dfa9",
+        "bytes": 26277
+      },
+      {
+        "path": "intelligence/diagnostics/index.html",
+        "sha256": "sha256:fadd67982a15c8a6f33252bf393bf911ef831c9f3a70ca1a159e123719042ae7",
+        "bytes": 7466
+      },
+      {
+        "path": "intelligence/distribution/index.html",
+        "sha256": "sha256:a4a0dd870abec271462e2d6e924d3928b9f119a66d7d45bd1769da0a65dd1833",
+        "bytes": 7495
+      },
+      {
+        "path": "intelligence/egohygiene.png",
+        "sha256": "sha256:cc09173cd26cade507423c22c5cca914cc424563d402341310fbe796ce81951a",
+        "bytes": 52800
+      },
+      {
+        "path": "intelligence/explorer.js",
+        "sha256": "sha256:f970b078bf164b8d4e138856f4a9b923c32f74c27f26574f38d7451af37855f7",
+        "bytes": 5317
+      },
+      {
+        "path": "intelligence/github.svg",
+        "sha256": "sha256:a4113cf2c6e0e6fba99a85498e6b7c84c42d8c13928f89e0eede78bc596e0add",
+        "bytes": 2720
+      },
+      {
+        "path": "intelligence/graph.css",
+        "sha256": "sha256:c2f6c3058416596be8f16d9bdd0c85ecb8367ae1ffa3df3032e593db8b36529e",
+        "bytes": 6390
+      },
+      {
+        "path": "intelligence/graph.js",
+        "sha256": "sha256:2b4cef234dc28b6d06c77ee5b515d00a8d697125615395e898891de847672bbd",
+        "bytes": 14506
+      },
+      {
+        "path": "intelligence/health/index.html",
+        "sha256": "sha256:b388eeb75d18dad158fb810d7a0167da5eb99221daa8a56d01e30fe6cb9b8622",
+        "bytes": 30859
+      },
+      {
+        "path": "intelligence/hygiene/index.html",
+        "sha256": "sha256:dbcd49a4019bfa79a29956805158e98587b29ae802076fe1d0612e9253561c77",
+        "bytes": 7484
+      },
+      {
+        "path": "intelligence/identity/index.html",
+        "sha256": "sha256:c4829944d1b222f8a9f26c36560831f124bb6b28dd0be0ff072cae572451bcf9",
+        "bytes": 7553
+      },
+      {
+        "path": "intelligence/index.html",
+        "sha256": "sha256:6f6fe279880b373ebf004346446d6d3c51561c2386fc4ce3a9095d6d11d404b7",
+        "bytes": 281669
+      },
+      {
+        "path": "intelligence/journey/index.html",
+        "sha256": "sha256:d964f0673675ec370180233920b89b5deed68e207558068437c4ec4c83678051",
+        "bytes": 698527
+      },
+      {
+        "path": "intelligence/now/index.html",
+        "sha256": "sha256:ab87f3dd1d90fb5c5c6ad6f23588670a99f33821f070b5bd4d031eaa8eede060",
+        "bytes": 13361
+      },
+      {
+        "path": "intelligence/organization-navigation.css",
+        "sha256": "sha256:6b45b15fa951e855f04358ea51d1a4d3d650a4f557e78cd1cb8bb87645b16082",
+        "bytes": 361
+      },
+      {
+        "path": "intelligence/organization-navigation.js",
+        "sha256": "sha256:ae2a2e80ae204d0ee5a3b2c86227c51e0d99c7a2939c9d2b8f362bde5c5fc60b",
+        "bytes": 1608
+      },
+      {
+        "path": "intelligence/organization-navigation.json",
+        "sha256": "sha256:6f9ebb2941049a59f02a186d4b7d4b904004added94dc40d74fc4c8d438fd283",
+        "bytes": 223
+      },
+      {
+        "path": "intelligence/provenance.json",
+        "sha256": "sha256:3283f413f1fef88d15774459db7ea32a4638c1b7048993f7766722baf9941dca",
+        "bytes": 123807
+      },
+      {
+        "path": "intelligence/releases/index.html",
+        "sha256": "sha256:f48bbcfb14609d2f8979f79cd4a1908a3461b7906278e25d01895f00082e4107",
+        "bytes": 8959
+      },
+      {
+        "path": "intelligence/roadmap/index.html",
+        "sha256": "sha256:5a9691729d4972679ea4e4ba251bf3f6779c698f52d8343ce569c75cf71c7cae",
+        "bytes": 33917
+      },
+      {
+        "path": "intelligence/routes.json",
+        "sha256": "sha256:978e03c9b4d05ad817a9f5f8ffa4eee8b95f911dcd1dc2ee8c7eecd90c28fc3d",
+        "bytes": 9178
+      },
+      {
+        "path": "intelligence/sanity/index.html",
+        "sha256": "sha256:dfd9d1eb5c6386b16a556a90878ba03b50b11c3c4e6a1b61777a48900f59eb37",
+        "bytes": 7439
+      },
+      {
+        "path": "intelligence/search/index.html",
+        "sha256": "sha256:bb4e0f8f29f8a5be00aa8b5e2f169500acf5b8572162fdd7fa62d5e83fb5ca43",
+        "bytes": 1161133
+      },
+      {
+        "path": "intelligence/site.css",
+        "sha256": "sha256:40d229586fab31109ba2aee8b4b18f182bc7337fc73fcc3e048612a8a532895c",
+        "bytes": 59453
+      },
+      {
+        "path": "intelligence/site.js",
+        "sha256": "sha256:3d15da23640828213215e9bdf555471f870bd85684d1045ff946a9a299f3dbbe",
+        "bytes": 79827
+      },
+      {
+        "path": "intelligence/styles.css",
+        "sha256": "sha256:73ecfd498e0781f91d68246a5269ebce0a1e1ccfc778d4fed7caceea0b4a0a82",
+        "bytes": 19974
+      },
+      {
+        "path": "intelligence/summary.json",
+        "sha256": "sha256:82624bdc6ba526b6c577e095a695a00c4abe01756d95d7717d27767b2a72e7c0",
+        "bytes": 14441
+      },
+      {
+        "path": "intelligence/work/index.html",
+        "sha256": "sha256:6b420fded61bf4859054477b38d21f17ba4b7176ff5a3a3291dc9f63023d3eaf",
+        "bytes": 34215
+      },
+      {
+        "path": "intelligence/build-manifest.json",
+        "sha256": "sha256:12573747f8e82891f7577ab1e525eb9a3230dbc77bb36805f6348fd325bf8dbd",
+        "bytes": 7694
+      },
+      {
+        "path": "index.html",
+        "sha256": "sha256:b1e9f079887616847627786a5d930f6a137fb0bccf52aecbb8a9d1f1e976201e",
+        "bytes": 351574
+      }
+    ],
+    "record_written_at": "2026-12-13T00:25:04.233739+00:00"
+  },
+  "browser_verification": {
+    "status": "passed",
+    "scope": "Actual canonical public native Roadmap reader acceptance. No fixtures/intercepts/browser response substitution. Artifact and deployment identities qualified separately.",
+    "source": "a7c0a35d7153c1f3218607e9134c197636855a06",
+    "generator": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+    "layouts": [
+      {
+        "name": "desktop-dark",
+        "states": [
+          "complete",
+          "active",
+          "blocked",
+          "planned",
+          "planned"
+        ],
+        "source_links": 5,
+        "organization_return": "https://egohygiene.github.io/.github/intelligence/?repository=egohygiene%2Fakashic&view=roadmap",
+        "initial": {
+          "viewport": 1440,
+          "body": 1440,
+          "document": 1440
+        },
+        "after": {
+          "viewport": 1440,
+          "body": 1440,
+          "document": 1440
+        },
+        "native_details_keyboard": true,
+        "filters_history": true
+      },
+      {
+        "name": "mobile-light",
+        "states": [
+          "complete",
+          "active",
+          "blocked",
+          "planned",
+          "planned"
+        ],
+        "source_links": 5,
+        "organization_return": "https://egohygiene.github.io/.github/intelligence/?repository=egohygiene%2Fakashic&view=roadmap",
+        "initial": {
+          "viewport": 390,
+          "body": 390,
+          "document": 390
+        },
+        "after": {
+          "viewport": 390,
+          "body": 390,
+          "document": 390
+        },
+        "native_details_keyboard": true,
+        "filters_history": true
+      },
+      {
+        "name": "mobile-nojs",
+        "states": [
+          "complete",
+          "active",
+          "blocked",
+          "planned",
+          "planned"
+        ],
+        "source_links": 5,
+        "organization_return": "https://egohygiene.github.io/.github/intelligence/?repository=egohygiene%2Fakashic&view=roadmap",
+        "initial": {
+          "viewport": 390,
+          "body": 390,
+          "document": 390
+        },
+        "after": {
+          "viewport": 390,
+          "body": 390,
+          "document": 390
+        },
+        "native_details_keyboard": true,
+        "filters_history": false
+      },
+      {
+        "name": "narrow-nojs",
+        "states": [
+          "complete",
+          "active",
+          "blocked",
+          "planned",
+          "planned"
+        ],
+        "source_links": 5,
+        "organization_return": "https://egohygiene.github.io/.github/intelligence/?repository=egohygiene%2Fakashic&view=roadmap",
+        "initial": {
+          "viewport": 320,
+          "body": 320,
+          "document": 320
+        },
+        "after": {
+          "viewport": 320,
+          "body": 320,
+          "document": 320
+        },
+        "native_details_keyboard": true,
+        "filters_history": false
+      }
+    ],
+    "errors": [],
+    "known_owner_wording": "Native a941 completion wording reflects canonical declaration; it does not establish new human verification.",
+    "record_written_at": "2026-12-13T00:24:40.693397+00:00"
+  },
+  "compare_seed": {
+    "snapshot_upload": "success",
+    "artifact_id": 16647365715,
+    "comparison_status": "unavailable",
+    "baseline_state": "missing",
+    "retention_days": 30,
+    "scope": "Exact current native snapshot seed retained; missing baseline remains unavailable and no Compare result is invented."
+  },
+  "prior_failure": {
+    "record": "docs/evidence/akashic-roadmap-delivery-197-2026-12-13.json",
+    "run": 49036957168,
+    "url": "https://github.com/egohygiene/akashic/actions/runs/49036957168",
+    "source_commit": "9492522461d33f53a098653672fab1641ff69f00",
+    "conclusion": "failure",
+    "failure_step": "Verify complete Pages artifact",
+    "deployment": "skipped",
+    "diagnosis": {
+      "field": "source_collection.domains.roadmap.runtime.egolint_sha256",
+      "local_build": "0a5a6ddc760f7f7a741a2f3d2087d1d6c245b38bebabd578ac029ca8f2f372e3",
+      "github_build": "e4a176eeda39f62fbe282203399e19282bc06e2c8fb3c94a661917c3c4192e5a",
+      "runtime_lock": "44e9b34d5c2531c5c8c4cae83111146f4e812a0188bb665288e69af4bfdfdb6c",
+      "source_owner_pins": "unchanged",
+      "explanation": "The native action compiles the pinned owner on the trusted runner and records that executable's digest. A checksum of a locally compiled executable is not a portable release checksum.",
+      "repair": "Require a recorded lowercase SHA-256 executable digest; retain the exact runtime lock, owner revisions, represented source, coverage, freshness and validation gates."
+    },
+    "preservation": "Original failed attempt, native captures/seed identities and original clocks are retained unchanged."
+  },
+  "acceptance_rows": [
+    {
+      "criterion": "Reviewed canonical five-step input",
+      "status": "passed",
+      "evidence": [
+        "reviewed_source",
+        "native_source.roadmap_receipt"
+      ]
+    },
+    {
+      "criterion": "Reproducible source/evidence inputs",
+      "status": "passed",
+      "evidence": [
+        "deterministic_build",
+        "compare_seed",
+        "verified_archive_digests"
+      ]
+    },
+    {
+      "criterion": "Real quests with truthful incomplete/unknown states",
+      "status": "passed",
+      "evidence": [
+        "native_source",
+        "browser_verification"
+      ]
+    },
+    {
+      "criterion": "Preserved non-Intelligence consumer routes",
+      "status": "passed",
+      "evidence": [
+        "composition",
+        "public_byte_verification"
+      ]
+    },
+    {
+      "criterion": "Keyboard, narrow screen, source links and no-JavaScript",
+      "status": "passed",
+      "evidence": [
+        "browser_verification"
+      ]
+    },
+    {
+      "criterion": "Public source/provenance matches represented revision",
+      "status": "passed",
+      "evidence": [
+        "workflow_live_verification",
+        "public_byte_verification",
+        "native_source.snapshot_bundle_boundary"
+      ]
+    },
+    {
+      "criterion": "Separate build/artifact/deployment/verification/rollback records",
+      "status": "passed",
+      "evidence": [
+        "run",
+        "artifacts",
+        "deployment_receipt",
+        "workflow_live_verification",
+        "read_only_pr_rollback",
+        "prior_failure"
+      ]
+    },
+    {
+      "criterion": "Local and accepted deployed refresh path documented",
+      "status": "passed",
+      "evidence": [
+        "docs/repository-intelligence-roadmap.md"
+      ]
+    },
+    {
+      "criterion": "Scoped fleet capability campaign record",
+      "status": "pending maintainer record",
+      "evidence": [
+        "https://github.com/egohygiene/pace/issues/31",
+        "https://github.com/egohygiene/pace/issues/13"
+      ]
+    }
+  ],
+  "continuing_boundaries": [
+    "Search42 stays paused; no research, device/model gate or human acceptance is inferred.",
+    "Identity235 source/rights/usage human gate remains held; no creative pack adoption.",
+    "Relay112/113 remain open for broader owner acceptance; this single consumer proof does not close or complete them.",
+    "Roadmap intent remains2026-09-22/stale and EgoLint ADR/history conformance remains incomplete.",
+    "No new rollback deployment, registry, framework, normalizer, route alias or publisher is selected.",
+    "This documentation successor records the accepted source a7c0a35; its own containing revision is not claimed as a newly deployed source.",
+    "The historical local55d7 canary and earlier235 failure/recovery records remain separately dated."
+  ]
+}

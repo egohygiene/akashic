@@ -7,25 +7,26 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:15:15Z'
+  updated_at: '2026-12-13T00:36:27Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Complete issue197 actual-source native Roadmap delivery through the existing publisher; repair
-    the runner-specific executable checksum gate while preserving source and human-review boundaries.
+  purpose: Record completed actual-source native Roadmap technical acceptance at a7c0a35 and preserve distinct
+    failed, quality, rollback and campaign states.
   includes:
-  - Merged239 canonical Roadmap source, five IDs/criteria/dependencies and historical intent retained;243
-    resource preserved.
-  - Runner-specific EgoLint binary digest recorded; exact runtime lock, immutable owners, source and coverage
-    gates retained.
-  - Actual merged-source publisher49036957168 captures/snapshot retained; current deployment remains unqualified
-    until a reviewed repair publishes.
-  excludes: &id001
-  - No Search42 research resume, completion inference, ratification or Identity235 source/rights/usage approval.
-  - No deployment or populated live acceptance inferred from native build or snapshot-artifact success.
-  - Fixed555/cfa/969a rollback and earlier235 failure/recovery histories remain unchanged.
+  - Actual49044990654 publisher/source/artifact/deployment/live evidence at a7c0a35;34exact public files and4real
+    browser layouts.
+  - Separate read-only fixed rollback proof49044960078, original failed publisher49036957168 and independent
+    localization quality failures.
+  - Documentation-only acceptance successor preserving source clocks, prior repair ancestry and existing sole
+    publisher.
+  excludes:
+  - No new source intent, functional/workflow changes, native observation, deployment or rollback deployment.
+  - Search42 research remains paused; Identity235 source/rights/usage human gate remains held.
+  - No inferred closure of broader Relay112/113 or all repository quality checks; localization discovery comparison
+    remains failed.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -44,49 +45,54 @@ scope:
   - docs/evidence/akashic-roadmap-197-2026-12-10.json
   - docs/evidence/akashic-native-owner-successor-2026-12-09.json
   - docs/evidence/akashic-roadmap-delivery-197-2026-12-13.json
+  - docs/evidence/akashic-roadmap-live-197-2026-12-13.json
 work:
-  objective: Repair native Roadmap publication admission and qualify actual final-source artifacts, deployment
-    provenance and live reader acceptance.
+  objective: Publish the dated actual-source acceptance record, then record Akashic Roadmap in its scoped
+    Pace campaign before issue197 closure.
   success_conditions:
-  - Preserve merged canonical source intent, five stable steps, Search42 pause and235 human gate.
-  - Require exact source/runtime lock/owners, recorded executable digest and truthful stale/incomplete evidence.
-  - Existing publisher retains current source captures, native snapshot, duplicate bundle, composition and
-    deployment receipts.
-  - Public provenance and populated keyboard/narrow/noJS route match the represented revision; recovery evidence
-    stays separate.
+  - Keep accepted a7c0a35 source, a941 generator, 2026-12-13T00:20:52Z capture and 2026-09-22 stale intent
+    clocks exact.
+  - Record two equal native builds, retained native seed/composed artifact, non-clobber, successful deployment/receipt
+    and live evidence separately.
+  - Preserve failed49036957168, fixed PRrollback49044960078 and PR/main localization quality failures without
+    promoting human approval.
+  - Complete technical197 criteria only for the accepted source; leave campaign record/closure as maintainer
+    follow-up.
   active_issue:
     provider: github
     id: egohygiene/akashic#197
     url: https://github.com/egohygiene/akashic/issues/197
   next:
     kind: action
-    id: publish-reviewed-runner-provenance-fix
-    description: Root reviews/pushes the bounded gate repair and obtains existing Pages current publication
-      on actual merged source; inspect artifacts and live route before claiming197 acceptance.
+    id: record-scoped-roadmap-capability-and-close-197
+    description: Publish this documentation-only acceptance successor and dated actual outcome, update the
+      scoped Pace31/13 capability record, then reconcile197 closure without closing broader owner or human-review
+      gates.
     readiness: ready
     references:
     - https://github.com/egohygiene/akashic/issues/197
-    - https://github.com/egohygiene/akashic/actions/runs/49036957168
+    - https://github.com/egohygiene/pace/issues/31
+    - https://github.com/egohygiene/pace/issues/13
     depends_on: []
 state:
   base:
-    revision: 99f96642ac5efab13bfedd5ea6c2d8da4cb898b2
+    revision: a7c0a35d7153c1f3218607e9134c197636855a06
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:15:15Z'
+    verified_at: '2026-12-13T00:36:27Z'
   candidate:
-    branch: agent/akashic-197-live-acceptance-20261213
+    branch: agent/akashic-197-acceptance-record-20261213
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
-    status: partial
-    observed_at: '2026-12-13T00:15:15Z'
-    default_branch_revision: 99f96642ac5efab13bfedd5ea6c2d8da4cb898b2
+    status: verified
+    observed_at: '2026-12-13T00:36:27Z'
+    default_branch_revision: a7c0a35d7153c1f3218607e9134c197636855a06
     issue_state: open
     pull_request_state: not-applicable
-    notes: Merged-source49036957168 retained captures and snapshot but failed strict binary checksum gate;
-      deployment skipped. Canonical served provenance still2edfe/a941, generated2026-12-09. No populated live197
-      acceptance.
+    notes: Provider run49044990654/sourcea7c0a35 succeeded through deployment, receipt and live verification
+      at00:24:06; subsequent real reader/34file byte checks passed. Recheck at00:36 confirms run conclusion
+      and open197. Original capture/source clocks retained; this docs revision is not a new deployed subject.
   parallel_changes:
   - provider: github
     id: egohygiene/relay#112
@@ -95,31 +101,55 @@ state:
     id: egohygiene/relay#113
     url: https://github.com/egohygiene/relay/issues/113
   - provider: github
-    id: egohygiene/relay#151
-    url: https://github.com/egohygiene/relay/issues/151
-  - provider: github
     id: egohygiene/akashic#235
     url: https://github.com/egohygiene/akashic/issues/235
+  - provider: github
+    id: egohygiene/pace#31
+    url: https://github.com/egohygiene/pace/issues/31
+  - provider: github
+    id: egohygiene/pace#13
+    url: https://github.com/egohygiene/pace/issues/13
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:15:15Z'
+  reviewed_at: '2026-12-13T00:36:27Z'
   reviewed_by: Codex
   evidence:
-  - command: Provider run49036957168 jobs/logs/artifacts and canonical public provenance
-    outcome: failed
-    observed_at: '2026-12-13T00:15:15Z'
-    notes: Two native builds and snapshot16642714024 succeeded; exact Roadmap consumer gate rejected runner
-      ELF digest; deployment skipped. Public source remains2edfe.
-  - command: Focused publication/workflow regression checks and actual retained native provider receipt
+  - command: Actual publisher49044990654 jobs/artifacts/consumer deployment receipt and live report
     outcome: passed
-    observed_at: '2026-12-13T00:15:15Z'
-    notes: 19 Node checks, syntax and diff hygiene passed. Real9492522 review receipt admits unchanged lock/owner
-      inputs with GHA binarye4a176ee; four corrupt actualreceipt controls reject.
-  - command: Actual repaired-source publisher, composed artifact, deployment/live and recovery
-    outcome: not-run
-    observed_at: '2026-12-13T00:15:15Z'
-    notes: Root owns all provider writes. No new deployment, live qualification or rollback rehearsal inferred.
-  environment_limitations: *id001
+    observed_at: '2026-12-13T00:24:06.770Z'
+    notes: Sourcea7c0a35/a941; currentreview/build/deploy/receipt/live allsuccess. Native seed16647365715
+      and composition/composed/deployment/live artifacts retained;8downloaded current archives match provider
+      digest.
+  - command: Actual canonical public-byte and populated browser acceptance
+    outcome: passed
+    observed_at: '2026-12-13T00:25:04.233739+00:00'
+    notes: 34public files exact vs composed artifact;4layouts1440/390/390noJS/320noJS,5quests/sourcehrefs,
+      keyboard, filters/history/reset, orgreturn, nooverflow/errors.72consumer files/6routes preserved. Individual
+      original record clocks remain in dated evidence.
+  - command: Read-only PR49044960078 fixed rollback and separate original failed publisher49036957168
+    outcome: passed
+    observed_at: '2026-12-13T00:36:27Z'
+    notes: PRfixed cfa0cb3/55587de expected==actual969a digest; deployment skipped. Original current failure/captures/seed/clocks
+      preserved unchanged. No new rollback deployment claimed.
+  - command: Independent quality PR49044959846 and main49044990326
+    outcome: failed
+    observed_at: '2026-12-13T00:36:27Z'
+    notes: Localization discovery report differs from research/search/results/localization-discovery-v1.json.
+      Publisher success does not claim all quality checks pass.
+  - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets, report integrity/privacy
+      and docs-only diff
+    outcome: passed
+    observed_at: '2026-12-13T00:39:27Z'
+    notes: Only acceptance report, Roadmap guide and checkpoint change; functional19check repair proof remains
+      historical. No native replay, source-clock reset or republish performed.
+  environment_limitations:
+  - Technical197 acceptance is complete at exact a7c0a35; scoped Pace capability record and issue closure
+    remain pending maintainer action.
+  - Broader Relay112/113 acceptance, Search42 pause, Identity235 human gate and independent localization quality
+    failure remain distinct.
+  - Read-only fixed rollback proof is separate from prior actual recovery deployments; no new rollback deployment
+    selected.
+  - Containing documentation revision is not claimed as a new native/published source.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -134,52 +164,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# Akashic native Roadmap delivery
+# Akashic native Roadmap acceptance
 
 ## Purpose and precedence
 
-User/runtime instructions, canonical sources and actual provider outcomes outrank this local handoff. ROADMAP.md owns intent; Akashic retains its sole Pages publisher.
+User/runtime instructions, canonical sources and actual provider outcomes outrank this checkpoint. ROADMAP.md owns intent; Akashic's existing workflow remains the sole Pages publisher.
 
 ## Resume protocol
 
-Read #197, the [dated delivery record](docs/evidence/akashic-roadmap-delivery-197-2026-12-13.json), strict publication profile and current workflow. Preserve original attempt clocks and distinguish capture, artifact, deployment and live stages.
+Read the [actual-source acceptance record](docs/evidence/akashic-roadmap-live-197-2026-12-13.json), Roadmap guide and original failed-attempt record. Keep represented source, evidence capture, publication, live verification and campaign record distinct.
 
 ## Current objective and success conditions
 
-Qualify actual-source native Roadmap delivery. Keep all five source IDs, criteria, outcomes and dependencies, Q03 blocked/Q02 active, the 2026-09-22 intent clock, Search42 pause and Identity235 human gate.
+Record completed technical197 acceptance at a7c0a35/a941, then update the scoped Pace campaign before issue closure. Keep the five source IDs/states/criteria/dependencies, Q03 blocked/Q02 active, September22 intent clock, Search42 pause and Identity235 human gate.
 
 ## State snapshot
 
-Main99f9664 includes reviewed239 merge9492522 and resource243. Push49036957168 generated duplicate native bundles and snapshot seed16642714024 but failed the consumer Roadmap gate, so deployment was skipped. Public provenance still represents2edfe/a941, generated2026-12-09.
+Maina7c0a35 includes reviewed239/244 and preserves resource243 plus518 repair ancestry. Actual push49044990654 completed successfully at00:24:11Z. Its capture remains00:20:52Z; native intent stays stale and EgoLint conformance incomplete. Issue197 was open when rechecked00:36:27Z. This documentation successor records that accepted source; it is not a new publication.
 
 ## Completed and material changes
 
-The gate had mistaken local compiled EgoLint executable0a5a6dd for a portable release checksum. Actual native GHA receipt records binarye4a176ee with the same exact runtime lock44e9b34 and four immutable owner revisions. The bounded repair requires a recorded lowercase SHA-256 digest while retaining exact runtime lock/owners, represented source, coverage and conformance checks.
+The dated report binds native capture/snapshot, equal current builds, composed artifact,72preserved consumer files/6routes, consumer deployment receipt and19canonical/19redirect-only fallback checks. Eight current archive digests match provider identity. The guide records actual source acceptance and the existing repeatable refresh path.
 
 ## Validation and review evidence
 
-Nineteen focused publication/workflow checks, edited-file syntax and diff hygiene pass. The actual retained native9492522 review receipt admits under the repaired gate; corrupt source, owner, lock and missing digest controls reject. Earlier55d7 local native/browser checks remain historical and were not replayed as new-source acceptance.
+Thirty-four public files match retained composed bytes. Four real browser layouts cover desktop1440, mobile390 and noJS390/320, all5quests/pinned source links, keyboard controls, filters/history/reset and organization return without overflow/errors. Read-only PR49044960078 rebuilt frozen cfa0cb3/55587de and matched exact969a digest; PRdeployment stayed skipped. No new rollback deployment is claimed.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The reviewed repair still needs actual final-source current publisher, composed artifact, deployment receipt, public-byte verification and populated keyboard/narrow/noJS acceptance. A snapshot seed from a failed publisher does not prove deployment. #235 human source/rights/usage facts remain absent.
+Technical197 criteria are complete; scoped Pace31/13 recording and issue closure remain maintainer follow-up. Independent quality PR49044959846/main49044990326 fail the localization discovery report comparison. Broader Relay112/113 acceptance and235human facts remain open. Native completion wording reflects canonical declaration, not new human verification.
 
 ## Next dependency-ready work
 
-Root publishes the bounded repair through review and the existing current workflow. Inspect exact source captures, native snapshot seed, equal bundles, composition evidence and deployment receipt before accepting live behavior. A manual current dispatch is needed only if the reviewed merge does not trigger a legitimate push run.
+Root publishes this documentation-only successor and dated actual outcome, records Akashic Roadmap in the scoped Pace campaign, then reconciles197 closure. Preserve wider owner, Search42 and235human gates. Do not republish merely to retime this record.
 
 ## Parallel changes and reconciliation
 
-Relay112/113 and151 owner work remains independently qualified. Current a941 generator, eighteen native routes, sole deployer, consumer composition boundary and fixed555/cfa/969a rollback are unchanged. Earlier235 failures and recovery records remain distinct.
+Original failed49036957168 and earlier235 failures/recovery histories are unchanged. Fixed555/cfa/969a rollback remains exact. Relay112/113 and broader fleet/Identity acceptance are independently owned; this canary proves one actual consumer only.
 
 ## Privacy and redaction
 
-Only public source IDs, digests, bounded diagnostics and actual provider clocks enter this handoff. No credentials, private paths, provider identity or human approval is fabricated.
+Only public source/artifact IDs, digests, closed scope and actual clocks are recorded. No raw provider capture, process log, credential, private path or human approval enters the report.
 
 ## Handoff update protocol
 
-Update exact provider/artifact/deployment/live outcomes separately. Retain failed attempts and original clocks. Validate strict formats, negative controls, twelve headings and budgets. The containing revision remains null.
+Preserve original clocks and failed attempts. Update campaign/issue state only after actual provider writes. Validate strict formats, negative controls, twelve headings and budgets. The containing revision remains null.
 
 ## Compaction and supersession
 
-Git and linked evidence preserve earlier phases. No new source catalog, normalizer, deployer, strategic priority or human disposition is introduced. Do not close197 from local gate success.
+Git and linked evidence retain previous local/failed/hosted phases. This successor changes no source intent, runtime pin, functional behavior, deployment authority or human disposition.
