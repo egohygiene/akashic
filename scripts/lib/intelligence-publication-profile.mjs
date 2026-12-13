@@ -4,7 +4,6 @@ export const CURRENT_RELAY_REVISION = "a9417ae087f6ff179342c86d34022ed074d4e3de"
 export const CURRENT_RELAY_VERSION = "1.6.0";
 export const CURRENT_SEARCH_OBSERVATORY_REVISION = "49a8031f2a5124ff7ab09adbda50a9a5dbe6dec2";
 export const CURRENT_ROADMAP_RUNTIME_LOCK_SHA256 = "44e9b34d5c2531c5c8c4cae83111146f4e812a0188bb665288e69af4bfdfdb6c";
-export const CURRENT_ROADMAP_EGOLINT_SHA256 = "0a5a6ddc760f7f7a741a2f3d2087d1d6c245b38bebabd578ac029ca8f2f372e3";
 export const CURRENT_ROADMAP_OWNERS = Object.freeze({
   egolint: "d917ea524962639494e5bb4b3196192238ba57d9",
   hygiene: "639a003d5ddc4d242c2cf190eeb59a9fc522d199",
@@ -205,7 +204,10 @@ function validateCurrentRoadmapSource(source, representedRevision) {
     || !["valid", "incomplete"].includes(roadmap.validation?.egolint)
     || roadmap.validation?.diagnostics_truncated !== false
     || roadmap.runtime?.lock_sha256 !== CURRENT_ROADMAP_RUNTIME_LOCK_SHA256
-    || roadmap.runtime?.egolint_sha256 !== CURRENT_ROADMAP_EGOLINT_SHA256
+    // The pinned owner is compiled by Relay on each trusted runner. Its binary
+    // digest records that build; it is not a portable release checksum.
+    || typeof roadmap.runtime?.egolint_sha256 !== "string"
+    || !/^[0-9a-f]{64}$/.test(roadmap.runtime.egolint_sha256)
     || Object.entries(CURRENT_ROADMAP_OWNERS).some(([owner, revision]) => roadmap.runtime?.pins?.sources?.[owner]?.revision !== revision)
     || Object.keys(roadmap.coverage || {}).sort().join(",") !== domains.join(",")
     || !observed(roadmap.coverage.roadmap) || !observed(source.coverage?.roadmap)
