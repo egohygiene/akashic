@@ -6,10 +6,11 @@ normalizes it before rendering `/intelligence/roadmap/`. Generated projection,
 snapshot, receipt and HTML files are derived evidence, never another authored
 roadmap. Akashic's existing Pages workflow remains the only deployer.
 
-## Source reconciliation proposed in #197
+## Reviewed source reconciliation in #197
 
 The five stable IDs, outcomes, exit criteria, issue references and dependency
-edges are preserved. The only proposed step-state change is `AKA-Q03` from
+edges are preserved. [PR #239](https://github.com/egohygiene/akashic/pull/239)
+changed only the declared step state `AKA-Q03` from
 `ready` to `blocked`: its declared prerequisite `AKA-Q02` remains `active`, and
 [#42](https://github.com/egohygiene/akashic/issues/42) explicitly keeps the
 search research track paused. This does not resume that track or infer human
@@ -27,6 +28,41 @@ The former `/roadmap/` declaration is aligned to the already implemented native
 root alias. The eighteen native routes, contextual organization returns,
 consumer baseline, branding and fixed rollback profile remain independently
 enforced by the existing publisher.
+
+## Accepted actual-source publication
+
+The [2026-12-13 acceptance record](evidence/akashic-roadmap-live-197-2026-12-13.json)
+qualifies source `a7c0a35d7153c1f3218607e9134c197636855a06` through the existing
+Relay `a9417ae087f6ff179342c86d34022ed074d4e3de` publisher. Actual push
+[run 49044990654](https://github.com/egohygiene/akashic/actions/runs/49044990654)
+passed native review, two equal current builds, composition, Pages deployment,
+deployment receipt and canonical/fallback live verification. The represented
+source's capture clock remains **2026-12-13T00:20:52Z**; its September intent
+clock is unchanged and stale, with EgoLint conformance still incomplete.
+
+The retained native snapshot, composed-site and receipt artifacts bind that
+same source. All 32 manifest payload files, the manifest and consumer root—34
+public files—were byte-equal to the retained composed site. Composition preserved
+72 consumer files and six routes. Real populated-route checks passed at desktop
+1440 pixels, mobile 390 pixels, and no-JavaScript 390/320 pixels, including all
+five pinned source links, keyboard controls, filters/history and no overflow or
+browser errors. This is actual-source acceptance, separate from the earlier
+local canary.
+
+Read-only [PR run 49044960078](https://github.com/egohygiene/akashic/actions/runs/49044960078)
+also rebuilt the unchanged fixed rollback source and matched its exact
+`969a3f82…` site digest; PR deployment stayed skipped. No new rollback deployment
+is claimed. The prior failed publisher `49036957168` and its clocks/artifacts
+remain in the earlier delivery record. Independent PR/main quality runs still
+fail the localization discovery report comparison; successful publication does
+not claim that all quality checks passed.
+
+The technical source/evidence/delivery criteria for #197 are complete at the
+represented source. Its scoped Pace campaign record and issue closure remain
+maintainer follow-up. Broader Relay #112/#113 acceptance, the #42 research pause
+and #235 human source/rights/usage gate remain separate. This documentation
+successor records the accepted source and does not claim its containing commit
+as a new publication.
 
 ## Repeatable local refresh
 
@@ -86,17 +122,18 @@ checksum. The consumer requires the recorded digest while retaining the exact
 runtime lock, owner, source, coverage and validation bindings. The
 [2026-12-13 delivery record](evidence/akashic-roadmap-delivery-197-2026-12-13.json)
 preserves the merged-source attempt that exposed this distinction, its retained
-captures and snapshot, and the separate outstanding deployment/live gates.
+captures and snapshot. The later acceptance record above supplies the distinct
+successful deployment and live outcomes without replacing that failure.
 
-## Maintainer review questions
+## Continuing source boundaries
 
-- Keep the proposed `AKA-Q03: blocked` declaration while `AKA-Q02`'s criteria
-  remain unchecked, or supply explicit step-level acceptance for a different
-  prerequisite disposition? Issue closure alone is insufficient.
+- Keep the reviewed `AKA-Q03: blocked` declaration while `AKA-Q02`'s criteria
+  remain unchecked. A different prerequisite disposition requires explicit
+  step-level acceptance; issue closure alone is insufficient.
 - The search track stays paused. Any later resume belongs to #42 and its
   existing independent human, device and model gates.
-- Is a compatibility redirect from the old `/roadmap/` declaration needed?
-  None is selected here; any new alias needs consumer-owned route review.
+- No compatibility redirect from the old `/roadmap/` declaration is selected;
+  any new alias needs consumer-owned route review.
 
 The source conflict and its proposal are distinct from the separate native
 Identity pack's missing human source/rights/usage record in #235. This pilot
