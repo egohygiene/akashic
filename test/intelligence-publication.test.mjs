@@ -10,7 +10,6 @@ import {
   CURRENT_RELAY_REVISION,
   CURRENT_RELAY_VERSION,
   CURRENT_ROUTES,
-  CURRENT_ROADMAP_EGOLINT_SHA256,
   CURRENT_ROADMAP_OWNERS,
   CURRENT_ROADMAP_RUNTIME_LOCK_SHA256,
   CURRENT_SEARCH_OBSERVATORY_REVISION,
@@ -57,7 +56,7 @@ function publicationFixture(mutate = () => {}) {
           repository: "egohygiene/akashic", source_commit: representedRevision, observed_at: observedAt,
           roadmap_sha256: "d".repeat(64), projection_sha256: "e".repeat(64), snapshot_sha256: "f".repeat(64),
           maximum_intent_age_days: 30, intent_freshness: "stale", reference_count: 10,
-          runtime: { lock_sha256: CURRENT_ROADMAP_RUNTIME_LOCK_SHA256, egolint_sha256: CURRENT_ROADMAP_EGOLINT_SHA256,
+          runtime: { lock_sha256: CURRENT_ROADMAP_RUNTIME_LOCK_SHA256, egolint_sha256: "a".repeat(64),
             pins: { sources: Object.fromEntries(Object.entries(CURRENT_ROADMAP_OWNERS).map(([owner, revision]) => [owner, { revision }])) } },
           validation: { hygiene: "valid", coverage: "valid", observatory: "normalized", egolint: "incomplete", diagnostics_truncated: false },
           coverage
@@ -173,6 +172,29 @@ test("no-capture review retains Roadmap and Journey without promoting stale inte
   assert.equal(provenance.source_collection.domains.roadmap.validation.egolint, "incomplete");
   provenance.source_collection.domains.roadmap.validation.diagnostics_truncated = true;
   assert.throws(() => validateCurrentSourcePlan(provenance, representedRevision), /canonical Roadmap/);
+});
+
+test("Roadmap records runner-specific executable bytes while retaining immutable runtime admission", async () => {
+  // Actual native builds of the same pinned owner: local qualification and
+  // GitHub run 49036957168. The owner lock fixes source inputs, not ELF bytes.
+  for (const binaryDigest of [
+    "0a5a6ddc760f7f7a741a2f3d2087d1d6c245b38bebabd578ac029ca8f2f372e3",
+    "e4a176eeda39f62fbe282203399e19282bc06e2c8fb3c94a661917c3c4192e5a"
+  ]) {
+    const fixture = publicationFixture(({ provenance }) => {
+      provenance.source_collection.domains.roadmap.runtime.egolint_sha256 = binaryDigest;
+    });
+    await assert.doesNotReject(verifyPublicationOnce(fixture.options, fixture.fetchImplementation));
+  }
+  for (const [label, mutate] of [
+    ["missing executable digest", (runtime) => { delete runtime.egolint_sha256; }],
+    ["malformed executable digest", (runtime) => { runtime.egolint_sha256 = "unverified"; }],
+    ["changed owner lock", (runtime) => { runtime.lock_sha256 = "0".repeat(64); }],
+    ["changed owner revision", (runtime) => { runtime.pins.sources.egolint.revision = "0".repeat(40); }]
+  ]) {
+    const fixture = publicationFixture(({ provenance }) => mutate(provenance.source_collection.domains.roadmap.runtime));
+    await assert.rejects(verifyPublicationOnce(fixture.options, fixture.fetchImplementation), /canonical Roadmap/, label);
+  }
 });
 
 test("publication verifier rejects mutable or unreviewed publisher selections before fetching", async () => {
