@@ -189,6 +189,8 @@ test("Roadmap records runner-specific executable bytes while retaining immutable
   for (const [label, mutate] of [
     ["missing executable digest", (runtime) => { delete runtime.egolint_sha256; }],
     ["malformed executable digest", (runtime) => { runtime.egolint_sha256 = "unverified"; }],
+    ["array executable digest", (runtime) => { runtime.egolint_sha256 = ["a".repeat(64)]; }],
+    ["object executable digest", (runtime) => { runtime.egolint_sha256 = { sha256: "a".repeat(64) }; }],
     ["changed owner lock", (runtime) => { runtime.lock_sha256 = "0".repeat(64); }],
     ["changed owner revision", (runtime) => { runtime.pins.sources.egolint.revision = "0".repeat(40); }]
   ]) {

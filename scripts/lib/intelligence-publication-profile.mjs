@@ -206,7 +206,8 @@ function validateCurrentRoadmapSource(source, representedRevision) {
     || roadmap.runtime?.lock_sha256 !== CURRENT_ROADMAP_RUNTIME_LOCK_SHA256
     // The pinned owner is compiled by Relay on each trusted runner. Its binary
     // digest records that build; it is not a portable release checksum.
-    || !/^[0-9a-f]{64}$/.test(roadmap.runtime?.egolint_sha256 || "")
+    || typeof roadmap.runtime?.egolint_sha256 !== "string"
+    || !/^[0-9a-f]{64}$/.test(roadmap.runtime.egolint_sha256)
     || Object.entries(CURRENT_ROADMAP_OWNERS).some(([owner, revision]) => roadmap.runtime?.pins?.sources?.[owner]?.revision !== revision)
     || Object.keys(roadmap.coverage || {}).sort().join(",") !== domains.join(",")
     || !observed(roadmap.coverage.roadmap) || !observed(source.coverage?.roadmap)
