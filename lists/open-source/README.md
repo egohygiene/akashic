@@ -20,6 +20,7 @@ Part of [akashic](../../README.md), the Ego Hygiene knowledge collection.
 ## Collections
 
 - [Awesome CLI Apps](https://github.com/agarrharr/awesome-cli-apps) - Curated collection of command-line applications for development, productivity, files, media, networking, and system administration.
+- [Awesome Open Source Apps](https://github.com/open-lists/awesome-open-source-apps) - Curated collection of open-source apps for everyday use on macOS, Windows, Linux, Android, and iOS, grouped by notes, tasks, communication, media, file sync, networking, and system tools. <!-- akashic-meta: {"id":"open-lists-awesome-open-source-apps","resourceType":"repository","role":"discovery","authority":"community","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"none","license":"public-domain","status":"active","volatility":"medium","reviewTier":"annual"} -->
 - [Awesome Open Source Systems](https://github.com/ishanvyas22/awesome-open-source-systems) - Curated collection of free and open-source systems grouped by practical use case.
 - [Awesome Open-Source Software](https://github.com/sereneblue/awesome-oss) - Curated collection of open-source software organized by application and use case.
 - [Awesome Pydantic](https://github.com/Kludex/awesome-pydantic) - Curated collection of Pydantic libraries, integrations, tools, and learning resources.

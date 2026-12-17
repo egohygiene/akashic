@@ -40,7 +40,7 @@ Need help covering essentials? Start with [If you're broke](docs/if-youre-broke.
 - [Housing, Home, and Utilities](lists/housing-home-and-utilities/README.md) - U.S. renting, homebuying, mortgage help, repairs, accessibility adaptations, property insurance, and utilities. **24 resources.**
 - [Legal Help and Law](lists/legal-help-and-law/README.md) - Free and low-cost legal help, courts, lawyers, rights, research, legal news, professional systems, and access-to-justice tools. **349 resources.**
 - [Neuroscience](lists/neuroscience/README.md) - Brain atlases, open data, neuroimaging, electrophysiology, computational models, standards, education, and research communities. **86 resources.**
-- [Open Source](lists/open-source/README.md) - Open source collections, community governance, foundations, history, licensing, and general programs. **156 resources.**
+- [Open Source](lists/open-source/README.md) - Open source collections, community governance, foundations, history, licensing, and general programs. **157 resources.**
 - [Open Source Sustainability and Support](lists/open-source-sustainability-and-support/README.md) - Grants, sponsorship, fiscal hosting, infrastructure, maintenance, advertising, pledges, legal help, and patent defense. **41 resources.**
 - [Personal Finance and Insurance](lists/personal-finance-and-insurance/README.md) - U.S. everyday money, savings, investing, retirement, insurance decisions, and consumer help. **22 resources.**
 - [Philosophy and Practical Wisdom](lists/philosophy-and-practical-wisdom/README.md) - Philosophical reasoning, values, knowledge, reality, mind, politics, art, meaning, primary texts, and multiple traditions for ordinary life. **17 resources.**
