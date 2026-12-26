@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-12-26
 governed_by:
   - architecture-purpose
 depends_on:
@@ -43,6 +43,8 @@ valuable public resources are fragmented across search results, unstable bookmar
 The enduring value is a trustworthy, portable capability that remains useful when its implementation, delivery channel, or surrounding platform changes.
 
 ## Scope boundaries
+
+Within the Second Brain, Akashic curates public resources for everyone. A reader can use the library without contributing a bookmark, profile or search history.
 
 Akashic owns a living constellation of curated, focused knowledge collections with an accessible discovery site. It does not absorb neighboring repositories, treat temporary implementation choices as purpose, or claim authority beyond its explicit contracts.
 

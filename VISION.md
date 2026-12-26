@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-12-26
 governed_by:
   - architecture-vision
 depends_on:
@@ -44,6 +44,8 @@ The project moves its domain from fragmented, implicit, and manually coordinated
 an indiscriminate link dump, a replacement for source publishers, or an authority that hides uncertainty and regional limits.
 
 ## Directional signals
+
+A useful federation lets two readers follow different private trails to the same public resource and recover its source after a catalog rebuild. Neither trail enters the library.
 
 - A first-time user can explain the boundary after reading the architecture.
 - A consumer can integrate through a stable public contract.

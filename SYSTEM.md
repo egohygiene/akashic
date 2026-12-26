@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-12-26
 governed_by:
   - architecture-system
 depends_on:
@@ -51,6 +51,8 @@ This document identifies Akashic's logical systems and responsibilities. It answ
 External systems are integrations, not hidden implementation units. Each requires version, authentication, availability, data, error, and replacement boundaries appropriate to its risk.
 
 ## System interactions
+
+The [proposed federation boundary](docs/second-brain.md) separates private capture and approval upstream from public intake here. The reverse path exposes a revision-bound catalog snapshot to consumers. Both paths can be offline independently.
 
 Inputs enter through an adapter or validated contract, move through domain systems, produce artifacts and diagnostics, and leave through a stable interface. Evidence flows back to validation, review, and future decisions.
 

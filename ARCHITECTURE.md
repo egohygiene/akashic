@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-09-22
+updated: 2026-12-26
 governed_by:
   - architecture-architecture
 depends_on:
@@ -69,6 +69,8 @@ The diagram is conceptual. [SYSTEM.md](SYSTEM.md) remains authoritative for resp
 - Cross-repository references use releases, immutable commits, schemas, packages, or documented APIs rather than mutable default-branch assumptions.
 
 ## Ecosystem interfaces
+
+The [Second Brain proposal](docs/second-brain.md) defines ownership, independent adapter gates and failure behavior. Browser search continues to read the static catalog without a private service. The [navigation study](docs/network-of-thought.md) exercises that constraint on existing entries.
 
 - public source websites
 - Akashic web experience
