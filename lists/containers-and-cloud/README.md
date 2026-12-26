@@ -213,6 +213,7 @@ Part of [akashic](../../README.md), the Ego Hygiene knowledge collection.
 
 - [AlmaLinux](https://almalinux.org/) - Community-owned, enterprise-focused Linux distribution compatible with the Red Hat Enterprise Linux ecosystem.
 - [CNCF Landscape](https://landscape.cncf.io/) - Official interactive map of cloud-native projects, products, members, categories, and project maturity across the Cloud Native Computing Foundation ecosystem.
+- [CNCF Projects](https://www.cncf.io/projects/) - Browse graduated and incubating projects hosted by the Cloud Native Computing Foundation and follow their project pages to documentation and source code. <!-- akashic-meta: {"id":"cncf-projects","resourceType":"directory","role":"discovery","authority":"nonprofit","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"medium","reviewTier":"semiannual","linkStatus":"ok","linkChecked":"2026-12-26"} -->
 - [Coder](https://coder.com/) - Open-source platform for provisioning governed remote development environments on an organization's own infrastructure, with commercial enterprise features.
 - [KubeSphere](https://github.com/kubesphere) - Cloud-native platform and project organization for managing Kubernetes workloads across clusters and environments.
 - [LitmusChaos](https://github.com/litmuschaos/litmus) - Cloud-native chaos-engineering platform for defining, scheduling, and observing resilience experiments in Kubernetes environments.

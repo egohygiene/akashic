@@ -339,6 +339,7 @@ Use interview preparation in proportion to the role: research, university, nonpr
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) - Free open-source system-design curriculum, examples, questions, solutions, and study material for backend, platform, infrastructure, and senior engineering interviews.
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/) - Free open-source guide spanning technical resumes, coding, system design, behavioral preparation, and negotiation; much of its framing reflects large-company software interviews.
 - [Ten Rules for Negotiating a Job Offer](https://haseebq.com/my-ten-rules-for-negotiating-a-job-offer/) - Detailed free technology-offer negotiation playbook with scripts and timing strategy; adapt it for academic, nonprofit, public-sector, union, or fixed-pay systems.
+- [WorkinVirtual Remote Job Scam Checker](https://workinvirtual.com/remote-job-scam-checker/) - Practice spotting upfront fees and money-transfer requests with a fictional or redacted message. The browser check cannot verify an employer. Confirm the opening and contact details independently. <!-- akashic-meta: {"id":"workinvirtual-remote-job-scam-checker","resourceType":"tool","role":"tool","authority":"commercial","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"medium","reviewTier":"quarterly","linkStatus":"ok","linkChecked":"2026-12-26","sensitive":["privacy","financial"]} -->
 
 ## Communities and Events
 
@@ -365,6 +366,7 @@ Use interview preparation in proportion to the role: research, university, nonpr
 
 ## Learning and Careers
 
+- [Advent of Code](https://adventofcode.com/) - Practice programming in any language with daily December puzzles and past events. Sign in for personal inputs and answer checks. Link to puzzles and keep their text and inputs out of public solutions. <!-- akashic-meta: {"id":"advent-of-code","resourceType":"website","role":"education","authority":"community","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"optional","license":"proprietary","status":"active","volatility":"medium","reviewTier":"semiannual","linkStatus":"ok","linkChecked":"2026-12-26"} -->
 - [Architecture of Open Source Applications: Bash](https://aosabook.org/en/v1/bash.html) - Chet Ramey's architectural tour of Bash internals, parsing, expansion, execution, job control, and lessons from a long-lived shell.
 - [Collaborative Development Environments](https://www.igi-global.com/dictionary/collaborative-development-environments/21213) - Reference definition for integrated digital environments that support coordinated software and knowledge work.
 - [DeepTutor](https://deeptutor.info/) - Open-source, agent-native learning companion with shared context across tutoring, writing, memory, knowledge, and interactive-book surfaces.
