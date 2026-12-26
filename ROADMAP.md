@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-12-10
+updated: 2026-12-26
 governed_by:
   - architecture-roadmap
 depends_on:
@@ -248,6 +248,8 @@ This roadmap describes capability evolution, not promised dates or an issue queu
 - Remaining uncertainty is visible.
 
 ## Cross-cutting tracks
+
+[Second Brain scope](docs/second-brain.md) remains a proposal under [#174](https://github.com/egohygiene/akashic/issues/174). After boundary review, the [public projection](https://github.com/egohygiene/akashic/issues/176) can be tested independently of the [candidate adapter](https://github.com/egohygiene/akashic/issues/175), which also needs private approval and sanitation evidence. Preserve the #42 research pause. This adds no step or completion claim.
 
 - Security, privacy, accessibility, licensing, and provenance.
 - Documentation, architecture portals, examples, and onboarding.

@@ -8,7 +8,7 @@ status: draft
 owners:
   - egohygiene
 created: 2026-08-19
-updated: 2026-08-19
+updated: 2026-12-26
 governed_by:
   - architecture-ontology
 depends_on:
@@ -55,6 +55,8 @@ Akashic models the concepts needed for help people discover trustworthy, useful 
 - A consumer integrates through an explicit interface rather than internal structure.
 
 ## Boundaries
+
+A resource ID names one public catalog entry. An Atlas applicability edge links a place to that ID. A private node can refer to the entry at a revision without inheriting its identity. A journey is a reader's ordered traversal, never a public resource relationship.
 
 - Conceptual identity is distinct from filesystem path, database identifier, or display label.
 - Observed state is distinct from desired state.
