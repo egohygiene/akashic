@@ -92,10 +92,12 @@ For ideas, use the existing EatFresh, Food Hero, The Food Trust, and Spend Smart
 
 ## Techniques, Measurements, and Scaling
 
+- [Berry Best Breads Baking Calculators](https://www.berrybestbreads.com/tools) - Calculate dough hydration by weight, scale a recipe or estimate grams per cup for a specific ingredient. Volume conversions are approximate. <!-- akashic-meta: {"id":"berry-best-breads-calculators","resourceType":"tool","role":"tool","authority":"commercial","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"medium","reviewTier":"semiannual","linkStatus":"ok","linkChecked":"2026-12-26"} -->
 - [Cooking Conversion Calculator](https://www.exploratorium.edu/food/conversion-calculator) - Free browser calculator from the Exploratorium for converting common cooking quantities between measurement systems.
 - [Culinary Institute of Child Nutrition](https://theicn.org/cicn/) - Publicly accessible culinary training, standardized-recipe, food-safety, and culturally inclusive school-food resources supported by USDA programs.
 - [King Arthur Baking Guides](https://www.kingarthurbaking.com/learn/guides) - Free-to-read, copyrighted guides for bread, pastry, cake, sourdough, gluten-free, and high-altitude baking techniques.
 - [King Arthur Ingredient Weight Chart](https://www.kingarthurbaking.com/learn/ingredient-weight-chart) - Searchable volume-to-weight reference for common baking ingredients; values reflect King Arthur's testing conventions.
+- [NIST Metric Recipes (SP 1290)](https://www.nist.gov/pml/owm/nist-metric-recipes-sp-1290) - Teach metric measurement with free recipe cards, printable worksheets and videos on weighing ingredients and halving or doubling quantities. <!-- akashic-meta: {"id":"nist-metric-recipes","resourceType":"documentation","role":"education","authority":"official","access":["free"],"geography":["us"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"medium","reviewTier":"semiannual","linkStatus":"ok","linkChecked":"2026-12-26","sensitive":["youth"]} -->
 - [Science of Food](https://www.exploratorium.edu/food) - Exploratorium activities, recipes, measurements, and explanations connecting cooking techniques with physical and chemical principles.
 - [Serious Eats Techniques](https://www.seriouseats.com/techniques-5118032) - Free-to-read, copyrighted primers and tested guides spanning foundational and advanced cooking methods.
 

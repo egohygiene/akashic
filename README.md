@@ -20,13 +20,13 @@ Need help covering essentials? Start with [If you're broke](docs/if-youre-broke.
 
 ## Explore the Collection
 
-- [Awesome Abundance](lists/awesome-abundance/README.md) - Legitimate no-cost resources, open knowledge, public programs, community sharing, free and open-source software, and overlooked forms of abundance. **886 resources.**
+- [Awesome Abundance](lists/awesome-abundance/README.md) - Legitimate no-cost resources, open knowledge, public programs, community sharing, free and open-source software, and overlooked forms of abundance. **887 resources.**
 - [Artificial Intelligence](lists/artificial-intelligence/README.md) - Agent engineering, models, providers, memory systems, evaluation, safety, and AI research. **140 resources.**
 - [Business and Entrepreneurship](lists/business-and-entrepreneurship/README.md) - Business structures, financial safety, registration, taxes, selling, operations, public support, and optional consolidation services. **210 resources.**
 - [Claims, Conspiracies, and Epistemic Navigation](lists/claims-conspiracies-and-epistemic-navigation/README.md) - Method-first claim tracing, primary records, verification, propaganda analysis, documented cases, uncertainty, and compassionate support. **55 resources.**
 - [Commerce and Marketplaces](lists/commerce-and-marketplaces/README.md) - Shopping discovery, independent marketplaces, creator storefronts, custom products, print-on-demand, manufacturing, wholesale, payments, and fulfillment. **215 resources.**
-- [Containers and Cloud](lists/containers-and-cloud/README.md) - Containers, Docker, deployment, storage, runtimes, and reproducible infrastructure. **228 resources.**
-- [Creative Resources](lists/creative-resources/README.md) - Audio, music, 3D assets, image processing, video, and visualization. **53 resources.**
+- [Containers and Cloud](lists/containers-and-cloud/README.md) - Containers, Docker, deployment, storage, runtimes, and reproducible infrastructure. **229 resources.**
+- [Creative Resources](lists/creative-resources/README.md) - Audio, music, 3D assets, image processing, video, and visualization. **54 resources.**
 - [Cryptocurrency and Digital Assets](lists/cryptocurrency-and-digital-assets/README.md) - Education, Web3 and dApp architecture, decentralized exchanges, protocols, custody, security, regulation, research, and open-source tooling without speculative financial guidance. **105 resources.**
 - [Dark Web, Deep Web, and Anonymous Networks](lists/dark-web-deep-web-and-anonymous-networks/README.md) - Safety-first orientation, anonymous networks, protected publishing, ethical research, defensive intelligence, and harm reporting. **112 resources.**
 - [Design Systems and Branding](lists/design-systems-and-branding/README.md) - Design-system foundations, public implementations, design tokens, governance, accessibility, brand guidelines, content standards, and identity references. **96 resources.**
@@ -46,7 +46,7 @@ Need help covering essentials? Start with [If you're broke](docs/if-youre-broke.
 - [Philosophy and Practical Wisdom](lists/philosophy-and-practical-wisdom/README.md) - Philosophical reasoning, values, knowledge, reality, mind, politics, art, meaning, primary texts, and multiple traditions for ordinary life. **17 resources.**
 - [Psychedelics](lists/psychedelics/README.md) - Evidence-forward research, open data, safety, regulated access, professional education, ethics, and cultural context. **74 resources.**
 - [Public Services and Support](lists/public-services-and-support/README.md) - Benefits, emergency assistance, unclaimed money, financial resilience, legitimate flexible income, volunteering, giving, and government services. **132 resources.**
-- [Recipes, Cooking, and Food Data](lists/recipes-cooking-and-food-data/README.md) - Open recipe data and tools, practical cooking knowledge, affordability, accessibility, safety, preservation, and food history. **55 resources.**
+- [Recipes, Cooking, and Food Data](lists/recipes-cooking-and-food-data/README.md) - Open recipe data and tools, practical cooking knowledge, affordability, accessibility, safety, preservation, and food history. **57 resources.**
 - [Research](lists/research/README.md) - Scholarly discovery, AI-assisted understanding, citation mapping, evidence synthesis, legal access, repositories, and reproducible workflows. **106 resources.**
 - [Research Funding and Grants](lists/research-funding-and-grants/README.md) - Funding databases, government and international programs, mental-health and science grants, fellowships, arts, nonprofits, commercialization, and application guidance. **227 resources.**
 - [Scientific Research](lists/scientific-research/README.md) - Animal health, scientific data, geospatial and LiDAR resources, open science organizations, scientific computing, and scholarly publishing. **84 resources.**
@@ -56,7 +56,7 @@ Need help covering essentials? Start with [If you're broke](docs/if-youre-broke.
 - [TeX and Typesetting](lists/tex-and-typesetting/README.md) - Accessibility, authoring, build automation, distributions, drawing, templates, learning resources, and packages. **274 resources.**
 - [Travel and Mobility](lists/travel-and-mobility/README.md) - Cross-budget travel planning, transport, stays, nomad life, accessibility, assistance, rights, deals, advisors, and premium travel. **372 resources.**
 - [Web Development](lists/web-development/README.md) - Authentication, frameworks, APIs, tooling, forms, state management, styling, testing, UI components, and visualization. **98 resources.**
-- [Work and Learning](lists/work-and-learning/README.md) - Career pathways, job discovery, offers, worker support, research opportunities, open-source career tools, creator operations, learning, writing, and workspace tools. **202 resources.**
+- [Work and Learning](lists/work-and-learning/README.md) - Career pathways, job discovery, offers, worker support, research opportunities, open-source career tools, creator operations, learning, writing, and workspace tools. **204 resources.**
 - [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
 
 ## Research and Architecture
