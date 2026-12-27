@@ -173,8 +173,7 @@ Medical follow-up and grief support serve different needs. Contact the care team
 
 
 - [SleepCalcPro](https://sleepcalcpro.com) - Free, no-signup sleep calculator for bedtimes, wake-up times and 90-minute sleep cycles.
--
--  ## Understanding Mental Health and Psychology
+  ## Understanding Mental Health and Psychology
 
 - [American Psychological Association Clinical Practice Guidelines](https://www.apa.org/about/offices/directorates/guidelines/clinical-practice) - Evidence-based recommendations and supporting materials for selected psychological conditions and treatments.
 - [APA Dictionary of Psychology](https://dictionary.apa.org/) - Searchable definitions of psychological concepts, processes, conditions, therapies, and research terminology.
