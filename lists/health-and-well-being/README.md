@@ -170,7 +170,10 @@ Medical follow-up and grief support serve different needs. Contact the care team
 - [OpenVitals Platform](https://openvitals.io/) - Hosted interface for consolidating personal health records, tracking biomarkers, and exploring source-grounded trends.
 - [OpenVitals Source](https://github.com/zmeyer44/OpenVitals) - Source for a self-hostable platform that ingests, normalizes, traces, and explores labs, wearables, medications, and other health records.
 
-## Understanding Mental Health and Psychology
+
+
+- [SleepCalcPro](https://sleepcalcpro.com) - Free, no-signup sleep calculator for bedtimes, wake-up times and 90-minute sleep cycles.
+  ## Understanding Mental Health and Psychology
 
 - [American Psychological Association Clinical Practice Guidelines](https://www.apa.org/about/offices/directorates/guidelines/clinical-practice) - Evidence-based recommendations and supporting materials for selected psychological conditions and treatments.
 - [APA Dictionary of Psychology](https://dictionary.apa.org/) - Searchable definitions of psychological concepts, processes, conditions, therapies, and research terminology.
