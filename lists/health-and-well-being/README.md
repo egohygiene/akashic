@@ -299,6 +299,7 @@ These programs vary substantially in regulatory status, clinical oversight, pric
 - [Primal Trust](https://www.primaltrust.org/) - Paid membership program teaching nervous-system regulation and brain-retraining practices; health claims should be evaluated with a qualified clinician.
 - [re-origin](https://www.re-origin.com/program) - Paid self-directed neuroplasticity and brain-retraining program; published marketing outcomes are not a substitute for independent clinical evidence.
 - [Rejoyn](https://www.rejoyn.com/) - Prescription digital therapeutic used alongside clinician-managed care for eligible adults with major depressive disorder; availability and prescribing requirements apply.
+- [RelieVRx FDA Device Summary](https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251519.pdf) - Describes prescription virtual-reality behavioral therapy as an adjunct for adults with chronic lower-back pain; clinical eligibility, access, and treatment costs require separate verification. <!-- akashic-meta: {"id":"relievrx-fda-device-summary","resourceType":"documentation","role":"reference","authority":"official","access":["free"],"geography":["us"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"medium","reviewTier":"quarterly","sensitive":["medical"],"linkStatus":"ok","linkChecked":"2026-12-27"} -->
 
 ## Supplements, Evidence, and Quality
 
@@ -354,6 +355,7 @@ Being studied, registered, or described as promising does not mean a treatment i
 - [NIH HEAL Initiative](https://www.nih.gov/heal) - NIH-wide research initiative advancing evidence on pain management and prevention and treatment of opioid misuse and addiction.
 - [NIMH Brain Stimulation Therapies](https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies) - Evidence-aware overview separating authorized treatments from experimental approaches and explaining risks, limitations, and research pathways.
 - [NIMH Clinical Trials](https://www.nimh.nih.gov/health/trials) - Participant-focused guidance on how mental-health trials work, possible benefits and risks, informed consent, and ways to find studies.
+- [Stanford Accelerated Intelligent Neuromodulation Therapy](https://stanfordhealthcare.org/medical-treatments/s/stanford-accelerated-intelligent-neuromodulation-therapy.html) - Explains imaging-guided accelerated magnetic stimulation for treatment-resistant depression; specialist assessment, referral, coverage, and treatment-cost checks apply. <!-- akashic-meta: {"id":"stanford-saint-treatment-overview","resourceType":"website","role":"reference","authority":"academic","access":["free"],"geography":["us"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"high","reviewTier":"quarterly","sensitive":["medical","financial"],"linkStatus":"ok","linkChecked":"2026-12-27"} -->
 
 ## Crisis and Immediate Support
 

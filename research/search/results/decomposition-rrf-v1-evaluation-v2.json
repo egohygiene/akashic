@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v2",
   "searchAlgorithm": "decomposition-rrf-v1",
-  "catalogResourceCount": 5430,
+  "catalogResourceCount": 5444,
   "inputs": {
-    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "e62602a56190de45ad27adf4b9c4d0ed852c144d9304aab088b18bc4c06118fa",
     "implementationSha256": "7425f8604493e718a9d4361e9c59b60497416e214f0d9956a428020cf18953e2"
   },
@@ -53,8 +53,8 @@
     "zeroResultCount": 4,
     "casesWithRelevantAtK": 18,
     "meanRecallAtK": 0.4948,
-    "meanReciprocalRank": 0.424,
-    "meanNdcgAtK": 0.4072,
+    "meanReciprocalRank": 0.4396,
+    "meanNdcgAtK": 0.4145,
     "knownIrrelevantJudgmentCount": 34,
     "knownIrrelevantFoundAtK": 22,
     "casesWithKnownIrrelevantJudgments": 32,
@@ -712,9 +712,9 @@
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
       "knownIrrelevantRateAtK": 0,
-      "firstKnownIrrelevantRank": 16,
+      "firstKnownIrrelevantRank": 15,
       "knownIrrelevantRanks": [
-        16
+        15
       ],
       "topResults": [
         {
@@ -1292,6 +1292,17 @@
         },
         {
           "rank": 8,
+          "title": "MusiCares Get Help",
+          "url": "https://www.musicares.org/get-help/",
+          "collection": "Financial Relief and Assistance",
+          "topic": "Income and Employment",
+          "judged": false,
+          "relevanceGrade": null,
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 9,
           "title": "CBT-i Coach",
           "url": "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp",
           "collection": "Awesome Abundance",
@@ -1302,22 +1313,11 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "NIDCD Who Can I Turn to for Help with My Hearing Loss?",
           "url": "https://www.nidcd.nih.gov/health/who-can-i-turn-help-my-hearing-loss",
           "collection": "Health and Well-Being",
           "topic": "Dental, Vision, and Hearing Care",
-          "judged": false,
-          "relevanceGrade": null,
-          "relevant": false,
-          "knownIrrelevant": false
-        },
-        {
-          "rank": 10,
-          "title": "Leave No Trace Seven Principles",
-          "url": "https://lnt.org/why/7-principles/",
-          "collection": "Travel and Mobility",
-          "topic": "Sustainable and Respectful Travel",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -4046,37 +4046,37 @@
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
-      "reciprocalRank": 0.5,
-      "ndcgAtK": 0.7487,
-      "firstRelevantRank": 2,
+      "reciprocalRank": 1,
+      "ndcgAtK": 0.9829,
+      "firstRelevantRank": 1,
       "relevantRanks": [
+        1,
         2,
         3,
-        4,
-        6
+        5
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
       "knownIrrelevantRateAtK": 0,
-      "firstKnownIrrelevantRank": 11,
+      "firstKnownIrrelevantRank": 12,
       "knownIrrelevantRanks": [
-        11
+        12
       ],
       "topResults": [
         {
           "rank": 1,
-          "title": "NIH MedlinePlus Magazine Supporting a Loved One Aging in Place",
-          "url": "https://magazine.medlineplus.gov/article/home-sweet-home-supporting-a-loved-one-aging-in-place",
-          "collection": "Family, Caregiving, and Aging",
-          "topic": "Aging in Place",
-          "judged": false,
-          "relevanceGrade": null,
-          "relevant": false,
+          "title": "Proton VPN",
+          "url": "https://protonvpn.com/free-vpn",
+          "collection": "Security",
+          "topic": "Safer Connectivity and VPNs",
+          "judged": true,
+          "relevanceGrade": 2,
+          "relevant": true,
           "knownIrrelevant": false,
           "matchExplanation": {
             "schemaVersion": 1,
             "searchAlgorithm": "decomposition-rrf-v1",
-            "score": 0.058241758241758236,
+            "score": 0.04891591750396616,
             "included": true,
             "candidateDepth": 10,
             "reciprocalRankConstant": 60,
@@ -4084,25 +4084,25 @@
               {
                 "query": "I cannot afford my VPN renewal and have no income",
                 "originalQuery": true,
-                "rank": 10,
-                "contribution": 0.014285714285714285,
+                "rank": 1,
+                "contribution": 0.01639344262295082,
                 "lexicalExplanation": {
                   "schemaVersion": 1,
                   "searchAlgorithm": "weighted-lexical-v2",
-                  "score": 24.191999999999997,
-                  "scoreBeforeCoverage": 32.4,
+                  "score": 86.46399999999998,
+                  "scoreBeforeCoverage": 115.8,
                   "minimumScore": 6,
                   "included": true,
                   "coverage": {
                     "matchedOriginalTerms": [
                       "afford",
-                      "income"
+                      "vpn"
                     ],
                     "unmatchedOriginalTerms": [
                       "cannot",
-                      "vpn",
                       "renewal",
-                      "no"
+                      "no",
+                      "income"
                     ],
                     "ratio": 0.3333333333333333,
                     "multiplier": 0.7466666666666666
@@ -4117,15 +4117,15 @@
                       "termWeight": 1,
                       "matchedFields": [
                         {
-                          "field": "title",
-                          "fieldWeight": 12
+                          "field": "description",
+                          "fieldWeight": 2.25
                         }
                       ],
-                      "creditedField": "title",
-                      "contribution": 12
+                      "creditedField": "description",
+                      "contribution": 2.25
                     },
                     {
-                      "term": "income",
+                      "term": "vpn",
                       "origin": {
                         "query": true,
                         "conceptIds": []
@@ -4137,12 +4137,48 @@
                           "fieldWeight": 12
                         },
                         {
-                          "field": "section",
-                          "fieldWeight": 8
+                          "field": "description",
+                          "fieldWeight": 2.25
                         }
                       ],
                       "creditedField": "title",
                       "contribution": 12
+                    },
+                    {
+                      "term": "proton vpn",
+                      "origin": {
+                        "query": false,
+                        "conceptIds": [
+                          "vpn-no-income"
+                        ]
+                      },
+                      "termWeight": 0.7,
+                      "matchedFields": [
+                        {
+                          "field": "title",
+                          "fieldWeight": 12
+                        }
+                      ],
+                      "creditedField": "title",
+                      "contribution": 8.399999999999999
+                    },
+                    {
+                      "term": "free",
+                      "origin": {
+                        "query": false,
+                        "conceptIds": [
+                          "no-income"
+                        ]
+                      },
+                      "termWeight": 0.7,
+                      "matchedFields": [
+                        {
+                          "field": "description",
+                          "fieldWeight": 2.25
+                        }
+                      ],
+                      "creditedField": "description",
+                      "contribution": 1.575
                     },
                     {
                       "term": "assistance",
@@ -4155,40 +4191,48 @@
                       "termWeight": 0.7,
                       "matchedFields": [
                         {
-                          "field": "title",
-                          "fieldWeight": 12
+                          "field": "description",
+                          "fieldWeight": 2.25
                         }
                       ],
-                      "creditedField": "title",
-                      "contribution": 8.399999999999999
+                      "creditedField": "description",
+                      "contribution": 1.575
                     }
                   ],
-                  "boosts": [],
+                  "boosts": [
+                    {
+                      "id": "concept-priority-exact-title",
+                      "conceptId": "vpn-no-income",
+                      "priority": "proton vpn",
+                      "field": "title",
+                      "contribution": 90
+                    }
+                  ],
                   "excludedReason": null
                 }
               },
               {
                 "query": "cannot afford vpn renewal no income",
                 "originalQuery": false,
-                "rank": 10,
-                "contribution": 0.014285714285714285,
+                "rank": 1,
+                "contribution": 0.01639344262295082,
                 "lexicalExplanation": {
                   "schemaVersion": 1,
                   "searchAlgorithm": "weighted-lexical-v2",
-                  "score": 24.191999999999997,
-                  "scoreBeforeCoverage": 32.4,
+                  "score": 86.46399999999998,
+                  "scoreBeforeCoverage": 115.8,
                   "minimumScore": 6,
                   "included": true,
                   "coverage": {
                     "matchedOriginalTerms": [
                       "afford",
-                      "income"
+                      "vpn"
                     ],
                     "unmatchedOriginalTerms": [
                       "cannot",
-                      "vpn",
                       "renewal",
-                      "no"
+                      "no",
+                      "income"
                     ],
                     "ratio": 0.3333333333333333,
                     "multiplier": 0.7466666666666666
@@ -4203,15 +4247,15 @@
                       "termWeight": 1,
                       "matchedFields": [
                         {
-                          "field": "title",
-                          "fieldWeight": 12
+                          "field": "description",
+                          "fieldWeight": 2.25
                         }
                       ],
-                      "creditedField": "title",
-                      "contribution": 12
+                      "creditedField": "description",
+                      "contribution": 2.25
                     },
                     {
-                      "term": "income",
+                      "term": "vpn",
                       "origin": {
                         "query": true,
                         "conceptIds": []
@@ -4223,12 +4267,48 @@
                           "fieldWeight": 12
                         },
                         {
-                          "field": "section",
-                          "fieldWeight": 8
+                          "field": "description",
+                          "fieldWeight": 2.25
                         }
                       ],
                       "creditedField": "title",
                       "contribution": 12
+                    },
+                    {
+                      "term": "proton vpn",
+                      "origin": {
+                        "query": false,
+                        "conceptIds": [
+                          "vpn-no-income"
+                        ]
+                      },
+                      "termWeight": 0.7,
+                      "matchedFields": [
+                        {
+                          "field": "title",
+                          "fieldWeight": 12
+                        }
+                      ],
+                      "creditedField": "title",
+                      "contribution": 8.399999999999999
+                    },
+                    {
+                      "term": "free",
+                      "origin": {
+                        "query": false,
+                        "conceptIds": [
+                          "no-income"
+                        ]
+                      },
+                      "termWeight": 0.7,
+                      "matchedFields": [
+                        {
+                          "field": "description",
+                          "fieldWeight": 2.25
+                        }
+                      ],
+                      "creditedField": "description",
+                      "contribution": 1.575
                     },
                     {
                       "term": "assistance",
@@ -4241,44 +4321,52 @@
                       "termWeight": 0.7,
                       "matchedFields": [
                         {
-                          "field": "title",
-                          "fieldWeight": 12
+                          "field": "description",
+                          "fieldWeight": 2.25
                         }
                       ],
-                      "creditedField": "title",
-                      "contribution": 8.399999999999999
+                      "creditedField": "description",
+                      "contribution": 1.575
                     }
                   ],
-                  "boosts": [],
+                  "boosts": [
+                    {
+                      "id": "concept-priority-exact-title",
+                      "conceptId": "vpn-no-income",
+                      "priority": "proton vpn",
+                      "field": "title",
+                      "contribution": 90
+                    }
+                  ],
                   "excludedReason": null
                 }
               },
               {
-                "query": "help with no income",
+                "query": "free VPN options",
                 "originalQuery": false,
-                "rank": 5,
-                "contribution": 0.015384615384615385,
+                "rank": 2,
+                "contribution": 0.016129032258064516,
                 "lexicalExplanation": {
                   "schemaVersion": 1,
                   "searchAlgorithm": "weighted-lexical-v2",
-                  "score": 19.781,
-                  "scoreBeforeCoverage": 22.65,
+                  "score": 98.381,
+                  "scoreBeforeCoverage": 112.65,
                   "minimumScore": 6,
                   "included": true,
                   "coverage": {
                     "matchedOriginalTerms": [
-                      "help",
-                      "income"
+                      "free",
+                      "vpn"
                     ],
                     "unmatchedOriginalTerms": [
-                      "no"
+                      "options"
                     ],
                     "ratio": 0.6666666666666666,
                     "multiplier": 0.8733333333333333
                   },
                   "matchedTerms": [
                     {
-                      "term": "help",
+                      "term": "free",
                       "origin": {
                         "query": true,
                         "conceptIds": []
@@ -4294,7 +4382,7 @@
                       "contribution": 2.25
                     },
                     {
-                      "term": "income",
+                      "term": "vpn",
                       "origin": {
                         "query": true,
                         "conceptIds": []
@@ -4305,104 +4393,20 @@
                           "field": "title",
                           "fieldWeight": 12
                         },
-                        {
-                          "field": "section",
-                          "fieldWeight": 8
-                        }
-                      ],
-                      "creditedField": "title",
-                      "contribution": 12
-                    },
-                    {
-                      "term": "assistance",
-                      "origin": {
-                        "query": false,
-                        "conceptIds": [
-                          "no-income"
-                        ]
-                      },
-                      "termWeight": 0.7,
-                      "matchedFields": [
-                        {
-                          "field": "title",
-                          "fieldWeight": 12
-                        }
-                      ],
-                      "creditedField": "title",
-                      "contribution": 8.399999999999999
-                    }
-                  ],
-                  "boosts": [],
-                  "excludedReason": null
-                }
-              },
-              {
-                "query": "help with no income free",
-                "originalQuery": false,
-                "rank": 10,
-                "contribution": 0.014285714285714285,
-                "lexicalExplanation": {
-                  "schemaVersion": 1,
-                  "searchAlgorithm": "weighted-lexical-v2",
-                  "score": 18.3465,
-                  "scoreBeforeCoverage": 22.65,
-                  "minimumScore": 6,
-                  "included": true,
-                  "coverage": {
-                    "matchedOriginalTerms": [
-                      "help",
-                      "income"
-                    ],
-                    "unmatchedOriginalTerms": [
-                      "no",
-                      "free"
-                    ],
-                    "ratio": 0.5,
-                    "multiplier": 0.81
-                  },
-                  "matchedTerms": [
-                    {
-                      "term": "help",
-                      "origin": {
-                        "query": true,
-                        "conceptIds": []
-                      },
-                      "termWeight": 1,
-                      "matchedFields": [
                         {
                           "field": "description",
                           "fieldWeight": 2.25
                         }
                       ],
-                      "creditedField": "description",
-                      "contribution": 2.25
-                    },
-                    {
-                      "term": "income",
-                      "origin": {
-                        "query": true,
-                        "conceptIds": []
-                      },
-                      "termWeight": 1,
-                      "matchedFields": [
-                        {
-                          "field": "title",
-                          "fieldWeight": 12
-                        },
-                        {
-                          "field": "section",
-                          "fieldWeight": 8
-                        }
-                      ],
                       "creditedField": "title",
                       "contribution": 12
                     },
                     {
-                      "term": "assistance",
+                      "term": "proton vpn",
                       "origin": {
                         "query": false,
                         "conceptIds": [
-                          "no-income"
+                          "vpn-no-income"
                         ]
                       },
                       "termWeight": 0.7,
@@ -4416,7 +4420,15 @@
                       "contribution": 8.399999999999999
                     }
                   ],
-                  "boosts": [],
+                  "boosts": [
+                    {
+                      "id": "concept-priority-exact-title",
+                      "conceptId": "vpn-no-income",
+                      "priority": "proton vpn",
+                      "field": "title",
+                      "contribution": 90
+                    }
+                  ],
                   "excludedReason": null
                 }
               }
@@ -4425,17 +4437,6 @@
         },
         {
           "rank": 2,
-          "title": "Proton VPN",
-          "url": "https://protonvpn.com/free-vpn",
-          "collection": "Security",
-          "topic": "Safer Connectivity and VPNs",
-          "judged": true,
-          "relevanceGrade": 2,
-          "relevant": true,
-          "knownIrrelevant": false
-        },
-        {
-          "rank": 3,
           "title": "Windscribe Free",
           "url": "https://windscribe.com/features/use-for-free",
           "collection": "Security",
@@ -4446,7 +4447,7 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 4,
+          "rank": 3,
           "title": "Privacy Guides VPN Services",
           "url": "https://www.privacyguides.org/en/vpn/",
           "collection": "Security",
@@ -4457,7 +4458,7 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 5,
+          "rank": 4,
           "title": "ABA Free Legal Answers",
           "url": "https://www.abafreelegalanswers.org/",
           "collection": "Legal Help and Law",
@@ -4468,7 +4469,7 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 6,
+          "rank": 5,
           "title": "Cloudflare WARP",
           "url": "https://developers.cloudflare.com/warp-client/",
           "collection": "Security",
@@ -4479,11 +4480,22 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 7,
+          "rank": 6,
           "title": "IRS Checklist for Starting a Business",
           "url": "https://www.irs.gov/businesses/small-businesses-self-employed/checklist-for-starting-a-business",
           "collection": "Business and Entrepreneurship",
           "topic": "Start Here",
+          "judged": false,
+          "relevanceGrade": null,
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 7,
+          "title": "NIH MedlinePlus Magazine Supporting a Loved One Aging in Place",
+          "url": "https://magazine.medlineplus.gov/article/home-sweet-home-supporting-a-loved-one-aging-in-place",
+          "collection": "Family, Caregiving, and Aging",
+          "topic": "Aging in Place",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -4502,10 +4514,10 @@
         },
         {
           "rank": 9,
-          "title": "CBT-i Coach",
-          "url": "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp",
-          "collection": "Awesome Abundance",
-          "topic": "Mental Health and Self-Help Tools",
+          "title": "MusiCares Get Help",
+          "url": "https://www.musicares.org/get-help/",
+          "collection": "Financial Relief and Assistance",
+          "topic": "Income and Employment",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -4513,10 +4525,10 @@
         },
         {
           "rank": 10,
-          "title": "NIDCD Who Can I Turn to for Help with My Hearing Loss?",
-          "url": "https://www.nidcd.nih.gov/health/who-can-i-turn-help-my-hearing-loss",
-          "collection": "Health and Well-Being",
-          "topic": "Dental, Vision, and Hearing Care",
+          "title": "CBT-i Coach",
+          "url": "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp",
+          "collection": "Awesome Abundance",
+          "topic": "Mental Health and Self-Help Tools",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -7600,7 +7612,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 2,
+      "resultCount": 3,
       "relevantCount": 2,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -7767,6 +7779,17 @@
           "url": "https://sloan.org/",
           "collection": "Research Funding and Grants",
           "topic": "Science and Cross-Cutting Research",
+          "judged": false,
+          "relevanceGrade": null,
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 3,
+          "title": "Wildflower Alliance Online and Phone Supports",
+          "url": "https://wildfloweralliance.org/online-support-groups/",
+          "collection": "Awesome Abundance",
+          "topic": "Peer Support and Human Connection",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -9092,7 +9115,7 @@
           "matchExplanation": {
             "schemaVersion": 1,
             "searchAlgorithm": "decomposition-rrf-v1",
-            "score": 0.043478260869565216,
+            "score": 0.0432712215320911,
             "included": true,
             "candidateDepth": 10,
             "reciprocalRankConstant": 60,
@@ -9278,8 +9301,8 @@
               {
                 "query": "help with no income",
                 "originalQuery": false,
-                "rank": 9,
-                "contribution": 0.014492753623188406,
+                "rank": 10,
+                "contribution": 0.014285714285714285,
                 "lexicalExplanation": {
                   "schemaVersion": 1,
                   "searchAlgorithm": "weighted-lexical-v2",
@@ -9422,10 +9445,10 @@
         },
         {
           "rank": 7,
-          "title": "CBT-i Coach",
-          "url": "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp",
-          "collection": "Awesome Abundance",
-          "topic": "Mental Health and Self-Help Tools",
+          "title": "MusiCares Get Help",
+          "url": "https://www.musicares.org/get-help/",
+          "collection": "Financial Relief and Assistance",
+          "topic": "Income and Employment",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -9444,10 +9467,10 @@
         },
         {
           "rank": 9,
-          "title": "NIDCD Who Can I Turn to for Help with My Hearing Loss?",
-          "url": "https://www.nidcd.nih.gov/health/who-can-i-turn-help-my-hearing-loss",
-          "collection": "Health and Well-Being",
-          "topic": "Dental, Vision, and Hearing Care",
+          "title": "CBT-i Coach",
+          "url": "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp",
+          "collection": "Awesome Abundance",
+          "topic": "Mental Health and Self-Help Tools",
           "judged": false,
           "relevanceGrade": null,
           "relevant": false,
@@ -9522,7 +9545,7 @@
           "matchExplanation": {
             "schemaVersion": 1,
             "searchAlgorithm": "decomposition-rrf-v1",
-            "score": 0.06430053288858154,
+            "score": 0.06406743265548132,
             "included": true,
             "candidateDepth": 10,
             "reciprocalRankConstant": 60,
@@ -9724,8 +9747,8 @@
               {
                 "query": "help with no income",
                 "originalQuery": false,
-                "rank": 5,
-                "contribution": 0.015384615384615385,
+                "rank": 6,
+                "contribution": 0.015151515151515152,
                 "lexicalExplanation": {
                   "schemaVersion": 1,
                   "searchAlgorithm": "weighted-lexical-v2",

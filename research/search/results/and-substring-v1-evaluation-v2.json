@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v2",
   "searchAlgorithm": "and-substring-v1",
-  "catalogResourceCount": 5430,
+  "catalogResourceCount": 5444,
   "inputs": {
-    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "e62602a56190de45ad27adf4b9c4d0ed852c144d9304aab088b18bc4c06118fa",
     "implementationSha256": "ab5383002697e81edc6c424774f68c9644deace3feb69d4f85d0ebfc14907c71"
   },
@@ -910,22 +910,22 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 259,
+      "resultCount": 264,
       "relevantCount": 1,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
-      "reciprocalRank": 0.0149,
+      "reciprocalRank": 0.0143,
       "ndcgAtK": 0,
-      "firstRelevantRank": 67,
+      "firstRelevantRank": 70,
       "relevantRanks": [
-        67
+        70
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
       "knownIrrelevantRateAtK": 0,
-      "firstKnownIrrelevantRank": 65,
+      "firstKnownIrrelevantRank": 68,
       "knownIrrelevantRanks": [
-        65
+        68
       ],
       "topResults": [
         {

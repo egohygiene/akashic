@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v2",
   "searchAlgorithm": "weighted-lexical-v2",
-  "catalogResourceCount": 5430,
+  "catalogResourceCount": 5444,
   "inputs": {
-    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "e62602a56190de45ad27adf4b9c4d0ed852c144d9304aab088b18bc4c06118fa",
     "implementationSha256": "cdca9e2b0bd73aa09ee726984109277978a06e7d49071483d918c12f03b0a669"
   },
@@ -77,7 +77,7 @@
     },
     "decompositionCaseCount": 32,
     "decompositionSubqueryCount": 60,
-    "meanDecompositionCandidatePoolCount": 11.4375,
+    "meanDecompositionCandidatePoolCount": 11.4688,
     "meanDecompositionCandidatePoolExpansionCount": 3.7813,
     "decompositionRelevantCandidateGainCount": 1,
     "casesWithDecompositionRelevantCandidateGain": 1,
@@ -101,7 +101,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 119,
+      "resultCount": 120,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -417,7 +417,7 @@
         "subqueries": [
           {
             "query": "need food today",
-            "resultCount": 119,
+            "resultCount": 120,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -428,14 +428,14 @@
           },
           {
             "query": "food today",
-            "resultCount": 176,
+            "resultCount": 177,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
             "firstRelevantRank": 1,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 69
+            "firstKnownIrrelevantRank": 70
           }
         ]
       }
@@ -457,7 +457,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 220,
+      "resultCount": 221,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -718,7 +718,7 @@
         "subqueries": [
           {
             "query": "no money landlord need leave friday",
-            "resultCount": 220,
+            "resultCount": 221,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -729,7 +729,7 @@
           },
           {
             "query": "housing or eviction help",
-            "resultCount": 111,
+            "resultCount": 112,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -740,7 +740,7 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 366,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -751,7 +751,7 @@
           },
           {
             "query": "housing or eviction help free",
-            "resultCount": 343,
+            "resultCount": 344,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -762,7 +762,7 @@
           },
           {
             "query": "help with no income free",
-            "resultCount": 524,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -791,7 +791,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 306,
+      "resultCount": 310,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -1090,7 +1090,7 @@
         "subqueries": [
           {
             "query": "make music without paying adobe subscription",
-            "resultCount": 306,
+            "resultCount": 310,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -1101,7 +1101,7 @@
           },
           {
             "query": "free creative tools",
-            "resultCount": 519,
+            "resultCount": 522,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -1862,7 +1862,7 @@
           },
           {
             "query": "court paper legal help",
-            "resultCount": 394,
+            "resultCount": 395,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -1891,7 +1891,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 450,
+      "resultCount": 451,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -2187,7 +2187,7 @@
           },
           {
             "query": "travel without a car",
-            "resultCount": 447,
+            "resultCount": 448,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -2485,7 +2485,7 @@
           },
           {
             "query": "free subscription alternatives old device",
-            "resultCount": 403,
+            "resultCount": 404,
             "candidateCount": 10,
             "relevantFoundAtK": 2,
             "recallAtK": 1,
@@ -2513,7 +2513,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 339,
+      "resultCount": 341,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -2820,7 +2820,7 @@
         "subqueries": [
           {
             "query": "cannot afford vpn renewal no income",
-            "resultCount": 339,
+            "resultCount": 341,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -2842,25 +2842,25 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 366,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
             "firstRelevantRank": null,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 22
+            "firstKnownIrrelevantRank": 23
           },
           {
             "query": "help with no income free",
-            "resultCount": 524,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 307,
+            "firstRelevantRank": 309,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 30
+            "firstKnownIrrelevantRank": 31
           }
         ]
       }
@@ -3327,7 +3327,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 171,
+      "resultCount": 172,
       "relevantCount": 4,
       "relevantFoundAtK": 1,
       "recallAtK": 0.25,
@@ -3337,7 +3337,7 @@
       "relevantRanks": [
         1,
         12,
-        93
+        94
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
@@ -3558,7 +3558,7 @@
         "subqueries": [
           {
             "query": "food help",
-            "resultCount": 171,
+            "resultCount": 172,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -4294,14 +4294,14 @@
           },
           {
             "query": "low-cost health care",
-            "resultCount": 226,
+            "resultCount": 229,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
             "firstRelevantRank": 3,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 148
+            "firstKnownIrrelevantRank": 150
           }
         ]
       }
@@ -5570,7 +5570,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 2,
+      "resultCount": 3,
       "relevantCount": 2,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -5663,6 +5663,17 @@
           "relevanceGrade": null,
           "relevant": false,
           "knownIrrelevant": false
+        },
+        {
+          "rank": 3,
+          "title": "Wildflower Alliance Online and Phone Supports",
+          "url": "https://wildfloweralliance.org/online-support-groups/",
+          "collection": "Awesome Abundance",
+          "topic": "Peer Support and Human Connection",
+          "judged": false,
+          "relevanceGrade": null,
+          "relevant": false,
+          "knownIrrelevant": false
         }
       ],
       "review": {
@@ -5692,8 +5703,8 @@
           ]
         },
         "candidateDepth": 10,
-        "originalCandidateCount": 2,
-        "candidatePoolCount": 2,
+        "originalCandidateCount": 3,
+        "candidatePoolCount": 3,
         "candidatePoolExpansionCount": 0,
         "relevantFoundInCandidatePool": 0,
         "relevantCandidateGain": 0,
@@ -5702,8 +5713,8 @@
         "subqueries": [
           {
             "query": "partner hurting checks phone",
-            "resultCount": 2,
-            "candidateCount": 2,
+            "resultCount": 3,
+            "candidateCount": 3,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
             "firstRelevantRank": null,
@@ -5965,7 +5976,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 755,
+      "resultCount": 757,
       "relevantCount": 2,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -6252,7 +6263,7 @@
         "subqueries": [
           {
             "query": "free office software works offline old laptop",
-            "resultCount": 755,
+            "resultCount": 757,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
@@ -6274,11 +6285,11 @@
           },
           {
             "query": "free subscription alternatives old device low bandwidth",
-            "resultCount": 412,
+            "resultCount": 413,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 318,
+            "firstRelevantRank": 319,
             "knownIrrelevantFoundAtK": 1,
             "knownIrrelevantRateAtK": 1,
             "firstKnownIrrelevantRank": 3
@@ -6567,7 +6578,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 309,
+      "resultCount": 310,
       "relevantCount": 2,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -6576,7 +6587,7 @@
       "firstRelevantRank": 16,
       "relevantRanks": [
         16,
-        308
+        309
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 1,
@@ -6856,7 +6867,7 @@
         "subqueries": [
           {
             "query": "need child care cannot afford",
-            "resultCount": 309,
+            "resultCount": 310,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
@@ -6867,25 +6878,25 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 366,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 40,
+            "firstRelevantRank": 41,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 210
+            "firstKnownIrrelevantRank": 212
           },
           {
             "query": "help with no income free",
-            "resultCount": 524,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 23,
+            "firstRelevantRank": 24,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 67
+            "firstKnownIrrelevantRank": 68
           }
         ]
       }
@@ -6907,7 +6918,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 229,
+      "resultCount": 230,
       "relevantCount": 1,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -7181,7 +7192,7 @@
         "subqueries": [
           {
             "query": "need wheelchair cannot afford one",
-            "resultCount": 229,
+            "resultCount": 230,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
@@ -7192,25 +7203,25 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 366,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 250,
+            "firstRelevantRank": 252,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
             "firstKnownIrrelevantRank": null
           },
           {
             "query": "help with no income free wheelchair accessible",
-            "resultCount": 731,
+            "resultCount": 736,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 15,
+            "firstRelevantRank": 16,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 122
+            "firstKnownIrrelevantRank": 123
           }
         ]
       }
@@ -7232,7 +7243,7 @@
       ],
       "targetStatus": "catalog-covered",
       "evaluable": true,
-      "resultCount": 185,
+      "resultCount": 186,
       "relevantCount": 3,
       "relevantFoundAtK": 1,
       "recallAtK": 0.3333,
@@ -7478,7 +7489,7 @@
         "subqueries": [
           {
             "query": "need help filing taxes free",
-            "resultCount": 185,
+            "resultCount": 186,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.3333,
@@ -7489,7 +7500,7 @@
           },
           {
             "query": "need help filing taxes free free",
-            "resultCount": 185,
+            "resultCount": 186,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.3333,

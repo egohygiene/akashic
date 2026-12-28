@@ -53,7 +53,7 @@ For comprehensive scholarly discovery, literature review, citation mapping, refe
 - [GLOBE Observer](https://observer.globe.gov/) - Free mobile citizen-science program for collecting environmental observations used by NASA and the broader GLOBE community.
 - [CitSci.org](https://www.citsci.org/) - Free platform for finding, creating, managing, and analyzing community and citizen-science projects and datasets.
 - [Project Sidewalk](https://sidewalk-chicago.cs.washington.edu/) - Browser-based citizen-science project for remotely auditing pedestrian accessibility in participating cities using street imagery.
-- [Foldit](https://fold.it/) - Free protein-folding puzzle game whose player solutions contribute to biochemistry and structural-biology research.
+- [Foldit](https://fold.it/) - Free protein-folding puzzle game whose player solutions contribute to biochemistry and structural-biology research. <!-- akashic-meta: {"id":"foldit-2d60e7f53e","resourceType":"software","role":"tool","authority":"academic","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"optional","license":"unknown","status":"active","volatility":"medium","reviewTier":"quarterly"} -->
 
 ## Scientific Tools and Reference Data
 
