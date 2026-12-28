@@ -12,6 +12,7 @@ These resources provide information, access, or support—not diagnosis or indiv
 
 - [Free and Charitable Care](#free-and-charitable-care)
 - [Mental Health and Self-Help Tools](#mental-health-and-self-help-tools)
+- [Peer Support and Human Connection](#peer-support-and-human-connection)
 - [Crisis and Immediate Support](#crisis-and-immediate-support)
 - [Health Information and Everyday Well-Being](#health-information-and-everyday-well-being)
 - [Vision, Reading, and Communication Access](#vision-reading-and-communication-access)
@@ -55,6 +56,12 @@ For contraception, fertility, pregnancy, postpartum, and loss support, use the [
 - [NIMH Health Topics](https://www.nimh.nih.gov/health/topics) - National Institute of Mental Health explanations of mental-health conditions, treatments, statistics, and clinical-trial participation.
 - [SMART Recovery](https://smartrecovery.org/) - Free science-based mutual-support meetings, tools, and worksheets for people changing addictive behaviors, available in person and online.
 - [Alcoholics Anonymous Meeting Finder](https://www.aa.org/find-aa) - Official directory for locating free local and online Alcoholics Anonymous meetings and service offices worldwide.
+
+## Peer Support and Human Connection
+
+- [NAMI National Warmline Directory](https://helplinefaqs.nami.org/article/577-nami-national-warmline-directory) - Free state-by-state discovery of nonurgent peer-support lines, with hours, language options, and out-of-state restrictions; verify details with the listed service. <!-- akashic-meta: {"id":"nami-national-warmline-directory","resourceType":"directory","role":"discovery","authority":"nonprofit","access":["free"],"geography":["us"],"language":["en"],"platform":["web"],"account":"none","license":"unknown","status":"active","volatility":"high","reviewTier":"quarterly","sensitive":["medical","privacy"],"linkStatus":"ok","linkChecked":"2026-12-27"} -->
+- [Peer Support Space Community Gatherings](https://peersupportspace.org/community-gatherings-1) - Free, nonclinical peer-led gatherings, including virtual groups welcoming adults 18 and older from anywhere; participation and registration details vary by group, and sharing is optional. <!-- akashic-meta: {"id":"peer-support-space-community-gatherings","resourceType":"service","role":"service","authority":"nonprofit","access":["free"],"geography":["global"],"language":["en"],"platform":["web"],"account":"optional","license":"unknown","status":"active","volatility":"high","reviewTier":"quarterly","sensitive":["medical","privacy"],"linkStatus":"ok","linkChecked":"2026-12-27"} -->
+- [Wildflower Alliance Online and Phone Supports](https://wildfloweralliance.org/online-support-groups/) - Lists free online peer groups including grief and spiritual exploration, plus phone-support contacts; check group access, current schedules, and phone-line geographic limits, as some programs pause or have separate terms. <!-- akashic-meta: {"id":"wildflower-alliance-online-supports","resourceType":"service","role":"service","authority":"nonprofit","access":["free","eligibility-based"],"geography":["global"],"language":["en"],"platform":["web"],"account":"optional","license":"unknown","status":"active","volatility":"high","reviewTier":"quarterly","sensitive":["medical","privacy"],"linkStatus":"ok","linkChecked":"2026-12-27"} -->
 
 ## Crisis and Immediate Support
 

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v1",
   "searchAlgorithm": "and-substring-v1",
-  "catalogResourceCount": 5406,
+  "catalogResourceCount": 5444,
   "inputs": {
-    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a",
     "implementationSha256": "ab5383002697e81edc6c424774f68c9644deace3feb69d4f85d0ebfc14907c71"
   },
@@ -14,7 +14,7 @@
     "zeroResultCount": 14,
     "casesWithRelevantAtK": 3,
     "meanRecallAtK": 0.0972,
-    "meanReciprocalRank": 0.0842,
+    "meanReciprocalRank": 0.0841,
     "knownIrrelevantJudgmentCount": 19,
     "knownIrrelevantFoundAtK": 2,
     "casesWithKnownIrrelevantJudgments": 18,
@@ -449,21 +449,21 @@
       "id": "ein-acronym-only",
       "query": "EIN",
       "kind": "exact-identifier",
-      "resultCount": 258,
+      "resultCount": 264,
       "relevantCount": 1,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
-      "reciprocalRank": 0.0149,
-      "firstRelevantRank": 67,
+      "reciprocalRank": 0.0143,
+      "firstRelevantRank": 70,
       "relevantRanks": [
-        67
+        70
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
       "knownIrrelevantRateAtK": 0,
-      "firstKnownIrrelevantRank": 65,
+      "firstKnownIrrelevantRank": 68,
       "knownIrrelevantRanks": [
-        65
+        68
       ],
       "topResults": [
         {

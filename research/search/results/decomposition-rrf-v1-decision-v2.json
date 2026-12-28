@@ -7,12 +7,12 @@
   "comparableInputs": {
     "suite": "akashic-natural-language-v2",
     "topK": 10,
-    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "e62602a56190de45ad27adf4b9c4d0ed852c144d9304aab088b18bc4c06118fa"
   },
   "baseline": {
     "searchAlgorithm": "weighted-lexical-v2",
-    "reportSha256": "6d3585d21363cfb35e4955e68652c24ecb704aae492f735363604a06f5d4107e",
+    "reportSha256": "c5905eb34e3b5df5ac783542456dfcbdb73cd35dd395fd91ad49ce8d081fa08d",
     "summary": {
       "caseCount": 33,
       "evaluableCaseCount": 32,
@@ -57,8 +57,8 @@
       "zeroResultCount": 4,
       "casesWithRelevantAtK": 18,
       "meanRecallAtK": 0.4948,
-      "meanReciprocalRank": 0.4614,
-      "meanNdcgAtK": 0.4353,
+      "meanReciprocalRank": 0.4598,
+      "meanNdcgAtK": 0.4339,
       "knownIrrelevantJudgmentCount": 34,
       "knownIrrelevantFoundAtK": 23,
       "casesWithKnownIrrelevantJudgments": 32,
@@ -81,8 +81,8 @@
       },
       "decompositionCaseCount": 32,
       "decompositionSubqueryCount": 60,
-      "meanDecompositionCandidatePoolCount": 11.3438,
-      "meanDecompositionCandidatePoolExpansionCount": 3.7188,
+      "meanDecompositionCandidatePoolCount": 11.4688,
+      "meanDecompositionCandidatePoolExpansionCount": 3.7813,
       "decompositionRelevantCandidateGainCount": 1,
       "casesWithDecompositionRelevantCandidateGain": 1,
       "decompositionKnownIrrelevantCandidateGainCount": 1,
@@ -91,7 +91,7 @@
   },
   "candidate": {
     "searchAlgorithm": "decomposition-rrf-v1",
-    "reportSha256": "659103f1cf831f472f9c1fb706f1852056f01ae34e33e4ef93d4a2643c01224c",
+    "reportSha256": "ae5b3cce55d101aedf6a9f2893b71b4a70421581384c030937d3e14954cb2238",
     "summary": {
       "caseCount": 33,
       "evaluableCaseCount": 32,
@@ -136,8 +136,8 @@
       "zeroResultCount": 4,
       "casesWithRelevantAtK": 18,
       "meanRecallAtK": 0.4948,
-      "meanReciprocalRank": 0.4251,
-      "meanNdcgAtK": 0.4086,
+      "meanReciprocalRank": 0.4396,
+      "meanNdcgAtK": 0.4145,
       "knownIrrelevantJudgmentCount": 34,
       "knownIrrelevantFoundAtK": 22,
       "casesWithKnownIrrelevantJudgments": 32,
@@ -164,8 +164,8 @@
     "zeroResultCount": 0,
     "casesWithRelevantAtK": 0,
     "meanRecallAtK": 0,
-    "meanReciprocalRank": -0.0363,
-    "meanNdcgAtK": -0.0267,
+    "meanReciprocalRank": -0.0202,
+    "meanNdcgAtK": -0.0194,
     "knownIrrelevantFoundAtK": -1,
     "casesWithKnownIrrelevantAtK": -1
   },
@@ -174,7 +174,6 @@
     "relevantAtKLosses": [],
     "firstRelevantRankRegressions": [
       "creative-business-taxes",
-      "vpn-renewal-no-income",
       "ein-acronym-only",
       "free-audio-editor-short",
       "offline-office-old-laptop",
@@ -205,7 +204,7 @@
     },
     {
       "id": "mean-reciprocal-rank-gain",
-      "actual": -0.0363,
+      "actual": -0.0202,
       "operator": ">=",
       "threshold": 0,
       "passed": false
@@ -240,7 +239,7 @@
     },
     {
       "id": "first-relevant-rank-regressions",
-      "actual": 7,
+      "actual": 6,
       "operator": "<=",
       "threshold": 0,
       "passed": false
