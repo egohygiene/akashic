@@ -7,12 +7,12 @@
   "comparableInputs": {
     "suite": "akashic-natural-language-v1",
     "topK": 10,
-    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a"
   },
   "baseline": {
     "searchAlgorithm": "weighted-lexical-v2",
-    "reportSha256": "26bb9c350aa3d0348f782c1647a351cee8e2a2836d8fa35d185ab3313ec6b252",
+    "reportSha256": "f8404df7f49e3430b01b20a40f8a106b00293886924d1d8a2457277a92a78957",
     "summary": {
       "caseCount": 18,
       "zeroResultCount": 1,
@@ -36,13 +36,13 @@
   },
   "candidate": {
     "searchAlgorithm": "decomposition-rrf-v1",
-    "reportSha256": "f83f7e6d41a56d15b4b4c430ada502f293bd839879bd49e04c9dd97718e1f41a",
+    "reportSha256": "6e6eca70e60cce7f86f1e2fc60bd0932dbc88de0e1b423d01c806d6b03b2c7b4",
     "summary": {
       "caseCount": 18,
       "zeroResultCount": 1,
       "casesWithRelevantAtK": 11,
       "meanRecallAtK": 0.5694,
-      "meanReciprocalRank": 0.5606,
+      "meanReciprocalRank": 0.5884,
       "knownIrrelevantJudgmentCount": 19,
       "knownIrrelevantFoundAtK": 11,
       "casesWithKnownIrrelevantJudgments": 18,
@@ -54,7 +54,7 @@
     "zeroResultCount": 0,
     "casesWithRelevantAtK": 0,
     "meanRecallAtK": 0,
-    "meanReciprocalRank": -0.0567,
+    "meanReciprocalRank": -0.0289,
     "knownIrrelevantFoundAtK": -1,
     "casesWithKnownIrrelevantAtK": -1
   },
@@ -63,7 +63,6 @@
     "relevantAtKLosses": [],
     "firstRelevantRankRegressions": [
       "creative-business-taxes",
-      "vpn-renewal-no-income",
       "ein-acronym-only",
       "free-audio-editor-short"
     ],
@@ -91,7 +90,7 @@
     },
     {
       "id": "mean-reciprocal-rank-gain",
-      "actual": -0.0567,
+      "actual": -0.0289,
       "operator": ">=",
       "threshold": 0,
       "passed": false
@@ -126,7 +125,7 @@
     },
     {
       "id": "first-relevant-rank-regressions",
-      "actual": 4,
+      "actual": 3,
       "operator": "<=",
       "threshold": 0,
       "passed": false

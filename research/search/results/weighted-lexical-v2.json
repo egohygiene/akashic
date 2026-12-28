@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v1",
   "searchAlgorithm": "weighted-lexical-v2",
-  "catalogResourceCount": 5430,
+  "catalogResourceCount": 5444,
   "inputs": {
-    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a",
     "implementationSha256": "cdca9e2b0bd73aa09ee726984109277978a06e7d49071483d918c12f03b0a669"
   },
@@ -34,7 +34,7 @@
       "id": "food-today",
       "query": "I need food today",
       "kind": "natural-language",
-      "resultCount": 119,
+      "resultCount": 120,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -319,7 +319,7 @@
         "subqueries": [
           {
             "query": "need food today",
-            "resultCount": 119,
+            "resultCount": 120,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -330,14 +330,14 @@
           },
           {
             "query": "food today",
-            "resultCount": 176,
+            "resultCount": 177,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
             "firstRelevantRank": 1,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 69
+            "firstKnownIrrelevantRank": 70
           }
         ]
       }
@@ -346,7 +346,7 @@
       "id": "eviction-notice-no-money",
       "query": "I have no money and my landlord says I need to leave Friday",
       "kind": "natural-language",
-      "resultCount": 220,
+      "resultCount": 221,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -576,7 +576,7 @@
         "subqueries": [
           {
             "query": "no money landlord need leave friday",
-            "resultCount": 220,
+            "resultCount": 221,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -587,7 +587,7 @@
           },
           {
             "query": "housing or eviction help",
-            "resultCount": 111,
+            "resultCount": 112,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -598,7 +598,7 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 366,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -609,7 +609,7 @@
           },
           {
             "query": "housing or eviction help free",
-            "resultCount": 343,
+            "resultCount": 344,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -620,7 +620,7 @@
           },
           {
             "query": "help with no income free",
-            "resultCount": 524,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -636,7 +636,7 @@
       "id": "free-music-production",
       "query": "How can I make music without paying Adobe or another subscription",
       "kind": "natural-language",
-      "resultCount": 306,
+      "resultCount": 310,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -904,7 +904,7 @@
         "subqueries": [
           {
             "query": "make music without paying adobe subscription",
-            "resultCount": 306,
+            "resultCount": 310,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -915,7 +915,7 @@
           },
           {
             "query": "free creative tools",
-            "resultCount": 519,
+            "resultCount": 522,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -1591,7 +1591,7 @@
           },
           {
             "query": "court paper legal help",
-            "resultCount": 394,
+            "resultCount": 395,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -1607,7 +1607,7 @@
       "id": "safe-travel-without-car",
       "query": "How can I travel somewhere safe without a car",
       "kind": "natural-language",
-      "resultCount": 450,
+      "resultCount": 451,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -1872,7 +1872,7 @@
           },
           {
             "query": "travel without a car",
-            "resultCount": 447,
+            "resultCount": 448,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -2127,7 +2127,7 @@
           },
           {
             "query": "free subscription alternatives old device",
-            "resultCount": 403,
+            "resultCount": 404,
             "candidateCount": 10,
             "relevantFoundAtK": 2,
             "recallAtK": 1,
@@ -2143,7 +2143,7 @@
       "id": "vpn-renewal-no-income",
       "query": "I cannot afford my VPN renewal and have no income",
       "kind": "natural-language",
-      "resultCount": 339,
+      "resultCount": 341,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -2419,7 +2419,7 @@
         "subqueries": [
           {
             "query": "cannot afford vpn renewal no income",
-            "resultCount": 339,
+            "resultCount": 341,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -2441,25 +2441,25 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 366,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
             "firstRelevantRank": null,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 22
+            "firstKnownIrrelevantRank": 23
           },
           {
             "query": "help with no income free",
-            "resultCount": 524,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 307,
+            "firstRelevantRank": 309,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 30
+            "firstKnownIrrelevantRank": 31
           }
         ]
       }
@@ -2849,7 +2849,7 @@
       "id": "food-help-short",
       "query": "food help",
       "kind": "natural-language",
-      "resultCount": 171,
+      "resultCount": 172,
       "relevantCount": 4,
       "relevantFoundAtK": 1,
       "recallAtK": 0.25,
@@ -2858,7 +2858,7 @@
       "relevantRanks": [
         1,
         12,
-        93
+        94
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
@@ -3049,7 +3049,7 @@
         "subqueries": [
           {
             "query": "food help",
-            "resultCount": 171,
+            "resultCount": 172,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -3656,14 +3656,14 @@
           },
           {
             "query": "low-cost health care",
-            "resultCount": 226,
+            "resultCount": 229,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
             "firstRelevantRank": 3,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 148
+            "firstKnownIrrelevantRank": 150
           }
         ]
       }
