@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v1",
   "searchAlgorithm": "and-substring-v1",
-  "catalogResourceCount": 5406,
+  "catalogResourceCount": 5430,
   "inputs": {
-    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
+    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a",
     "implementationSha256": "ab5383002697e81edc6c424774f68c9644deace3feb69d4f85d0ebfc14907c71"
   },
@@ -449,7 +449,7 @@
       "id": "ein-acronym-only",
       "query": "EIN",
       "kind": "exact-identifier",
-      "resultCount": 258,
+      "resultCount": 259,
       "relevantCount": 1,
       "relevantFoundAtK": 0,
       "recallAtK": 0,

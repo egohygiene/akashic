@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v1",
   "searchAlgorithm": "decomposition-rrf-v1",
-  "catalogResourceCount": 5406,
+  "catalogResourceCount": 5430,
   "inputs": {
-    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
+    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a",
     "implementationSha256": "7425f8604493e718a9d4361e9c59b60497416e214f0d9956a428020cf18953e2"
   },
@@ -14,7 +14,7 @@
     "zeroResultCount": 1,
     "casesWithRelevantAtK": 11,
     "meanRecallAtK": 0.5694,
-    "meanReciprocalRank": 0.5598,
+    "meanReciprocalRank": 0.5606,
     "knownIrrelevantJudgmentCount": 19,
     "knownIrrelevantFoundAtK": 11,
     "casesWithKnownIrrelevantJudgments": 18,
@@ -5180,14 +5180,14 @@
       "id": "uninsured-doctor",
       "query": "I need a doctor but have no insurance",
       "kind": "natural-language",
-      "resultCount": 19,
+      "resultCount": 21,
       "relevantCount": 4,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
-      "reciprocalRank": 0.0769,
-      "firstRelevantRank": 13,
+      "reciprocalRank": 0.0909,
+      "firstRelevantRank": 11,
       "relevantRanks": [
-        13
+        11
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
@@ -5206,7 +5206,7 @@
           "matchExplanation": {
             "schemaVersion": 1,
             "searchAlgorithm": "decomposition-rrf-v1",
-            "score": 0.04570188828584351,
+            "score": 0.0454615036704589,
             "included": true,
             "candidateDepth": 10,
             "reciprocalRankConstant": 60,
@@ -5214,8 +5214,8 @@
               {
                 "query": "I need a doctor but have no insurance",
                 "originalQuery": true,
-                "rank": 4,
-                "contribution": 0.015625,
+                "rank": 5,
+                "contribution": 0.015384615384615385,
                 "lexicalExplanation": {
                   "schemaVersion": 1,
                   "searchAlgorithm": "weighted-lexical-v2",
@@ -5490,6 +5490,15 @@
         },
         {
           "rank": 6,
+          "title": "Magnesium–ibogaine therapy in veterans with traumatic brain injuries",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38182784/",
+          "collection": "Psychedelics",
+          "topic": "Ibogaine Clinical Evidence",
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 7,
           "title": "NIH MedlinePlus Magazine Supporting a Loved One Aging in Place",
           "url": "https://magazine.medlineplus.gov/article/home-sweet-home-supporting-a-loved-one-aging-in-place",
           "collection": "Family, Caregiving, and Aging",
@@ -5498,7 +5507,7 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 7,
+          "rank": 8,
           "title": "ISC2 Certified in Cybersecurity",
           "url": "https://www.isc2.org/certifications/cc",
           "collection": "Hacking and Cybersecurity",
@@ -5507,29 +5516,20 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 8,
-          "title": "Massachusetts Board of Registration in Naturopathy",
-          "url": "https://www.mass.gov/orgs/board-of-registration-in-naturopathy",
-          "collection": "Health and Well-Being",
-          "topic": "Regulatory and Professional Bodies",
-          "relevant": false,
-          "knownIrrelevant": false
-        },
-        {
           "rank": 9,
-          "title": "Estonia Long-Stay D Visa",
-          "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
-          "collection": "Travel and Mobility",
-          "topic": "Digital Nomad Life and Remote Work",
+          "title": "NEI Get Free or Low-Cost Eye Care",
+          "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/finding-eye-doctor/get-free-or-low-cost-eye-care",
+          "collection": "Health and Well-Being",
+          "topic": "Dental, Vision, and Hearing Care",
           "relevant": false,
           "knownIrrelevant": false
         },
         {
           "rank": 10,
-          "title": "AHRQ Be More Engaged in Your Healthcare",
-          "url": "https://www.ahrq.gov/questions/be-engaged/index.html",
-          "collection": "Health and Well-Being",
-          "topic": "Appointments, Referrals, and Ongoing Care",
+          "title": "Hill-Burton Free and Reduced-Cost Care",
+          "url": "https://www.hrsa.gov/get-health-care/affordable/hill-burton",
+          "collection": "Awesome Abundance",
+          "topic": "Health and Family Programs",
           "relevant": false,
           "knownIrrelevant": false
         }

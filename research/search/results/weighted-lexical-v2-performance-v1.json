@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "suite": "weighted-lexical-performance-v1",
   "searchAlgorithm": "weighted-lexical-v2",
-  "catalogResourceCount": 5406,
+  "catalogResourceCount": 5430,
   "inputs": {
     "algorithmSha256": "cdca9e2b0bd73aa09ee726984109277978a06e7d49071483d918c12f03b0a669",
     "budgetSha256": "356f8f7c05ddd41c2f5a6546fab47b15ea031aef789b265a37f11d5a2dd3b9f1",
-    "catalogSha256": "0440171483ba4db3153ff14e6aa09dbf9d04c79e92d54aeb11e97196f3b92705",
+    "catalogSha256": "053b43cc9e1ea986246f6ddc149beffea9a241c86a982bf006ff7912a0db8e66",
     "fixtureSha256": "e62602a56190de45ad27adf4b9c4d0ed852c144d9304aab088b18bc4c06118fa",
     "runnerSha256": "38d7484da8794a967656f6e6e5e3caaef7cbe9728431867a1be4b016fa5d9a87",
     "decoderSha256": "65b924004c0431ea996c009c3dcf17f7db238cb1a7421a7bf47f652e3a0f8884"
@@ -53,10 +53,10 @@
     },
     {
       "path": "dist/data/catalog-v3.json",
-      "sha256": "0440171483ba4db3153ff14e6aa09dbf9d04c79e92d54aeb11e97196f3b92705",
-      "rawBytes": 2766387,
-      "gzipBytes": 503498,
-      "brotliBytes": 392663
+      "sha256": "053b43cc9e1ea986246f6ddc149beffea9a241c86a982bf006ff7912a0db8e66",
+      "rawBytes": 2784940,
+      "gzipBytes": 506313,
+      "brotliBytes": 394754
     },
     {
       "path": "dist/data/search-evaluation-v2.json",
@@ -195,27 +195,27 @@
         "dist/search/concepts-v1.js",
         "dist/search/weighted-lexical-v2.js"
       ],
-      "rawBytes": 2790005,
-      "gzipBytes": 510731,
-      "brotliBytes": 398831,
+      "rawBytes": 2808558,
+      "gzipBytes": 513546,
+      "brotliBytes": 400922,
       "checks": [
         {
           "id": "raw-bytes",
-          "actual": 2790005,
+          "actual": 2808558,
           "operator": "<=",
           "maximum": 3600000,
           "passed": true
         },
         {
           "id": "gzip-bytes",
-          "actual": 510731,
+          "actual": 513546,
           "operator": "<=",
           "maximum": 600000,
           "passed": true
         },
         {
           "id": "brotli-bytes",
-          "actual": 398831,
+          "actual": 400922,
           "operator": "<=",
           "maximum": 475000,
           "passed": true
@@ -246,27 +246,27 @@
         "dist/catalog-data.js",
         "dist/assets/favicon.svg"
       ],
-      "rawBytes": 3359608,
-      "gzipBytes": 645942,
-      "brotliBytes": 510465,
+      "rawBytes": 3378161,
+      "gzipBytes": 648757,
+      "brotliBytes": 512556,
       "checks": [
         {
           "id": "raw-bytes",
-          "actual": 3359608,
+          "actual": 3378161,
           "operator": "<=",
           "maximum": 3900000,
           "passed": true
         },
         {
           "id": "gzip-bytes",
-          "actual": 645942,
+          "actual": 648757,
           "operator": "<=",
           "maximum": 675000,
           "passed": true
         },
         {
           "id": "brotli-bytes",
-          "actual": 510465,
+          "actual": 512556,
           "operator": "<=",
           "maximum": 525000,
           "passed": true
@@ -290,27 +290,27 @@
         "dist/data/search-evaluation-v2.json",
         "dist/assets/favicon.svg"
       ],
-      "rawBytes": 2958452,
-      "gzipBytes": 546997,
-      "brotliBytes": 429172,
+      "rawBytes": 2977005,
+      "gzipBytes": 549812,
+      "brotliBytes": 431263,
       "checks": [
         {
           "id": "raw-bytes",
-          "actual": 2958452,
+          "actual": 2977005,
           "operator": "<=",
           "maximum": 3900000,
           "passed": true
         },
         {
           "id": "gzip-bytes",
-          "actual": 546997,
+          "actual": 549812,
           "operator": "<=",
           "maximum": 650000,
           "passed": true
         },
         {
           "id": "brotli-bytes",
-          "actual": 429172,
+          "actual": 431263,
           "operator": "<=",
           "maximum": 500000,
           "passed": true
