@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "suite": "akashic-natural-language-v1",
   "searchAlgorithm": "weighted-lexical-v2",
-  "catalogResourceCount": 5406,
+  "catalogResourceCount": 5444,
   "inputs": {
-    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
+    "catalogSha256": "dc30230e434f9f957e5dc7bc400eca0f9261072529894799f6a7687ab7eca1b4",
     "fixtureSha256": "f12c8aefc8f59b3f34e574c2529e1fcf2db315edaa99ec04693091f84b2e200a",
     "implementationSha256": "cdca9e2b0bd73aa09ee726984109277978a06e7d49071483d918c12f03b0a669"
   },
@@ -22,8 +22,8 @@
     "meanKnownIrrelevantRateAtK": 0.6667,
     "decompositionCaseCount": 18,
     "decompositionSubqueryCount": 36,
-    "meanDecompositionCandidatePoolCount": 13.2222,
-    "meanDecompositionCandidatePoolExpansionCount": 4.7778,
+    "meanDecompositionCandidatePoolCount": 13.3333,
+    "meanDecompositionCandidatePoolExpansionCount": 4.8889,
     "decompositionRelevantCandidateGainCount": 1,
     "casesWithDecompositionRelevantCandidateGain": 1,
     "decompositionKnownIrrelevantCandidateGainCount": 1,
@@ -34,7 +34,7 @@
       "id": "food-today",
       "query": "I need food today",
       "kind": "natural-language",
-      "resultCount": 119,
+      "resultCount": 120,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -319,7 +319,7 @@
         "subqueries": [
           {
             "query": "need food today",
-            "resultCount": 119,
+            "resultCount": 120,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -330,14 +330,14 @@
           },
           {
             "query": "food today",
-            "resultCount": 176,
+            "resultCount": 177,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
             "firstRelevantRank": 1,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 69
+            "firstKnownIrrelevantRank": 70
           }
         ]
       }
@@ -346,7 +346,7 @@
       "id": "eviction-notice-no-money",
       "query": "I have no money and my landlord says I need to leave Friday",
       "kind": "natural-language",
-      "resultCount": 218,
+      "resultCount": 221,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -576,7 +576,7 @@
         "subqueries": [
           {
             "query": "no money landlord need leave friday",
-            "resultCount": 218,
+            "resultCount": 221,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -587,7 +587,7 @@
           },
           {
             "query": "housing or eviction help",
-            "resultCount": 111,
+            "resultCount": 112,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -598,7 +598,7 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 362,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -609,7 +609,7 @@
           },
           {
             "query": "housing or eviction help free",
-            "resultCount": 343,
+            "resultCount": 344,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -620,7 +620,7 @@
           },
           {
             "query": "help with no income free",
-            "resultCount": 520,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -636,7 +636,7 @@
       "id": "free-music-production",
       "query": "How can I make music without paying Adobe or another subscription",
       "kind": "natural-language",
-      "resultCount": 300,
+      "resultCount": 310,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -904,7 +904,7 @@
         "subqueries": [
           {
             "query": "make music without paying adobe subscription",
-            "resultCount": 300,
+            "resultCount": 310,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -915,7 +915,7 @@
           },
           {
             "query": "free creative tools",
-            "resultCount": 516,
+            "resultCount": 522,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -926,11 +926,11 @@
           },
           {
             "query": "free subscription alternatives",
-            "resultCount": 388,
+            "resultCount": 390,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 27,
+            "firstRelevantRank": 28,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
             "firstKnownIrrelevantRank": 19
@@ -1591,7 +1591,7 @@
           },
           {
             "query": "court paper legal help",
-            "resultCount": 394,
+            "resultCount": 395,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -1607,7 +1607,7 @@
       "id": "safe-travel-without-car",
       "query": "How can I travel somewhere safe without a car",
       "kind": "natural-language",
-      "resultCount": 448,
+      "resultCount": 451,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -1872,7 +1872,7 @@
           },
           {
             "query": "travel without a car",
-            "resultCount": 445,
+            "resultCount": 448,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -2116,25 +2116,25 @@
           },
           {
             "query": "free subscription alternatives",
-            "resultCount": 388,
+            "resultCount": 390,
             "candidateCount": 10,
             "relevantFoundAtK": 2,
             "recallAtK": 1,
             "firstRelevantRank": 1,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 153
+            "firstKnownIrrelevantRank": 154
           },
           {
             "query": "free subscription alternatives old device",
-            "resultCount": 401,
+            "resultCount": 404,
             "candidateCount": 10,
             "relevantFoundAtK": 2,
             "recallAtK": 1,
             "firstRelevantRank": 1,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 166
+            "firstKnownIrrelevantRank": 167
           }
         ]
       }
@@ -2143,7 +2143,7 @@
       "id": "vpn-renewal-no-income",
       "query": "I cannot afford my VPN renewal and have no income",
       "kind": "natural-language",
-      "resultCount": 335,
+      "resultCount": 341,
       "relevantCount": 4,
       "relevantFoundAtK": 4,
       "recallAtK": 1,
@@ -2419,7 +2419,7 @@
         "subqueries": [
           {
             "query": "cannot afford vpn renewal no income",
-            "resultCount": 335,
+            "resultCount": 341,
             "candidateCount": 10,
             "relevantFoundAtK": 4,
             "recallAtK": 1,
@@ -2441,25 +2441,25 @@
           },
           {
             "query": "help with no income",
-            "resultCount": 362,
+            "resultCount": 368,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
             "firstRelevantRank": null,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 22
+            "firstKnownIrrelevantRank": 23
           },
           {
             "query": "help with no income free",
-            "resultCount": 520,
+            "resultCount": 526,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
-            "firstRelevantRank": 304,
+            "firstRelevantRank": 309,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 30
+            "firstKnownIrrelevantRank": 31
           }
         ]
       }
@@ -2849,7 +2849,7 @@
       "id": "food-help-short",
       "query": "food help",
       "kind": "natural-language",
-      "resultCount": 171,
+      "resultCount": 172,
       "relevantCount": 4,
       "relevantFoundAtK": 1,
       "recallAtK": 0.25,
@@ -2858,7 +2858,7 @@
       "relevantRanks": [
         1,
         12,
-        93
+        94
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
@@ -3049,7 +3049,7 @@
         "subqueries": [
           {
             "query": "food help",
-            "resultCount": 171,
+            "resultCount": 172,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
@@ -3065,7 +3065,7 @@
       "id": "federal-fee-waiver-compact-identifier",
       "query": "AO240",
       "kind": "exact-identifier",
-      "resultCount": 93,
+      "resultCount": 95,
       "relevantCount": 1,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -3240,7 +3240,7 @@
         "subqueries": [
           {
             "query": "ao240",
-            "resultCount": 93,
+            "resultCount": 95,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
@@ -3447,7 +3447,7 @@
       "id": "uninsured-doctor",
       "query": "I need a doctor but have no insurance",
       "kind": "natural-language",
-      "resultCount": 109,
+      "resultCount": 112,
       "relevantCount": 4,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -3457,9 +3457,9 @@
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 0,
       "knownIrrelevantRateAtK": 0,
-      "firstKnownIrrelevantRank": 15,
+      "firstKnownIrrelevantRank": 18,
       "knownIrrelevantRanks": [
-        15
+        18
       ],
       "topResults": [
         {
@@ -3553,6 +3553,15 @@
         },
         {
           "rank": 4,
+          "title": "Magnesium–ibogaine therapy in veterans with traumatic brain injuries",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38182784/",
+          "collection": "Psychedelics",
+          "topic": "Ibogaine Clinical Evidence",
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 5,
           "title": "MedlinePlus Choosing a Doctor or Health Care Service",
           "url": "https://medlineplus.gov/choosingadoctororhealthcareservice.html",
           "collection": "Health and Well-Being",
@@ -3561,7 +3570,25 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "title": "Is ibogaine treatment durable? 12-month follow-up of magnesium–ibogaine therapy (MISTIC) in special operations veterans with traumatic brain injuries",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43003815/",
+          "collection": "Psychedelics",
+          "topic": "Ibogaine Clinical Evidence",
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 7,
+          "title": "Safety of ibogaine administration in detoxification of opioid-dependent individuals: a descriptive open-label observational study",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9292417/",
+          "collection": "Psychedelics",
+          "topic": "Ibogaine Clinical Evidence",
+          "relevant": false,
+          "knownIrrelevant": false
+        },
+        {
+          "rank": 8,
           "title": "Blue Cat's Freeware Plug-ins Pack II",
           "url": "https://www.bluecataudio.com/Products/Bundle_FreewarePack/",
           "collection": "Awesome Abundance",
@@ -3570,7 +3597,7 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 6,
+          "rank": 9,
           "title": "NIH MedlinePlus Magazine Supporting a Loved One Aging in Place",
           "url": "https://magazine.medlineplus.gov/article/home-sweet-home-supporting-a-loved-one-aging-in-place",
           "collection": "Family, Caregiving, and Aging",
@@ -3579,38 +3606,11 @@
           "knownIrrelevant": false
         },
         {
-          "rank": 7,
+          "rank": 10,
           "title": "ISC2 Certified in Cybersecurity",
           "url": "https://www.isc2.org/certifications/cc",
           "collection": "Hacking and Cybersecurity",
           "topic": "Careers, Certifications, and Communities",
-          "relevant": false,
-          "knownIrrelevant": false
-        },
-        {
-          "rank": 8,
-          "title": "Massachusetts Board of Registration in Naturopathy",
-          "url": "https://www.mass.gov/orgs/board-of-registration-in-naturopathy",
-          "collection": "Health and Well-Being",
-          "topic": "Regulatory and Professional Bodies",
-          "relevant": false,
-          "knownIrrelevant": false
-        },
-        {
-          "rank": 9,
-          "title": "Estonia Long-Stay D Visa",
-          "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-long-stay-d-visa",
-          "collection": "Travel and Mobility",
-          "topic": "Digital Nomad Life and Remote Work",
-          "relevant": false,
-          "knownIrrelevant": false
-        },
-        {
-          "rank": 10,
-          "title": "AHRQ Be More Engaged in Your Healthcare",
-          "url": "https://www.ahrq.gov/questions/be-engaged/index.html",
-          "collection": "Health and Well-Being",
-          "topic": "Appointments, Referrals, and Ongoing Care",
           "relevant": false,
           "knownIrrelevant": false
         }
@@ -3636,8 +3636,8 @@
         },
         "candidateDepth": 10,
         "originalCandidateCount": 10,
-        "candidatePoolCount": 19,
-        "candidatePoolExpansionCount": 9,
+        "candidatePoolCount": 21,
+        "candidatePoolExpansionCount": 11,
         "relevantFoundInCandidatePool": 1,
         "relevantCandidateGain": 1,
         "knownIrrelevantFoundInCandidatePool": 0,
@@ -3645,7 +3645,7 @@
         "subqueries": [
           {
             "query": "need doctor no insurance",
-            "resultCount": 12,
+            "resultCount": 13,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
@@ -3656,14 +3656,14 @@
           },
           {
             "query": "low-cost health care",
-            "resultCount": 225,
+            "resultCount": 229,
             "candidateCount": 10,
             "relevantFoundAtK": 1,
             "recallAtK": 0.25,
             "firstRelevantRank": 3,
             "knownIrrelevantFoundAtK": 0,
             "knownIrrelevantRateAtK": 0,
-            "firstKnownIrrelevantRank": 147
+            "firstKnownIrrelevantRank": 150
           }
         ]
       }
@@ -4053,7 +4053,7 @@
       "id": "free-audio-editor-short",
       "query": "free audio editor",
       "kind": "natural-language",
-      "resultCount": 78,
+      "resultCount": 79,
       "relevantCount": 4,
       "relevantFoundAtK": 0,
       "recallAtK": 0,
@@ -4061,7 +4061,7 @@
       "firstRelevantRank": 14,
       "relevantRanks": [
         14,
-        37
+        38
       ],
       "knownIrrelevantCount": 1,
       "knownIrrelevantFoundAtK": 1,
@@ -4262,7 +4262,7 @@
         "subqueries": [
           {
             "query": "free audio editor",
-            "resultCount": 78,
+            "resultCount": 79,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
@@ -4273,7 +4273,7 @@
           },
           {
             "query": "free audio editor free",
-            "resultCount": 78,
+            "resultCount": 79,
             "candidateCount": 10,
             "relevantFoundAtK": 0,
             "recallAtK": 0,
