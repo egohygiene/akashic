@@ -380,6 +380,7 @@ Use interview preparation in proportion to the role: research, university, nonpr
 - [Readinglist.live](https://www.readinglist.live/) - Account-based service that converts submitted reading lists into spoken podcast-style episodes using synthetic voices; review source rights, privacy, and usage limits before uploading material.
 - [roadmap.sh](https://roadmap.sh/) - Community-maintained roadmaps, guides, projects, and skill trees for learning software-engineering roles and technologies.
 - [Samio Learning](https://samiolearning.com/) - Adaptive reading, mathematics, writing, and time-telling application for children ages four through twelve; guardians should review child-data, account, and platform terms before use.
+- [Scivra](https://scivra.com) - 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
 - [Software Architecture Books](https://github.com/mhadidg/software-architecture-books) - Curated collection of freely available books and learning resources about software architecture and systems design.
 - [Strawberry](https://strawberry.me/) - Online career and personal coaching platform offering structured goals, sessions, and ongoing coach support.
 - [TAGiT](https://tagit.video/) - Freemium YouTube learning companion for capturing timestamped notes, generating summaries and flashcards, and reviewing material with spaced repetition; account and AI feature limits apply.
