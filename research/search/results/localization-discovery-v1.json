@@ -4,10 +4,10 @@
   "mode": "controlled-publication-fixture",
   "publicationNotice": "Controlled test-only hypothetical published aliases. Actual AI-authored translations require human review; this report does not confer review or publish translations.",
   "searchAlgorithm": "weighted-lexical-v2",
-  "catalogResourceCount": 5406,
+  "catalogResourceCount": 5430,
   "topK": 10,
   "inputs": {
-    "catalogSha256": "0ff6fd49c3b08fcfc8aaba6154fa7de5081f11c5b69b862435566dc980710caa",
+    "catalogSha256": "2395677c3439471111372f4ff6255e3471f29e5d789e30b3b736354d7f889ca6",
     "fixtureSha256": "69167a7c15be6fd38b1799496b47b6ca8f1d41314f2759ff63ae58e1a4f03b27",
     "authoredOverlaysSha256": "bf6dd43c1e571d11a36a5081b44bc7f7d3c8d8aa9943a0dc260c4ff55efd5bd4",
     "implementationSha256": "59e27362cde31daa789d076095815ec3abd4ae9383579dbdfb847f3aaa67fe15",
@@ -34,16 +34,16 @@
       "suite": "akashic-natural-language-v1",
       "fixtureSha256": "209f67722794fc103e69cdce20b1c6bdcc8e40187fafd1ab0da18f0b9f8de066",
       "englishCaseCount": 17,
-      "completeRankingBeforeSha256": "281375ae9635aca765a986d1d1ef947ac08a416696be1b2292a24065ee399d2d",
-      "completeRankingAfterSha256": "281375ae9635aca765a986d1d1ef947ac08a416696be1b2292a24065ee399d2d",
+      "completeRankingBeforeSha256": "e4fca3be6e7502d443fb3bf7ae36a14002921ee8fea93d3c60b42c5c6d356bfd",
+      "completeRankingAfterSha256": "e4fca3be6e7502d443fb3bf7ae36a14002921ee8fea93d3c60b42c5c6d356bfd",
       "unchanged": true
     },
     {
       "suite": "akashic-natural-language-v2",
       "fixtureSha256": "38f646df74a1b451a102609f75feb722bcc42d380f90a2a4828b55884bfe408c",
       "englishCaseCount": 29,
-      "completeRankingBeforeSha256": "663e511a1126676a7c3b39f8684a71945ee4696cfcfe01132aef51055f40964c",
-      "completeRankingAfterSha256": "663e511a1126676a7c3b39f8684a71945ee4696cfcfe01132aef51055f40964c",
+      "completeRankingBeforeSha256": "5ed1af3a01f3ddbd1a13a4567a0cbf24d609b79e4c900c0a8a77949fd6d4d756",
+      "completeRankingAfterSha256": "5ed1af3a01f3ddbd1a13a4567a0cbf24d609b79e4c900c0a8a77949fd6d4d756",
       "unchanged": true
     }
   ],
@@ -89,7 +89,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 469,
+        "resultCount": 472,
         "topResourceIds": [
           "work-at-a-startup-8c6486c905",
           "we-work-remotely-4e512367fa",
@@ -112,7 +112,7 @@
         "knownIrrelevant": [
           {
             "id": "audacity-3ec3a0ad4c",
-            "rank": 253
+            "rank": 256
           }
         ],
         "knownIrrelevantFoundAtK": 0
@@ -147,7 +147,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 1006,
+        "resultCount": 1011,
         "topResourceIds": [
           "irs-checklist-for-starting-a-business-b87a391672",
           "nps-find-a-park-9ffa68ca7e",
@@ -205,7 +205,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 384,
+        "resultCount": 386,
         "topResourceIds": [
           "work-at-a-startup-8c6486c905",
           "indeed-jobs-1bcc5b9c69",
@@ -274,7 +274,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 146,
+        "resultCount": 147,
         "topResourceIds": [
           "glg-expert-network",
           "codementor",
@@ -332,7 +332,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 96,
+        "resultCount": 98,
         "topResourceIds": [
           "cakewalk-sonar-free-tier-98e9770b00",
           "bandlab-studio-2c86b2a976",
@@ -390,7 +390,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 24,
+        "resultCount": 25,
         "topResourceIds": [
           "vsdc-free-video-editor-3c9356777f",
           "avidemux-b9eca0e22d",
@@ -448,7 +448,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 578,
+        "resultCount": 580,
         "topResourceIds": [
           "work-at-a-startup-8c6486c905",
           "iarpa-work-with-us-6e62e614da",
@@ -488,7 +488,7 @@
       },
       "note": "Explicit mixed-script alias only; unsupported mixed input is not guessed.",
       "before": {
-        "resultCount": 289,
+        "resultCount": 291,
         "topResourceIds": [
           "cakewalk-sonar-free-tier-98e9770b00",
           "bandlab-studio-2c86b2a976",
@@ -517,7 +517,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 516,
+        "resultCount": 519,
         "topResourceIds": [
           "cakewalk-sonar-free-tier-98e9770b00",
           "bandlab-studio-2c86b2a976",
@@ -634,7 +634,7 @@
       "status": "protected",
       "note": "Synthetic collision with a stable resource identifier must preserve the exact identifier.",
       "before": {
-        "resultCount": 255,
+        "resultCount": 258,
         "topResourceIds": [
           "dataannotation",
           "pure-data-ee054f3473",
@@ -663,7 +663,7 @@
         "knownIrrelevantFoundAtK": 0
       },
       "after": {
-        "resultCount": 255,
+        "resultCount": 258,
         "topResourceIds": [
           "dataannotation",
           "pure-data-ee054f3473",
