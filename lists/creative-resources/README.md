@@ -33,6 +33,7 @@ For a complete no-cost production path, explore [free music tools, lessons, and 
 - [Matchering](https://github.com/sergree/matchering) - Open-source audio matching and mastering library for shaping a target track from the tonal and dynamic profile of a reference.
 - [Voicebox](https://voicebox.sh/) - Open-source desktop application for local voice cloning, speech generation, model management, and audio workflows.
 - [WhatBPM](https://github.com/sergree/whatbpm) - Open-source EDM tempo, key, label, genre, and track-length analytics project; its published dataset may be stale.
+- [AIVideoCall.org](https://aivideocall.org/) - Live 1-on-1 browser AI voice and video calling studio with daily 30s free voice trial, camera off by default, and zero biometric training.
 
 ## Image, Video, and Visualization
 
