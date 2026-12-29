@@ -62,7 +62,7 @@ For a complete no-cost production path, explore [free music tools, lessons, and 
 - [SVGO](https://github.com/svg/svgo) - Node.js library and command-line optimizer that applies configurable transformations to SVG files.
 - [Upscayl NCNN](https://github.com/upscayl/upscayl-ncnn) - Upscayl's NCNN and Real-ESRGAN-powered backend for GPU-accelerated image upscaling.
 - [video-cli](https://github.com/wkentaro/video-cli) - Collection of command-line tools for quick video trimming, cropping, concatenation, conversion, and inspection.
-
+- [Image-2](https://image-2.org/) - AI poster, product packshot, thumbnail, and typography generator with 1 free daily browser render and no sign-up required.
 
 ## Media Processing, Provenance, and Watermarks
 
