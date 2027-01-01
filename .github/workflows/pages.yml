@@ -236,7 +236,7 @@ jobs:
           steps.source_capture_upload.outcome == 'success' &&
           steps.source_capture_upload.outputs.artifact-id != ''
         # Seed only: ordinary source evidence, without composing a Compare page.
-        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@a9417ae087f6ff179342c86d34022ed074d4e3de
+        uses: egohygiene/relay/actions/repository-intelligence-compare-artifact@51a1ab099d8d0432cd95a74b685c370667a3415b
         with:
           source-directory: "${{ github.workspace }}/.cache/repository-intelligence/sources"
           as-of: "${{ steps.public_sources.outputs.as-of }}"
